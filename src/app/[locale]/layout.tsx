@@ -23,7 +23,7 @@ export function generateStaticParams() {
 }
 
 export const metadata: Metadata = {
-    metadataBase: new URL('https://flowdigitallab.it'),
+    metadataBase: new URL('https://www.flowdigitallab.it'),
     title: {
         default: 'Flow Digital Lab',
         template: '%s | Flow Digital Lab',

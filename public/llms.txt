@@ -4,29 +4,29 @@
 
 ## Services
 
-- [Branding & Digital Identity](https://flowdigitallab.it/it/servizi/branding): visual identity, brand strategy, design systems, digital communication.
-- [Web Design & UX](https://flowdigitallab.it/it/servizi/web-design): UX/UI design, websites and conversion-focused landing pages.
-- [Web Development](https://flowdigitallab.it/it/servizi/development): frontend, backend, web platforms and custom applications (Next.js, React, TypeScript).
-- [Software & Automation](https://flowdigitallab.it/it/servizi/software): business software, SaaS, API integrations, automation.
-- [AI & Digital Innovation](https://flowdigitallab.it/it/servizi/ai): AI assistants, intelligent automation, process optimization.
+- [Branding & Digital Identity](https://www.flowdigitallab.it/it/servizi/branding): visual identity, brand strategy, design systems, digital communication.
+- [Web Design & UX](https://www.flowdigitallab.it/it/servizi/web-design): UX/UI design, websites and conversion-focused landing pages.
+- [Web Development](https://www.flowdigitallab.it/it/servizi/development): frontend, backend, web platforms and custom applications (Next.js, React, TypeScript).
+- [Software & Automation](https://www.flowdigitallab.it/it/servizi/software): business software, SaaS, API integrations, automation.
+- [AI & Digital Innovation](https://www.flowdigitallab.it/it/servizi/ai): AI assistants, intelligent automation, process optimization.
 
 ## Key pages
 
-- [Home](https://flowdigitallab.it/it)
-- [Services](https://flowdigitallab.it/it/servizi)
-- [Projects](https://flowdigitallab.it/it/progetti): the portfolio is under construction; case studies are published only when real and verifiable.
-- [About](https://flowdigitallab.it/it/chi-siamo)
-- [Blog](https://flowdigitallab.it/it/blog): guides on web design, branding and launch checklists.
-- [Contact](https://flowdigitallab.it/it/contatti): project request form, replies within 24 hours.
+- [Home](https://www.flowdigitallab.it/it)
+- [Services](https://www.flowdigitallab.it/it/servizi)
+- [Projects](https://www.flowdigitallab.it/it/progetti): the portfolio is under construction; case studies are published only when real and verifiable.
+- [About](https://www.flowdigitallab.it/it/chi-siamo)
+- [Blog](https://www.flowdigitallab.it/it/blog): guides on web design, branding and launch checklists.
+- [Contact](https://www.flowdigitallab.it/it/contatti): project request form, replies within 24 hours.
 
 ## English versions
 
-- [Home](https://flowdigitallab.it/en)
-- [Services](https://flowdigitallab.it/en/services)
-- [Projects](https://flowdigitallab.it/en/projects)
-- [About](https://flowdigitallab.it/en/about)
-- [Blog](https://flowdigitallab.it/en/blog)
-- [Contact](https://flowdigitallab.it/en/contact)
+- [Home](https://www.flowdigitallab.it/en)
+- [Services](https://www.flowdigitallab.it/en/services)
+- [Projects](https://www.flowdigitallab.it/en/projects)
+- [About](https://www.flowdigitallab.it/en/about)
+- [Blog](https://www.flowdigitallab.it/en/blog)
+- [Contact](https://www.flowdigitallab.it/en/contact)
 
 ## Contact
 

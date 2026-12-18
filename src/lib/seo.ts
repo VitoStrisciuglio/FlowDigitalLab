@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { getPathname } from '@/i18n/navigation';
 import { routing, type Locale } from '@/i18n/routing';
 
-export const SITE_URL = 'https://flowdigitallab.it';
+export const SITE_URL = 'https://www.flowdigitallab.it';
 export const SITE_NAME = 'Flow Digital Lab';
 export const CONTACT_EMAIL = 'info@flowdigitallab.it';
 export const WHATSAPP_NUMBER = '393273315926';
