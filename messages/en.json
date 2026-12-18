@@ -534,6 +534,23 @@
         "typeRequired": "Select a project type.",
         "messageMin": "Describe the project in at least 20 characters.",
         "privacyRequired": "You must accept the Privacy Policy to submit."
+      },
+      "choice": {
+        "title": "How would you like to send your request?",
+        "text": "We prepared the message with the details you entered. Choose where to send it.",
+        "whatsapp": "Send on WhatsApp",
+        "whatsappHint": "WhatsApp opens with the message ready.",
+        "email": "Send by email",
+        "emailHint": "We receive it right away and reply by email.",
+        "cancel": "Cancel and edit",
+        "whatsappOpened": "WhatsApp is open: press send to deliver the message.",
+        "wa": {
+          "greeting": "Hi, I'm {name}.",
+          "email": "Email",
+          "company": "Company",
+          "project": "Project",
+          "budget": "Budget"
+        }
       }
     }
   },

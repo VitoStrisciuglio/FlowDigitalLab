@@ -340,6 +340,15 @@
 @media (min-width: 768px) { .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .footer-brand { grid-column: 1 / -1; } .footer-bottom { grid-auto-flow: column; justify-content: space-between; align-items: center; } }
 @media (min-width: 1024px) { .footer-grid { grid-template-columns: 1.4fr 1fr 1.2fr 1.2fr; } .footer-brand { grid-column: auto; } }
 
+/* ---------- Send-choice dialog (contact form) ---------- */
+.choice-dialog { margin: auto; width: min(92vw, 460px); padding: var(--space-5); border: 1px solid var(--border-strong); border-radius: var(--radius-md); background: var(--bg-canvas); color: var(--ink-primary); }
+.choice-dialog::backdrop { background: rgb(15 23 42 / 0.55); }
+.choice-title { font-size: var(--text-h3); margin-bottom: var(--space-2); }
+.choice-text { color: var(--ink-secondary); margin-bottom: var(--space-4); }
+.choice-actions { display: grid; gap: var(--space-2); justify-items: start; }
+.choice-actions .field-hint { margin-bottom: var(--space-2); }
+.choice-cancel { background: none; border: 0; cursor: pointer; margin-top: var(--space-2); }
+
 @media print {
   .reveal { animation: none !important; opacity: 1 !important; transform: none !important; }
   .site-header, .fab, .menu { display: none !important; }

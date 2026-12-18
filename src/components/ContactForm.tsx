@@ -5,10 +5,11 @@ import { ArrowUpRight, Loader2 } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import { BUDGETS, PROJECT_TYPES, contactSchema } from '@/lib/contact-schema';
-import { CONTACT_EMAIL } from '@/lib/seo';
+import { CONTACT_EMAIL, WHATSAPP_NUMBER } from '@/lib/seo';
 
 type Field = 'name' | 'email' | 'company' | 'projectType' | 'budget' | 'message' | 'privacy';
-type Status = 'idle' | 'sending' | 'success' | 'error' | 'rateLimited';
+type Status = 'idle' | 'sending' | 'success' | 'whatsapp' | 'error' | 'rateLimited';
+type Parsed = ReturnType<typeof contactSchema.parse>;
 
 const EMPTY = { name: '', email: '', company: '', projectType: '', budget: '', message: '', privacy: false, website: '' };
 
@@ -23,6 +24,8 @@ export default function ContactForm() {
     const [status, setStatus] = useState<Status>('idle');
     const startedAt = useRef(0);
     const formRef = useRef<HTMLFormElement>(null);
+    const dialogRef = useRef<HTMLDialogElement>(null);
+    const [pending, setPending] = useState<Parsed | null>(null);
 
     useEffect(() => {
         startedAt.current = Date.now();
@@ -51,17 +54,48 @@ export default function ContactForm() {
             return;
         }
 
+        // Valid: ask where to send it (WhatsApp or email) before doing anything.
         setErrors({});
+        setStatus('idle');
+        setPending(parsed.data);
+        dialogRef.current?.showModal();
+    };
+
+    const closeDialog = () => dialogRef.current?.close();
+
+    const sendWhatsApp = () => {
+        if (!pending) return;
+        const label = (k: string) => t(`choice.wa.${k}`);
+        const lines = [
+            t('choice.wa.greeting', { name: pending.name }),
+            `${label('email')}: ${pending.email}`,
+            ...(pending.company ? [`${label('company')}: ${pending.company}`] : []),
+            `${label('project')}: ${t(`types.${pending.projectType}`)}`,
+            ...(pending.budget ? [`${label('budget')}: ${t(`budgets.${pending.budget}`)}`] : []),
+            '',
+            pending.message,
+        ];
+        window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`, '_blank', 'noopener');
+        closeDialog();
+        setStatus('whatsapp');
+        setValues(EMPTY);
+        setPending(null);
+    };
+
+    const sendEmail = async () => {
+        if (!pending || status === 'sending') return;
+        closeDialog();
         setStatus('sending');
         try {
             const res = await fetch('/api/contact', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ ...parsed.data, website: values.website, startedAt: startedAt.current }),
+                body: JSON.stringify({ ...pending, website: values.website, startedAt: startedAt.current }),
             });
             if (res.ok) {
                 setStatus('success');
                 setValues(EMPTY);
+                setPending(null);
                 startedAt.current = Date.now();
             } else {
                 setStatus(res.status === 429 ? 'rateLimited' : 'error');
@@ -147,12 +181,28 @@ export default function ContactForm() {
                 </button>
                 <div className="form-status" role="status" aria-live="polite">
                     {status === 'success' && <p className="status-ok">{t('success')}</p>}
+                    {status === 'whatsapp' && <p className="status-ok">{t('choice.whatsappOpened')}</p>}
                     {status === 'rateLimited' && <p className="status-error">{t('rateLimited')}</p>}
                     {status === 'error' && (
                         <p className="status-error">{t('error')} <a className="link" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
                     )}
                 </div>
             </div>
+            <dialog ref={dialogRef} className="choice-dialog" aria-labelledby="choice-title" onClose={() => setPending(null)}>
+                <h2 id="choice-title" className="choice-title">{t('choice.title')}</h2>
+                <p className="choice-text">{t('choice.text')}</p>
+                <div className="choice-actions">
+                    <button type="button" className="btn btn-primary" onClick={sendWhatsApp}>
+                        {t('choice.whatsapp')} <ArrowUpRight className="btn-icon" aria-hidden="true" />
+                    </button>
+                    <p className="field-hint">{t('choice.whatsappHint')}</p>
+                    <button type="button" className="btn btn-secondary" onClick={sendEmail}>
+                        {t('choice.email')} <ArrowUpRight className="btn-icon" aria-hidden="true" />
+                    </button>
+                    <p className="field-hint">{t('choice.emailHint')}</p>
+                    <button type="button" className="link choice-cancel" onClick={closeDialog}>{t('choice.cancel')}</button>
+                </div>
+            </dialog>
         </form>
     );
 }

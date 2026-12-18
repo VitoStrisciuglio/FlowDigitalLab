@@ -5,8 +5,8 @@ import { contactSchema } from '@/lib/contact-schema';
 
 /**
  * Contact endpoint (Vercel serverless function). Validates input, applies
- * three anti-spam layers and forwards the request by email through SMTP
- * (SMTP_HOST/PORT/USER/PASS) or, if SMTP is not configured, Resend.
+ * three anti-spam layers and forwards the request by email through Resend
+ * (RESEND_API_KEY) or, if it is not configured, SMTP (SMTP_HOST/PORT/USER/PASS).
  * It never reports success unless Resend accepted the message.
  *
  * Anti-spam: (1) hidden honeypot field, (2) minimum fill time, (3) per-IP
@@ -61,25 +61,12 @@ interface Mailer {
 }
 
 /**
- * SMTP is preferred (the credentials already exist in the Vercel project);
- * Resend is the fallback. Returns null when neither is configured.
+ * Resend is preferred when RESEND_API_KEY is set; SMTP is the fallback. Returns null when neither is configured.
  * The sender must be the authenticated SMTP user.
  */
 function createMailer(): Mailer | null {
     const to = process.env.CONTACT_TO_EMAIL || process.env.ADMIN_EMAIL || 'vitostri89@gmail.com';
     const { SMTP_HOST, SMTP_USER, SMTP_PASS } = process.env;
-
-    if (SMTP_HOST && SMTP_USER && SMTP_PASS) {
-        const port = Number(process.env.SMTP_PORT) || 465;
-        const transport = nodemailer.createTransport({
-            host: SMTP_HOST,
-            port,
-            secure: port === 465,
-            auth: { user: SMTP_USER, pass: SMTP_PASS },
-        });
-        const from = process.env.CONTACT_FROM_EMAIL || `"Flow Digital Lab" <${SMTP_USER}>`;
-        return { to, send: async (mail) => { await transport.sendMail({ from, ...mail }); } };
-    }
 
     const apiKey = process.env.RESEND_API_KEY;
     if (apiKey) {
@@ -93,6 +80,19 @@ function createMailer(): Mailer | null {
             },
         };
     }
+
+    if (SMTP_HOST && SMTP_USER && SMTP_PASS) {
+        const port = Number(process.env.SMTP_PORT) || 465;
+        const transport = nodemailer.createTransport({
+            host: SMTP_HOST,
+            port,
+            secure: port === 465,
+            auth: { user: SMTP_USER, pass: SMTP_PASS },
+        });
+        const from = process.env.CONTACT_FROM_EMAIL || `"Flow Digital Lab" <${SMTP_USER}>`;
+        return { to, send: async (mail) => { await transport.sendMail({ from, ...mail }); } };
+    }
+
     return null;
 }
 

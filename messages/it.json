@@ -534,6 +534,23 @@
         "typeRequired": "Seleziona una tipologia di progetto.",
         "messageMin": "Descrivi il progetto in almeno 20 caratteri.",
         "privacyRequired": "Per inviare devi accettare la Privacy Policy."
+      },
+      "choice": {
+        "title": "Come vuoi inviare la richiesta?",
+        "text": "Abbiamo preparato il messaggio con i dati che hai inserito. Scegli dove mandarlo.",
+        "whatsapp": "Invia su WhatsApp",
+        "whatsappHint": "Si apre WhatsApp con il messaggio già pronto.",
+        "email": "Invia via email",
+        "emailHint": "Lo riceviamo subito e ti rispondiamo per email.",
+        "cancel": "Annulla e modifica",
+        "whatsappOpened": "Ti abbiamo aperto WhatsApp: premi invio per mandare il messaggio.",
+        "wa": {
+          "greeting": "Ciao, sono {name}.",
+          "email": "Email",
+          "company": "Azienda",
+          "project": "Progetto",
+          "budget": "Budget"
+        }
       }
     }
   },
