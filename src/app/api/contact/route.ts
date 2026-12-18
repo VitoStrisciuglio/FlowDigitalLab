@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { Resend } from 'resend';
 import nodemailer from 'nodemailer';
+import { checkBotId } from 'botid/server';
 import { contactSchema } from '@/lib/contact-schema';
 
 /**
@@ -103,6 +104,12 @@ const row = (label: string, value: string) =>
     `<tr><td style="padding:6px 16px 6px 0;color:#475569;vertical-align:top;font-size:13px;text-transform:uppercase;letter-spacing:.06em">${label}</td><td style="padding:6px 0;color:#0F172A">${value}</td></tr>`;
 
 export async function POST(request: Request) {
+    // Vercel BotID: invisible challenge solved by the browser; rejects automated clients.
+    const verification = await checkBotId();
+    if (verification.isBot) {
+        return NextResponse.json({ code: 'forbidden' }, { status: 403 });
+    }
+
     let body: Record<string, unknown>;
     try {
         body = await request.json();

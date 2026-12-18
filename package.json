@@ -10,6 +10,8 @@
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
+    "@vercel/speed-insights": "^2.1.1",
+    "botid": "^1.5.16",
     "gray-matter": "^4.0.3",
     "lucide-react": "^0.563.0",
     "next": "^15.1.4",
