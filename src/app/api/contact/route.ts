@@ -1,10 +1,12 @@
 import { NextResponse } from 'next/server';
 import { Resend } from 'resend';
+import nodemailer from 'nodemailer';
 import { contactSchema } from '@/lib/contact-schema';
 
 /**
  * Contact endpoint (Vercel serverless function). Validates input, applies
- * three anti-spam layers and forwards the request by email through Resend.
+ * three anti-spam layers and forwards the request by email through SMTP
+ * (SMTP_HOST/PORT/USER/PASS) or, if SMTP is not configured, Resend.
  * It never reports success unless Resend accepted the message.
  *
  * Anti-spam: (1) hidden honeypot field, (2) minimum fill time, (3) per-IP
@@ -46,6 +48,54 @@ function rateLimited(ip: string): boolean {
     return false;
 }
 
+interface OutgoingMail {
+    to: string;
+    subject: string;
+    html: string;
+    replyTo?: string;
+}
+
+interface Mailer {
+    to: string;
+    send: (mail: OutgoingMail) => Promise<void>;
+}
+
+/**
+ * SMTP is preferred (the credentials already exist in the Vercel project);
+ * Resend is the fallback. Returns null when neither is configured.
+ * The sender must be the authenticated SMTP user.
+ */
+function createMailer(): Mailer | null {
+    const to = process.env.CONTACT_TO_EMAIL || process.env.ADMIN_EMAIL || 'vitostri89@gmail.com';
+    const { SMTP_HOST, SMTP_USER, SMTP_PASS } = process.env;
+
+    if (SMTP_HOST && SMTP_USER && SMTP_PASS) {
+        const port = Number(process.env.SMTP_PORT) || 465;
+        const transport = nodemailer.createTransport({
+            host: SMTP_HOST,
+            port,
+            secure: port === 465,
+            auth: { user: SMTP_USER, pass: SMTP_PASS },
+        });
+        const from = process.env.CONTACT_FROM_EMAIL || `"Flow Digital Lab" <${SMTP_USER}>`;
+        return { to, send: async (mail) => { await transport.sendMail({ from, ...mail }); } };
+    }
+
+    const apiKey = process.env.RESEND_API_KEY;
+    if (apiKey) {
+        const resend = new Resend(apiKey);
+        const from = process.env.CONTACT_FROM_EMAIL || 'Flow Digital Lab <onboarding@resend.dev>';
+        return {
+            to,
+            send: async (mail) => {
+                const { error } = await resend.emails.send({ from, ...mail });
+                if (error) throw new Error(error.message);
+            },
+        };
+    }
+    return null;
+}
+
 const escapeHtml = (value: string) =>
     value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 
@@ -80,23 +130,15 @@ export async function POST(request: Request) {
         return NextResponse.json({ code: 'invalid_input', issues: parsed.error.issues.map((i) => ({ path: i.path, message: i.message })) }, { status: 400 });
     }
 
-    const apiKey = process.env.RESEND_API_KEY;
-    if (!apiKey) {
-        console.error('RESEND_API_KEY is not configured');
+    const { name, email, company, projectType, budget, message } = parsed.data;
+    const mailer = createMailer();
+    if (!mailer) {
+        console.error('No mail transport configured: set SMTP_HOST/SMTP_USER/SMTP_PASS or RESEND_API_KEY');
         return NextResponse.json({ code: 'not_configured' }, { status: 503 });
     }
 
-    const { name, email, company, projectType, budget, message } = parsed.data;
-    const resend = new Resend(apiKey);
-    const to = process.env.CONTACT_TO_EMAIL || 'vitostri89@gmail.com';
-    const from = process.env.CONTACT_FROM_EMAIL || 'Flow Digital Lab <onboarding@resend.dev>';
-
-    const { error } = await resend.emails.send({
-        from,
-        to,
-        replyTo: email,
-        subject: `Nuova richiesta da ${name} [${projectType}]`,
-        html: `<div style="font-family:Arial,sans-serif;max-width:640px;padding:24px;color:#0F172A">
+    const subject = `Nuova richiesta da ${name.replace(/[\r\n]+/g, ' ')} [${projectType}]`;
+    const html = `<div style="font-family:Arial,sans-serif;max-width:640px;padding:24px;color:#0F172A">
             <h2 style="margin:0 0 16px">Nuova richiesta dal sito</h2>
             <table style="border-collapse:collapse">
               ${row('Nome', escapeHtml(name))}
@@ -107,25 +149,28 @@ export async function POST(request: Request) {
             </table>
             <hr style="border:0;border-top:1px solid #E2E8F0;margin:20px 0" />
             <p style="white-space:pre-wrap;margin:0">${escapeHtml(message)}</p>
-          </div>`,
-    });
+          </div>`;
 
-    if (error) {
-        console.error('Resend rejected the contact email:', error);
+    try {
+        await mailer.send({ to: mailer.to, replyTo: email, subject, html });
+    } catch (error) {
+        console.error('Contact email was not sent:', error);
         return NextResponse.json({ code: 'send_failed' }, { status: 502 });
     }
 
     // Courtesy confirmation. A failure here must not fail the request.
-    const ack = await resend.emails.send({
-        from,
-        to: email,
-        subject: 'Abbiamo ricevuto la tua richiesta - Flow Digital Lab',
-        html: `<div style="font-family:Arial,sans-serif;max-width:560px;padding:32px;background:#0F172A;color:#FFFFFF">
+    try {
+        await mailer.send({
+            to: email,
+            subject: 'Abbiamo ricevuto la tua richiesta - Flow Digital Lab',
+            html: `<div style="font-family:Arial,sans-serif;max-width:560px;padding:32px;background:#0F172A;color:#FFFFFF">
             <h1 style="margin:0 0 20px;font-size:20px;letter-spacing:.02em">FLOW DIGITAL LAB</h1>
             <p style="line-height:1.6;color:#CBD5E1">Ciao ${escapeHtml(name)}, grazie per averci scritto. Ti rispondiamo entro 24 ore.</p>
           </div>`,
-    });
-    if (ack.error) console.warn('Confirmation email not sent:', ack.error);
+        });
+    } catch (error) {
+        console.warn('Confirmation email not sent:', error);
+    }
 
     return NextResponse.json({ ok: true }, { status: 200 });
 }

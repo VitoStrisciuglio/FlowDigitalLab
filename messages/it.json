@@ -19,7 +19,8 @@
     "mainLabel": "Navigazione principale",
     "menu": "Apri il menu",
     "close": "Chiudi il menu",
-    "mobileLabel": "Menu di navigazione"
+    "mobileLabel": "Menu di navigazione",
+    "pricing": "Prezzi"
   },
   "hero": {
     "label": "Digital Creative & Technology Studio",
@@ -708,5 +709,231 @@
         }
       ]
     }
+  },
+  "pricingPage": {
+    "seoTitle": "Prezzi e contratto: landing, gestionale ed e-commerce",
+    "seoDescription": "Landing page da 300 €, gestionale o e-commerce da 1.000 €. Manutenzione da 30 €/mese. Prezzi chiari e contratto completo, senza sorprese.",
+    "label": "Prezzi",
+    "title": "Prezzi chiari. Contratto chiaro.",
+    "lead": "Tre soluzioni a prezzo fisso, con manutenzione mensile opzionale. Sotto trovi anche il contratto completo, scritto per intero prima che tu firmi qualsiasi cosa.",
+    "plansLabel": "Pacchetti",
+    "plansTitle": "Scegli cosa ti serve.",
+    "plansIntro": "Prezzi IVA esclusa. Il costo di realizzazione si paga una volta sola; la manutenzione è un abbonamento mensile facoltativo.",
+    "setup": "Realizzazione",
+    "oneOff": "una tantum",
+    "maintenance": "Manutenzione",
+    "perMonth": "/mese",
+    "includes": "Incluso nella realizzazione",
+    "maintenanceIncludes": "Inclusa nella manutenzione",
+    "cta": "Richiedi questo pacchetto",
+    "plans": [
+      {
+        "name": "Landing page",
+        "tagline": "Una pagina che converte: un'offerta, un'azione.",
+        "setup": "300",
+        "monthly": "30",
+        "features": [
+          "Sito di una pagina, responsive e veloce",
+          "Design su misura con la tua identità visiva",
+          "Modulo di contatto e pulsante WhatsApp",
+          "SEO di base e meta tag per i social",
+          "Pubblicazione su dominio e hosting",
+          "Due round di revisioni sul design"
+        ],
+        "maintenanceFeatures": [
+          "Hosting, certificato SSL e aggiornamenti tecnici",
+          "Backup periodici e monitoraggio",
+          "Piccole modifiche a testi e immagini",
+          "Assistenza via email e WhatsApp"
+        ]
+      },
+      {
+        "name": "Gestionale",
+        "tagline": "Il software su misura per organizzare il tuo lavoro.",
+        "setup": "1.000",
+        "monthly": "150",
+        "featured": true,
+        "features": [
+          "Applicazione web su misura con accesso riservato",
+          "Gestione di utenti, ruoli e permessi",
+          "Archivi, anagrafiche e flussi di lavoro concordati",
+          "Dashboard, filtri ed esportazione dei dati",
+          "Interfaccia responsive per computer e smartphone",
+          "Formazione iniziale e documentazione d'uso"
+        ],
+        "maintenanceFeatures": [
+          "Hosting, database e aggiornamenti di sicurezza",
+          "Backup giornalieri e monitoraggio",
+          "Correzione di errori e piccoli miglioramenti",
+          "Assistenza prioritaria"
+        ]
+      },
+      {
+        "name": "E-commerce",
+        "tagline": "Il tuo negozio online, pronto a vendere.",
+        "setup": "1.000",
+        "monthly": "150",
+        "features": [
+          "Catalogo prodotti, categorie e varianti",
+          "Carrello, checkout e pagamenti online",
+          "Gestione ordini, spedizioni e clienti",
+          "Pagine legali e conformità e-commerce di base",
+          "SEO di base e design responsive",
+          "Formazione iniziale sull'uso del pannello"
+        ],
+        "maintenanceFeatures": [
+          "Hosting, database e aggiornamenti di sicurezza",
+          "Backup giornalieri e monitoraggio",
+          "Correzione di errori e piccoli miglioramenti",
+          "Assistenza prioritaria"
+        ]
+      }
+    ],
+    "notesTitle": "Cosa non è compreso",
+    "notes": [
+      "Il dominio, le licenze di terze parti e le commissioni dei fornitori di pagamento sono a carico del cliente.",
+      "Funzioni non previste nel preventivo (integrazioni, moduli aggiuntivi, nuove pagine) si quotano a parte, prima di iniziare.",
+      "La manutenzione non è obbligatoria: puoi attivarla alla consegna o in un secondo momento."
+    ],
+    "contract": {
+      "label": "Contratto",
+      "title": "Il contratto, per intero.",
+      "intro": "Questo è il testo che regola ogni progetto. Vale insieme al preventivo accettato, che indica il pacchetto scelto, le funzioni, i tempi e il prezzo. Leggilo con calma: se qualcosa non ti è chiaro, scrivici prima di accettare.",
+      "updated": "Versione 1.0, ultimo aggiornamento: dicembre 2026",
+      "sections": [
+        {
+          "heading": "Art. 1 · Parti e oggetto",
+          "body": "Il contratto è concluso tra **Vito Strisciuglio**, che opera con il nome Flow Digital Lab, con sede a Bari (di seguito il **Fornitore**), e il soggetto che accetta il preventivo (di seguito il **Cliente**). Il Fornitore si obbliga a realizzare, per il Cliente, uno dei seguenti prodotti digitali:",
+          "list": [
+            "**Landing page:** sito web di una pagina con finalità promozionali o di contatto.",
+            "**Gestionale:** applicazione web su misura per la gestione di dati e processi del Cliente.",
+            "**E-commerce:** negozio online con catalogo, carrello, ordini e pagamenti."
+          ],
+          "footer": "Il Cliente può affidare al Fornitore, a pagamento, anche la manutenzione del prodotto secondo l'Art. 6. L'oggetto preciso, le funzioni e le specifiche sono quelli indicati nel preventivo accettato, che fa parte integrante del contratto."
+        },
+        {
+          "heading": "Art. 2 · Conclusione del contratto e documenti",
+          "body": "Il contratto si perfeziona quando il Cliente accetta il preventivo per iscritto (anche via email o con altro mezzo tracciabile) e, ove richiesto, versa l'acconto. In caso di contrasto, prevale nell'ordine: il preventivo accettato, questo contratto, i Termini e Condizioni del sito.",
+          "footer": "Il Cliente dichiara di avere i poteri per obbligarsi. Se agisce per una società, ne risponde come legale rappresentante o procuratore."
+        },
+        {
+          "heading": "Art. 3 · Corrispettivi",
+          "body": "I corrispettivi di realizzazione sono, salvo diverso importo indicato nel preventivo accettato:",
+          "list": [
+            "**Landing page:** 300,00 € una tantum.",
+            "**Gestionale:** 1.000,00 € una tantum.",
+            "**E-commerce:** 1.000,00 € una tantum."
+          ],
+          "footer": "Tutti gli importi sono al netto di IVA e di eventuali ritenute e contributi, che si applicano nella misura di legge. Le funzioni non previste nel preventivo sono quotate a parte e iniziate solo dopo l'approvazione scritta del Cliente."
+        },
+        {
+          "heading": "Art. 4 · Pagamenti, fatturazione e ritardi",
+          "body": "Salvo diverso accordo nel preventivo, il pagamento della realizzazione avviene così:",
+          "list": [
+            "**Acconto del 50%** alla conferma del preventivo, prima dell'avvio dei lavori.",
+            "**Saldo del 50%** alla consegna del prodotto in versione pronta alla pubblicazione, entro 7 giorni dalla fattura.",
+            "**Metodi:** bonifico bancario, PayPal o carta di credito.",
+            "**Fatturazione:** il Fornitore emette fattura elettronica per ogni pagamento."
+          ],
+          "footer": "In caso di ritardo, decorrono gli interessi moratori nella misura prevista dal D.Lgs. 231/2002 per le transazioni commerciali e, per i consumatori, gli interessi legali. Il Fornitore può sospendere i lavori e la pubblicazione fino al pagamento di quanto scaduto, dandone comunicazione scritta. Il mancato pagamento del saldo impedisce il trasferimento dei diritti di cui all'Art. 9."
+        },
+        {
+          "heading": "Art. 5 · Tempi di realizzazione e collaborazione del Cliente",
+          "body": "I tempi di consegna sono indicati nel preventivo e sono stimati in buona fede. Decorrono dal ricevimento dell'acconto e di tutti i materiali necessari (testi, loghi, immagini, accessi, dati). Il Cliente si impegna a:",
+          "list": [
+            "fornire materiali e informazioni complete, corrette e libere da diritti di terzi;",
+            "rispondere alle richieste e fornire i feedback entro 5 giorni lavorativi;",
+            "nominare un referente per l'approvazione delle fasi."
+          ],
+          "footer": "I ritardi dovuti a materiali mancanti, feedback tardivi o modifiche richieste in corso d'opera prolungano i tempi di consegna in misura corrispondente e non costituiscono inadempimento del Fornitore. Se il Cliente non risponde per oltre 30 giorni, il Fornitore può considerare il progetto in pausa e fatturare le fasi già svolte."
+        },
+        {
+          "heading": "Art. 6 · Manutenzione (servizio facoltativo)",
+          "body": "La manutenzione è un servizio opzionale ad abbonamento mensile, attivabile alla consegna o in seguito, con questi canoni:",
+          "list": [
+            "**Landing page:** 30,00 € al mese.",
+            "**Gestionale o e-commerce:** 150,00 € al mese."
+          ],
+          "footer": "Il canone è fatturato mensilmente in anticipo, salvo diverso accordo, e comprende hosting, aggiornamenti tecnici e di sicurezza, backup, monitoraggio, correzione di errori di funzionamento (bug) imputabili al Fornitore e assistenza ordinaria, nei limiti descritti nel pacchetto scelto. Sono esclusi sviluppi di nuove funzioni, nuovi contenuti, redesign e interventi causati da modifiche del Cliente o di terzi: si quotano a parte. Il servizio ha durata mensile e si rinnova tacitamente di mese in mese. Ciascuna parte può recedere con un preavviso scritto di 30 giorni, con effetto dalla fine del mese in corso; il canone già pagato non è rimborsabile per il periodo residuo. Il Fornitore può adeguare i canoni con un preavviso scritto di 60 giorni: se il Cliente non accetta, può recedere prima che l'adeguamento si applichi. Se la manutenzione cessa, il Cliente può chiedere il trasferimento del prodotto su un proprio hosting (Art. 9), con eventuali costi di migrazione preventivamente concordati."
+        },
+        {
+          "heading": "Art. 7 · Revisioni, consegna e accettazione",
+          "body": "Il corrispettivo di realizzazione include due round di revisioni sul design. Ulteriori revisioni, o modifiche sostanziali dopo l'approvazione di una fase, si quotano a parte e possono variare i tempi.",
+          "footer": "Alla consegna il Cliente ha 10 giorni per verificare il prodotto e segnalare per iscritto i difetti di conformità rispetto al preventivo. Il Fornitore li corregge senza costi aggiuntivi in tempi ragionevoli. Trascorso il termine senza contestazioni, il prodotto si considera accettato. La messa in produzione o l'uso del prodotto da parte del Cliente equivale ad accettazione."
+        },
+        {
+          "heading": "Art. 8 · Garanzia sui difetti",
+          "body": "Per 30 giorni dalla consegna il Fornitore corregge gratuitamente i difetti di funzionamento riconducibili al proprio lavoro, anche senza manutenzione attiva. Dopo tale periodo la correzione è inclusa solo se la manutenzione è attiva, altrimenti si quota a parte.",
+          "footer": "La garanzia non copre difetti causati da modifiche del Cliente o di terzi, uso improprio, malfunzionamenti di servizi esterni (hosting, dominio, gateway di pagamento, API di terzi), mancati aggiornamenti dovuti al rifiuto del Cliente, o eventi non prevedibili. Sono salvi i diritti inderogabili del consumatore."
+        },
+        {
+          "heading": "Art. 9 · Proprietà intellettuale",
+          "body": "Fino al pagamento integrale del corrispettivo, tutti i materiali prodotti restano di proprietà del Fornitore e il Cliente non può pubblicarli né utilizzarli in produzione. Con il pagamento integrale il Fornitore cede al Cliente i diritti di utilizzazione economica sui deliverable realizzati su misura, inclusi grafiche e codice sorgente specifico del progetto, per la durata di legge e senza limiti territoriali.",
+          "list": [
+            "**Componenti di terzi:** librerie, framework, font, immagini e software open source restano sotto la loro licenza, che il Cliente si impegna a rispettare.",
+            "**Know-how:** il Fornitore mantiene la titolarità di strumenti, metodi e componenti generici riutilizzabili, già esistenti o sviluppati in autonomia.",
+            "**Portfolio:** il Fornitore può mostrare il lavoro nel proprio portfolio. Nome e logo del Cliente sono citati solo con il suo consenso, salvo NDA.",
+            "**Materiali del Cliente:** il Cliente garantisce di averne i diritti e manleva il Fornitore da pretese di terzi derivanti dal loro uso."
+          ]
+        },
+        {
+          "heading": "Art. 10 · Hosting, dominio e servizi di terzi",
+          "body": "Dominio, hosting, servizi di posta, piattaforme di pagamento e altri servizi di terzi sono regolati dai relativi contratti. Se li gestisce il Fornitore per conto del Cliente, lo fa a nome e nell'interesse del Cliente, che ne resta titolare e ne sopporta i costi. Il Fornitore non risponde di interruzioni, limitazioni o variazioni di prezzo imposte dai fornitori terzi. Il Cliente riceve, su richiesta, le credenziali di amministrazione e può trasferire i servizi a un altro fornitore."
+        },
+        {
+          "heading": "Art. 11 · Dati personali e sicurezza",
+          "body": "Il Cliente è titolare del trattamento dei dati personali raccolti tramite il prodotto (clienti, utenti, ordini). Quando il Fornitore tratta tali dati per erogare hosting, manutenzione o assistenza, agisce come responsabile del trattamento ai sensi dell'art. 28 del Regolamento (UE) 2016/679 (GDPR) e si impegna a:",
+          "list": [
+            "trattare i dati solo su istruzione documentata del Cliente e per le finalità del contratto;",
+            "adottare misure di sicurezza adeguate e vincolare alla riservatezza chi vi accede;",
+            "ricorrere a sub-responsabili (ad esempio il provider di hosting) solo nel rispetto del GDPR e informando il Cliente su richiesta;",
+            "assistere il Cliente nelle richieste degli interessati e informarlo senza ritardo di eventuali violazioni dei dati (data breach);",
+            "cancellare o restituire i dati alla fine del servizio, salvo obblighi di legge."
+          ],
+          "footer": "Il Cliente resta responsabile di informative, basi giuridiche, banner cookie e adempimenti verso gli interessati, salvo che il Fornitore li abbia inclusi per iscritto nel preventivo. Per il trattamento dei dati del Cliente come contatto commerciale vale la Privacy Policy del sito."
+        },
+        {
+          "heading": "Art. 12 · Riservatezza",
+          "body": "Ciascuna parte tiene riservate le informazioni non pubbliche dell'altra, ricevute in occasione del contratto, e le usa solo per eseguirlo. L'obbligo dura per tutta la durata del contratto e per 3 anni dopo la sua cessazione, e non si applica alle informazioni già pubbliche, già note o che la legge o un'autorità imponga di comunicare."
+        },
+        {
+          "heading": "Art. 13 · Limitazione di responsabilità",
+          "body": "Il Fornitore risponde nei limiti della diligenza professionale richiesta. Salvo dolo o colpa grave e nei limiti consentiti dalla legge:",
+          "list": [
+            "il Fornitore non risponde di danni indiretti o consequenziali, mancati guadagni, perdita di dati non coperti da backup o perdita di opportunità commerciali;",
+            "la responsabilità complessiva è limitata all'importo effettivamente pagato dal Cliente nei 12 mesi precedenti l'evento;",
+            "il Fornitore non garantisce risultati commerciali, posizionamento sui motori di ricerca o volumi di vendita."
+          ],
+          "footer": "Nulla in questo articolo limita la responsabilità che non può essere esclusa per legge né i diritti inderogabili del consumatore."
+        },
+        {
+          "heading": "Art. 14 · Recesso, sospensione e risoluzione",
+          "body": "**Recesso del Cliente professionista:** il Cliente può recedere dalla realizzazione in qualsiasi momento con comunicazione scritta, pagando il lavoro già svolto, calcolato in proporzione allo stato di avanzamento, e le spese sostenute. L'acconto versato non è rimborsabile fino a concorrenza di tali importi.",
+          "list": [
+            "**Consumatore:** se il Cliente è un consumatore e il contratto è concluso a distanza, ha diritto di recedere entro 14 giorni dalla conclusione, ai sensi degli artt. 52 e ss. del Codice del Consumo (D.Lgs. 206/2005). Se chiede espressamente di iniziare i lavori prima della scadenza, in caso di recesso paga la parte di servizio già prestata (art. 57). Il diritto di recesso si perde a servizio completamente eseguito, se l'esecuzione è iniziata con il suo consenso espresso e con presa d'atto di tale perdita (art. 59).",
+            "**Risoluzione per inadempimento:** ciascuna parte può risolvere il contratto con diffida ad adempiere scritta di 15 giorni (art. 1454 c.c.) in caso di grave inadempimento. Il Fornitore può inoltre risolvere se il pagamento resta insoluto oltre 30 giorni dalla scadenza (clausola risolutiva espressa, art. 1456 c.c.).",
+            "**Effetti:** alla cessazione il Cliente paga quanto dovuto fino a quel momento; il Fornitore consegna il lavoro svolto, salvo quanto previsto dall'Art. 9 sul pagamento integrale."
+          ]
+        },
+        {
+          "heading": "Art. 15 · Forza maggiore",
+          "body": "Nessuna parte risponde di ritardi o inadempimenti dovuti a eventi imprevedibili e fuori dal proprio controllo (calamità, interruzioni di rete o di servizi di terzi, atti dell'autorità, malattia grave). La parte colpita informa l'altra tempestivamente e riprende l'esecuzione appena possibile. Se l'impedimento supera i 60 giorni, ciascuna parte può recedere senza penali, fatto salvo il pagamento del lavoro già svolto."
+        },
+        {
+          "heading": "Art. 16 · Comunicazioni, modifiche e cessione",
+          "body": "Le comunicazioni avvengono per email agli indirizzi indicati nel preventivo, e hanno valore se inviate all'ultimo indirizzo comunicato. Il Fornitore può aggiornare questo contratto per i contratti futuri, con effetto dalla pubblicazione e senza modificare i preventivi già accettati. Ogni altra modifica richiede forma scritta. Il Cliente non può cedere il contratto senza il consenso scritto del Fornitore. Se una clausola è nulla o inefficace, le altre restano valide. L'eventuale tolleranza di una parte non vale come rinuncia ai propri diritti."
+        },
+        {
+          "heading": "Art. 17 · Legge applicabile, foro e risoluzione delle controversie",
+          "body": "Il contratto è regolato dalla legge italiana. Le parti tentano prima una soluzione amichevole, comunicando per iscritto il motivo del contrasto. Per ogni controversia è competente in via esclusiva il **Foro di Bari**. Se il Cliente è un consumatore è competente il foro del suo luogo di residenza o domicilio, e restano salvi gli strumenti di risoluzione extragiudiziale previsti dalla legge.",
+          "footer": "Ai sensi degli artt. 1341 e 1342 del Codice Civile, il Cliente professionista dichiara di aver letto e di approvare specificamente le clausole: Art. 4 (ritardi e sospensione), Art. 5 (tempi e collaborazione), Art. 6 (rinnovo, recesso e adeguamento canoni), Art. 7 (accettazione tacita), Art. 8 (garanzia), Art. 13 (limitazione di responsabilità), Art. 14 (recesso e risoluzione), Art. 15 (forza maggiore) e Art. 17 (foro competente)."
+        }
+      ],
+      "contactNote": "Per ricevere il contratto in PDF o per domande sui termini, scrivi a",
+      "email": "info@flowdigitallab.it"
+    },
+    "ctaTitle1": "Pronto a partire?",
+    "ctaTitle2": "Chiedi il preventivo.",
+    "ctaText": "Raccontaci cosa ti serve: ti rispondiamo con un preventivo scritto, con il prezzo del pacchetto e i tempi."
   }
 }

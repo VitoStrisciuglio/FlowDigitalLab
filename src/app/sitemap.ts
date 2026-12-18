@@ -15,7 +15,7 @@ function entry(href: Href, lastModified?: string, locales: readonly string[] = r
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const staticHrefs: Href[] = ['/', '/services', '/projects', '/about', '/contact', '/blog', '/privacy', '/cookie', '/terms'];
+    const staticHrefs: Href[] = ['/', '/services', '/pricing', '/projects', '/about', '/contact', '/blog', '/privacy', '/cookie', '/terms'];
     const pages = staticHrefs.flatMap((h) => entry(h));
     const services = SERVICE_SLUGS.flatMap((slug) => entry({ pathname: '/services/[slug]', params: { slug } }));
     const bySlug = new Map<string, { date: string; locales: string[] }>();

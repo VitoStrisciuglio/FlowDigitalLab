@@ -20,6 +20,7 @@ export const routing = defineRouting({
         '/': '/',
         '/services': { it: '/servizi', en: '/services' },
         '/services/[slug]': { it: '/servizi/[slug]', en: '/services/[slug]' },
+        '/pricing': { it: '/prezzi', en: '/pricing' },
         '/projects': { it: '/progetti', en: '/projects' },
         '/about': { it: '/chi-siamo', en: '/about' },
         '/contact': { it: '/contatti', en: '/contact' },

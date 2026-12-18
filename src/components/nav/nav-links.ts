@@ -2,6 +2,7 @@
 export const PRIMARY_LINKS = [
     { href: '/', key: 'home' },
     { href: '/services', key: 'services' },
+    { href: '/pricing', key: 'pricing' },
     { href: '/projects', key: 'projects' },
     { href: '/about', key: 'about' },
     { href: '/contact', key: 'contact' },
