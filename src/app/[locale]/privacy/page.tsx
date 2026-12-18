@@ -3,6 +3,7 @@ import { buildMetadata } from '@/lib/seo';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Shield, Lock, Eye, Database, UserCheck, Mail } from 'lucide-react';
 import { renderBold } from '@/lib/renderBold';
+import { PEC_EMAIL } from '@/lib/seo';
 
 interface PrivacyPageProps {
     params: Promise<{ locale: string }>;
@@ -63,6 +64,7 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
                                     <div className="contact-box">
                                         <p><strong>Vito Strisciuglio - Flow Digital Lab</strong></p>
                                         <p>{tLegal('contactBoxEmailLabel')}: <a href="mailto:info@flowdigitallab.it">info@flowdigitallab.it</a></p>
+                                        <p>PEC: <a href={`mailto:${PEC_EMAIL}`}>{PEC_EMAIL}</a></p>
                                         <p>{tLegal('contactBoxInstagramLabel')}: <a href="https://instagram.com/flow_digital.lab" target="_blank" rel="noopener noreferrer">@flow_digital.lab</a></p>
                                     </div>
                                 )}

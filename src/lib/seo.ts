@@ -5,6 +5,7 @@ import { routing, type Locale } from '@/i18n/routing';
 export const SITE_URL = 'https://www.flowdigitallab.it';
 export const SITE_NAME = 'Flow Digital Lab';
 export const CONTACT_EMAIL = 'info@flowdigitallab.it';
+export const PEC_EMAIL = 'vito.stri@pec.cloud';
 export const WHATSAPP_NUMBER = '393273315926';
 export const INSTAGRAM_URL = 'https://instagram.com/flow_digital.lab';
 export const GITHUB_URL = 'https://github.com/flowdigitallab';

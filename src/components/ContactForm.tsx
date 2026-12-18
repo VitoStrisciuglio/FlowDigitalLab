@@ -108,18 +108,19 @@ export default function ContactForm() {
     const err = (f: Field) => (errors[f] ? t(`validation.${errors[f]}`) : undefined);
     const describe = (f: Field) => (errors[f] ? `${f}-error` : undefined);
     const optional = <span className="field-optional">{t('optional')}</span>;
+    const required = <span className="field-required" aria-hidden="true"> *</span>;
 
     return (
         <form ref={formRef} className="form" onSubmit={onSubmit} noValidate>
             <div className="field">
-                <label htmlFor="name">{t('nameLabel')}</label>
+                <label htmlFor="name">{t('nameLabel')}{required}</label>
                 <input id="name" name="name" type="text" autoComplete="name" value={values.name}
                     onChange={(e) => set('name', e.target.value)} aria-invalid={!!errors.name} aria-describedby={describe('name')} required />
                 {errors.name && <p id="name-error" className="field-error" role="alert">{err('name')}</p>}
             </div>
 
             <div className="field">
-                <label htmlFor="email">{t('emailLabel')}</label>
+                <label htmlFor="email">{t('emailLabel')}{required}</label>
                 <input id="email" name="email" type="email" autoComplete="email" inputMode="email" value={values.email}
                     onChange={(e) => set('email', e.target.value)} aria-invalid={!!errors.email} aria-describedby={describe('email')} required />
                 {errors.email && <p id="email-error" className="field-error" role="alert">{err('email')}</p>}
@@ -133,7 +134,7 @@ export default function ContactForm() {
 
             <div className="field-row">
                 <div className="field">
-                    <label htmlFor="projectType">{t('typeLabel')}</label>
+                    <label htmlFor="projectType">{t('typeLabel')}{required}</label>
                     <select id="projectType" name="projectType" value={values.projectType}
                         onChange={(e) => set('projectType', e.target.value)} aria-invalid={!!errors.projectType} aria-describedby={describe('projectType')} required>
                         <option value="">{t('typePlaceholder')}</option>
@@ -151,7 +152,7 @@ export default function ContactForm() {
             </div>
 
             <div className="field">
-                <label htmlFor="message">{t('messageLabel')}</label>
+                <label htmlFor="message">{t('messageLabel')}{required}</label>
                 <textarea id="message" name="message" rows={6} value={values.message}
                     onChange={(e) => set('message', e.target.value)} aria-invalid={!!errors.message}
                     aria-describedby={`message-hint${errors.message ? ' message-error' : ''}`} required />
@@ -168,12 +169,14 @@ export default function ContactForm() {
 
             <div className="field field-check">
                 <input id="privacy" name="privacy" type="checkbox" checked={values.privacy}
-                    onChange={(e) => set('privacy', e.target.checked)} aria-invalid={!!errors.privacy} aria-describedby={describe('privacy')} />
+                    onChange={(e) => set('privacy', e.target.checked)} aria-required="true" aria-invalid={!!errors.privacy} aria-describedby={describe('privacy')} />
                 <label htmlFor="privacy">
                     {t('privacyPrefix')} <Link href="/privacy" className="link">{t('privacyLink')}</Link> {t('privacySuffix')}
                 </label>
                 {errors.privacy && <p id="privacy-error" className="field-error" role="alert">{err('privacy')}</p>}
             </div>
+
+            <p className="field-hint">{t('requiredLegend')}</p>
 
             <div className="form-foot">
                 <button type="submit" className="btn btn-primary" disabled={status === 'sending'}>

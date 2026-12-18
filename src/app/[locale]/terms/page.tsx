@@ -3,6 +3,7 @@ import { buildMetadata } from '@/lib/seo';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { FileText, Scale, AlertCircle, CreditCard, RefreshCw, Gavel } from 'lucide-react';
 import { renderBold } from '@/lib/renderBold';
+import { PEC_EMAIL } from '@/lib/seo';
 
 interface TermsPageProps {
     params: Promise<{ locale: string }>;
@@ -63,6 +64,7 @@ export default async function TermsPage({ params }: TermsPageProps) {
                                 {section.contactBox && (
                                     <div className="contact-box">
                                         <p><strong>{tLegal('contactBoxEmailLabel')}:</strong> <a href="mailto:info@flowdigitallab.it">info@flowdigitallab.it</a></p>
+                                        <p><strong>PEC:</strong> <a href={`mailto:${PEC_EMAIL}`}>{PEC_EMAIL}</a></p>
                                     </div>
                                 )}
                             </article>

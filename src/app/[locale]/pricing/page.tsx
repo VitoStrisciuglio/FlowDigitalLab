@@ -119,7 +119,8 @@ export default async function PricingPage({ params }: PageProps) {
                     <div className="contact-box">
                         <p>
                             {t('contract.contactNote')}{' '}
-                            <a href={`mailto:${t('contract.email')}`}>{t('contract.email')}</a>
+                            <a href={`mailto:${t('contract.email')}`}>{t('contract.email')}</a>{' · PEC '}
+                            <a href={`mailto:${t('contract.pec')}`}>{t('contract.pec')}</a>
                         </p>
                     </div>
                 </div>

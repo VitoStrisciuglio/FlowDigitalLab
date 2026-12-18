@@ -1,7 +1,7 @@
 import { Github, Instagram, Mail } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
-import { CONTACT_EMAIL, GITHUB_URL, INSTAGRAM_URL } from '@/lib/seo';
+import { CONTACT_EMAIL, GITHUB_URL, INSTAGRAM_URL, PEC_EMAIL } from '@/lib/seo';
 import Logo from '@/components/brand/Logo';
 import { PRIMARY_LINKS } from '@/components/nav/nav-links';
 
@@ -55,6 +55,7 @@ export default function Footer() {
                         <h2 className="label footer-heading">{t('contactHeading')}</h2>
                         <ul role="list">
                             <li><a href={`mailto:${CONTACT_EMAIL}`} className="link">{CONTACT_EMAIL}</a></li>
+                            <li><a href={`mailto:${PEC_EMAIL}`} className="link">{t('pec')}: {PEC_EMAIL}</a></li>
                             <li><a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="link">@flow_digital.lab</a></li>
                             <li><span>{t('location')}</span></li>
                         </ul>
@@ -67,6 +68,7 @@ export default function Footer() {
                         <li><Link href="/privacy" className="link">{t('privacy')}</Link></li>
                         <li><Link href="/cookie" className="link">{t('cookie')}</Link></li>
                         <li><Link href="/terms" className="link">{t('terms')}</Link></li>
+                        <li><Link href={{ pathname: '/pricing', hash: 'contract' }} className="link">{t('contract')}</Link></li>
                     </ul>
                 </div>
             </div>

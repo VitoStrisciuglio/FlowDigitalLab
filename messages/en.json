@@ -198,7 +198,9 @@
     "cookie": "Cookie Policy",
     "owner": "by Vito Strisciuglio, Bari",
     "social": "Social",
-    "whatsapp": "WhatsApp"
+    "whatsapp": "WhatsApp",
+    "contract": "Full contract",
+    "pec": "Certified email (PEC)"
   },
   "home": {
     "seoTitle": "Digital Creative & Technology Studio: branding, web, software and AI",
@@ -520,9 +522,9 @@
       },
       "messageLabel": "Project description",
       "messageHint": "Goals, timing, references you like: even a few lines help.",
-      "privacyPrefix": "I have read and accept the",
+      "privacyPrefix": "I have read the",
       "privacyLink": "Privacy Policy",
-      "privacySuffix": "and consent to the processing of my data so you can contact me back.",
+      "privacySuffix": "and I know my data will be processed to reply to my request. *",
       "submit": "Send request",
       "submitting": "Sending...",
       "success": "Request sent. We will reply within 24 hours.",
@@ -533,7 +535,7 @@
         "emailInvalid": "Enter a valid email address.",
         "typeRequired": "Select a project type.",
         "messageMin": "Describe the project in at least 20 characters.",
-        "privacyRequired": "You must accept the Privacy Policy to submit."
+        "privacyRequired": "To submit, confirm that you have read the Privacy Policy."
       },
       "choice": {
         "title": "How would you like to send your request?",
@@ -551,7 +553,8 @@
           "project": "Project",
           "budget": "Budget"
         }
-      }
+      },
+      "requiredLegend": "* required field"
     }
   },
   "theme": {
@@ -582,35 +585,40 @@
       "title": "Privacy",
       "titleAccent": "Policy",
       "subtitle": "Which data we collect and how we use it.",
-      "updated": "Last updated: October 2026",
+      "updated": "Last updated: 18 December 2026",
       "sections": [
         {
           "heading": "1. Data controller",
           "body": "The controller is **Vito Strisciuglio**, trading as Flow Digital Lab, based in Bari (Puglia, Italy).",
-          "footer": "For any request about your data, write to **info@flowdigitallab.it**."
+          "footer": "For any request about your data, write to **info@flowdigitallab.it** or to the certified email (PEC) **vito.stri@pec.cloud**."
         },
         {
           "heading": "2. Which data we process and why",
-          "body": "We only process data you give us or that the site records in order to work:",
+          "body": "We only process data you give us or that the site records in order to work. It depends on the channel you choose:",
           "list": [
-            "**Messages from the form or WhatsApp:** name, email and the text of your message. We use them to reply and prepare a quote. Legal basis: pre-contractual steps you request (Art. 6.1.b GDPR). We keep them for 24 months after the last contact. If a contract starts, we keep them for its duration and then for 10 years for tax obligations.",
-            "**Technical browsing data:** IP address and requests recorded in the hosting provider's logs. They keep the site secure and working. Legal basis: legitimate interest (Art. 6.1.f GDPR). The provider keeps them for the period set in its own policy."
+            "**Contact form, sent by email:** name, email, company (optional), project type, indicative budget (optional) and project description. The form sends them to the controller's inbox and emails you an automatic confirmation at the address you give. We use them to reply and prepare a quote. Legal basis: pre-contractual steps you request (Art. 6.1.b GDPR).",
+            "**Contact form, sent on WhatsApp:** if you choose WhatsApp, the site sends nothing to our servers: it opens WhatsApp with a message pre-filled with the same form data (name, email, company, project type, budget, description), which you send from your own account. We receive the message, your phone number and your WhatsApp profile data (for example name and photo, if visible). Legal basis: pre-contractual steps you request (Art. 6.1.b GDPR).",
+            "**Email or PEC you write directly:** your address, the content of the message and any attachments. Same purpose and same legal basis.",
+            "**Retention of requests and messages:** 24 months after the last contact. If a contract starts, we keep them for its duration and then for 10 years for tax obligations.",
+            "**Technical browsing data:** IP address and requests recorded in the hosting provider's logs. They keep the site secure and working. Legal basis: legitimate interest (Art. 6.1.f GDPR). Logs are kept for a short period which, on the hosting plan we use, does not exceed 24 hours.",
+            "**Anti-bot protection and aggregate statistics:** the form is protected by Vercel BotID, which uses technical browser signals to check that the request is not automated. The site uses Vercel Web Analytics and Vercel Speed Insights, which measure pages visited and performance in aggregate form, without cookies and without identifying you. Legal basis: legitimate interest in the security and proper working of the site (Art. 6.1.f GDPR)."
           ],
-          "footer": "Providing the form data is optional. Without name, email and message we cannot reply. We do not use your data for advertising and we do not make automated decisions."
+          "footer": "In the form, fields marked * are needed to reply to you; company and budget are optional. If you do not provide them we cannot follow up on your request. We do not use your data for advertising and we do not make automated decisions."
         },
         {
           "heading": "3. Who we share data with",
-          "body": "We use providers that process data on our behalf:",
+          "body": "We use providers that process data on our behalf (processors):",
           "list": [
-            "**Vercel Inc.:** site hosting.",
-            "**Resend:** sending the contact form emails.",
-            "**Meta (WhatsApp):** only if you message us on WhatsApp, under their privacy notice."
+            "**Vercel Inc. (United States):** site hosting, technical logs, Web Analytics, Speed Insights and BotID.",
+            "**Resend, Inc. (United States):** sending the contact form emails (the one to us and the confirmation to you).",
+            "**Register S.p.A. (Florence, Italy):** provider of the info@flowdigitallab.it mailbox, where the requests we receive are kept for 24 months. It acts as a processor under Art. 28 GDPR.",
+            "**Meta (WhatsApp):** only if you message us on WhatsApp. It acts as an independent controller, under its own privacy notice."
           ],
-          "footer": "Some providers are based in the United States. Transfers use the safeguards the GDPR provides: the European Commission's standard contractual clauses or the EU-US Data Privacy Framework. **We do not sell your data.**"
+          "footer": "**Transfers outside the EU:** Vercel Inc. and Resend, Inc. are based in the United States and certified under the EU-US Data Privacy Framework, which the European Commission has recognised as adequate (decision of 10 July 2023). For Vercel, the data processing agreement also includes the European Commission's standard contractual clauses. For WhatsApp, Meta's privacy notice applies. **We do not sell your data.**"
         },
         {
           "heading": "4. Security",
-          "body": "The site uses an HTTPS connection. Messages arrive in the controller's email inbox and only the controller can access it."
+          "body": "The site uses an HTTPS connection. Requests arrive in the controller's email inbox and only the controller can access it."
         },
         {
           "heading": "5. Your rights",
@@ -623,7 +631,7 @@
             "**Portability:** receive your data in a structured format.",
             "**Objection:** object to processing based on legitimate interest."
           ],
-          "footer": "Write to info@flowdigitallab.it. We reply within 30 days. You can also lodge a complaint with the **Italian Data Protection Authority (Garante)** (garanteprivacy.it)."
+          "footer": "Write to info@flowdigitallab.it or to the PEC vito.stri@pec.cloud. We reply within 30 days. You can also lodge a complaint with the **Italian Data Protection Authority (Garante)** (garanteprivacy.it)."
         },
         {
           "heading": "6. Contact",
@@ -637,33 +645,35 @@
       "title": "Terms &",
       "titleAccent": "Conditions",
       "subtitle": "The rules that apply to our services.",
-      "updated": "Last updated: October 2026",
+      "updated": "Last updated: 18 December 2026",
       "sections": [
         {
           "heading": "1. Who we are and how a contract starts",
           "body": "The site belongs to **Vito Strisciuglio**, trading as Flow Digital Lab, based in Bari. The site presents our services for information. A contract starts when you accept the quote in writing.",
-          "footer": "We may update these terms. Changes apply from the date they are published and do not alter quotes already accepted."
+          "footer": "The full contract, which governs every project together with the accepted quote, is on the Pricing page (Contract section, also reachable from the footer). In case of conflict, the following prevail in this order: the accepted quote, the contract and these Terms. We may update these terms: changes apply from the date they are published and do not alter quotes already accepted."
         },
         {
           "heading": "2. Services",
           "body": "We offer:",
           "list": [
             "**Websites:** design and development of showcase sites and online shops.",
+            "**Landing page, management app and e-commerce:** the three products described on the Pricing page, governed by the full contract.",
             "**Brand identity:** logo, palette, typography and usage guide.",
-            "**Digital strategy:** a plan for channels, content and metrics."
+            "**Digital strategy:** a plan for channels, content and metrics.",
+            "**Maintenance (optional):** a monthly subscription that can be activated at delivery or later, with the fees and conditions of Art. 6 of the full contract."
           ],
           "footer": "The quote sets out the details of each project and forms part of the contract."
         },
         {
-          "heading": "3. Payments and invoicing",
+          "heading": "3. Payments and payment documents",
           "body": "Unless the quote says otherwise:",
           "list": [
             "**Deposit:** 50% of the amount at the start of the project.",
             "**Balance:** the remaining 50% on delivery.",
             "**Methods:** bank transfer, PayPal or credit card.",
-            "**Invoicing:** we issue an electronic invoice for each payment. Payment terms are stated on the invoice."
+            "**Payment document:** we issue a payment document (receipt) for each payment. Payment terms are stated on the document."
           ],
-          "footer": "Prices exclude VAT unless stated otherwise."
+          "footer": "Amounts are indicative and are confirmed in the accepted quote."
         },
         {
           "heading": "4. Revisions and changes",
@@ -673,7 +683,7 @@
         {
           "heading": "5. Intellectual property",
           "body": "**Before the balance:** the materials produced remain Flow Digital Lab's property.",
-          "footer": "**After the balance:** the client owns the agreed deliverables in full, including source files, graphics and code. Third-party components and open-source software stay under their own licence. We may show the work in our portfolio. The client's name and logo appear only with their consent, unless a non-disclosure agreement (NDA) applies."
+          "footer": "**After the balance:** we assign to the client the economic rights of use in the custom-made deliverables, including graphics and project-specific source code. Third-party components and open-source software stay under their own licence. Generic reusable tools, methods and components remain Flow Digital Lab's (know-how). We may show the work in our portfolio. The client's name and logo appear only with their consent, unless a non-disclosure agreement (NDA) applies."
         },
         {
           "heading": "6. Limitation of liability",
@@ -683,7 +693,7 @@
             "Problems with third-party services, such as hosting and domain.",
             "Delays caused by late feedback or lack of cooperation from the client."
           ],
-          "footer": "Maximum liability is limited to the amount paid for the project. This clause also appears in the quote and needs your specific written approval. If you are a consumer, your mandatory rights under the Italian Consumer Code remain valid."
+          "footer": "Maximum liability is limited to the amount actually paid by the client in the 12 months before the event. This clause also appears in the quote and needs your specific written approval. If you are a consumer, your mandatory rights under the Italian Consumer Code remain valid."
         },
         {
           "heading": "7. Governing law and jurisdiction",
@@ -699,7 +709,7 @@
       "title": "Cookie",
       "titleAccent": "Policy",
       "subtitle": "This site does not set cookies.",
-      "updated": "Last updated: October 2026",
+      "updated": "Last updated: 18 December 2026",
       "sections": [
         {
           "heading": "1. What we use",
@@ -707,7 +717,7 @@
           "list": [
             "**Theme preference (localStorage):** remembers the light or dark theme you choose. It stays on your device and is not sent to us. You can delete it from your browser settings."
           ],
-          "footer": "It is a technical tool tied to a choice you make, so it does not need your consent (Art. 122 Italian Privacy Code)."
+          "footer": "It is a technical tool tied to a choice you make, so it does not need your consent (Art. 122 Italian Privacy Code). The site also uses Vercel Web Analytics and Vercel Speed Insights, which measure visits and performance in aggregate form, without cookies and without identifying you, and Vercel BotID, which protects the form from bots: they use no cookies and do not require your consent. See the Privacy Policy for details."
         },
         {
           "heading": "2. What we do not use",
@@ -735,7 +745,7 @@
     "lead": "Three fixed-price solutions with optional monthly maintenance. Below you will also find the full contract, written out in full before you sign anything.",
     "plansLabel": "Packages",
     "plansTitle": "Choose what you need.",
-    "plansIntro": "Prices exclude VAT. The build cost is paid once; maintenance is an optional monthly subscription.",
+    "plansIntro": "Indicative prices, to be confirmed with a free quote. The build cost is paid once; maintenance is an optional monthly subscription.",
     "setup": "Build",
     "oneOff": "one-off",
     "maintenance": "Maintenance",
@@ -816,7 +826,7 @@
       "label": "Contract",
       "title": "The contract, in full.",
       "intro": "This is the text that governs every project. It applies together with the accepted quote, which states the chosen package, features, timeline and price. Read it carefully: if anything is unclear, write to us before accepting.",
-      "updated": "Version 1.0, last updated: December 2026",
+      "updated": "Version 1.1, last updated: 18 December 2026",
       "sections": [
         {
           "heading": "Art. 1 · Parties and subject matter",
@@ -841,16 +851,16 @@
             "**Management app:** €1,000.00 one-off.",
             "**E-commerce:** €1,000.00 one-off."
           ],
-          "footer": "All amounts exclude VAT and any withholdings or contributions, which apply as required by law. Features not in the quote are quoted separately and started only after the Client's written approval."
+          "footer": "The amounts shown are to be confirmed in the accepted quote, which states the final fee. Features not in the quote are quoted separately and started only after the Client's written approval."
         },
         {
-          "heading": "Art. 4 · Payment, invoicing and late payment",
+          "heading": "Art. 4 · Payment, payment documents and late payment",
           "body": "Unless otherwise agreed in the quote, the build is paid as follows:",
           "list": [
             "**50% deposit** on confirmation of the quote, before work starts.",
-            "**50% balance** on delivery of the product ready for publication, within 7 days of the invoice.",
+            "**50% balance** on delivery of the product ready for publication, within 7 days of the payment document.",
             "**Methods:** bank transfer, PayPal or credit card.",
-            "**Invoicing:** the Supplier issues an electronic invoice for each payment."
+            "**Payment document:** the Supplier issues a payment document (receipt) for each payment."
           ],
           "footer": "In case of late payment, default interest accrues as set by Italian Legislative Decree 231/2002 for commercial transactions and, for consumers, statutory interest. The Supplier may suspend work and publication until overdue amounts are paid, giving written notice. Non-payment of the balance prevents the transfer of rights under Art. 9."
         },
@@ -862,7 +872,7 @@
             "reply to requests and give feedback within 5 business days;",
             "appoint a contact person to approve each phase."
           ],
-          "footer": "Delays due to missing materials, late feedback or changes requested during the work extend delivery times accordingly and are not a breach by the Supplier. If the Client does not respond for more than 30 days, the Supplier may treat the project as paused and invoice the phases already completed."
+          "footer": "Delays due to missing materials, late feedback or changes requested during the work extend delivery times accordingly and are not a breach by the Supplier. If the Client does not respond for more than 30 days, the Supplier may treat the project as paused and charge the phases already completed."
         },
         {
           "heading": "Art. 6 · Maintenance (optional service)",
@@ -871,7 +881,7 @@
             "**Landing page:** €30.00 per month.",
             "**Management app or e-commerce:** €150.00 per month."
           ],
-          "footer": "The fee is invoiced monthly in advance, unless otherwise agreed, and covers hosting, technical and security updates, backups, monitoring, fixing malfunctions (bugs) attributable to the Supplier, and ordinary support, within the limits described in the chosen package. Development of new features, new content, redesigns and work caused by changes made by the Client or third parties are excluded and quoted separately. The service runs month to month and renews automatically. Either party may withdraw with 30 days' written notice, effective at the end of the current month; fees already paid are not refundable for the remaining period. The Supplier may adjust fees with 60 days' written notice: if the Client does not accept, they may withdraw before the adjustment applies. If maintenance ends, the Client may ask to move the product to their own hosting (Art. 9), with any migration costs agreed in advance."
+          "footer": "The fee is charged monthly in advance, unless otherwise agreed, and covers hosting, technical and security updates, backups, monitoring, fixing malfunctions (bugs) attributable to the Supplier, and ordinary support, within the limits described in the chosen package. Development of new features, new content, redesigns and work caused by changes made by the Client or third parties are excluded and quoted separately. The service runs month to month and renews automatically. Either party may withdraw with 30 days' written notice, effective at the end of the current month; fees already paid are not refundable for the remaining period. The Supplier may adjust fees with 60 days' written notice: if the Client does not accept, they may withdraw before the adjustment applies. If maintenance ends, the Client may ask to move the product to their own hosting (Art. 9), with any migration costs agreed in advance."
         },
         {
           "heading": "Art. 7 · Revisions, delivery and acceptance",
@@ -947,7 +957,8 @@
         }
       ],
       "contactNote": "To receive the contract as a PDF or ask about the terms, write to",
-      "email": "info@flowdigitallab.it"
+      "email": "info@flowdigitallab.it",
+      "pec": "vito.stri@pec.cloud"
     },
     "ctaTitle1": "Ready to start?",
     "ctaTitle2": "Ask for a quote.",
