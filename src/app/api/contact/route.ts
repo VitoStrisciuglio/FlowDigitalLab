@@ -165,7 +165,7 @@ export async function POST(request: Request) {
             subject: 'Abbiamo ricevuto la tua richiesta - Flow Digital Lab',
             html: `<div style="font-family:Arial,sans-serif;max-width:560px;padding:32px;background:#0F172A;color:#FFFFFF">
             <h1 style="margin:0 0 20px;font-size:20px;letter-spacing:.02em">FLOW DIGITAL LAB</h1>
-            <p style="line-height:1.6;color:#CBD5E1">Ciao ${escapeHtml(name)}, grazie per averci scritto. Ti rispondiamo entro 24 ore.</p>
+            <p style="line-height:1.6;color:#CBD5E1">Grazie per averci scritto. Ti rispondiamo entro 24 ore.</p>
           </div>`,
         });
     } catch (error) {
