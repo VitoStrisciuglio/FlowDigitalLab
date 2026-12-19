@@ -963,5 +963,12 @@
     "ctaTitle1": "Pronto a partire?",
     "ctaTitle2": "Chiedi il preventivo.",
     "ctaText": "Raccontaci cosa ti serve: ti rispondiamo con un preventivo scritto, con il prezzo del pacchetto e i tempi."
+  },
+  "notFound": {
+    "label": "Errore 404",
+    "title": "Pagina non trovata",
+    "lead": "L'indirizzo che hai aperto non esiste o è stato spostato. Torna alla home o scrivici se cercavi qualcosa di preciso.",
+    "home": "Torna alla home",
+    "contact": "Contattaci"
   }
 }

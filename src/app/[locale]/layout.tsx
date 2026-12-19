@@ -18,6 +18,9 @@ const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], weight: ['400', '500', 
 const inter = Inter({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--font-inter-loaded', display: 'optional' });
 const jetbrainsMono = JetBrains_Mono({ subsets: ['latin'], weight: ['400', '500'], variable: '--font-jetbrains-loaded', display: 'optional' });
 
+/** Only /it and /en match this segment; any other first segment falls through to app/global-not-found.tsx. */
+export const dynamicParams = false;
+
 export function generateStaticParams() {
     return routing.locales.map((locale) => ({ locale }));
 }

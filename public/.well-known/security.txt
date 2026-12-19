@@ -1,0 +1,6 @@
+# Flow Digital Lab - security contact (RFC 9116)
+# To report a vulnerability, write to the address below. / Per segnalare una vulnerabilità, scrivi all'indirizzo qui sotto.
+Contact: mailto:info@flowdigitallab.it
+Expires: 2027-12-18T23:59:00.000Z
+Preferred-Languages: it, en
+Canonical: https://www.flowdigitallab.it/.well-known/security.txt

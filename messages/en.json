@@ -963,5 +963,12 @@
     "ctaTitle1": "Ready to start?",
     "ctaTitle2": "Ask for a quote.",
     "ctaText": "Tell us what you need: we reply with a written quote stating the package price and timeline."
+  },
+  "notFound": {
+    "label": "Error 404",
+    "title": "Page not found",
+    "lead": "The address you opened does not exist or has moved. Head back home or get in touch if you were looking for something specific.",
+    "home": "Back to home",
+    "contact": "Contact us"
   }
 }

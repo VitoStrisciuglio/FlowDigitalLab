@@ -103,45 +103,72 @@ const escapeHtml = (value: string) =>
 const row = (label: string, value: string) =>
     `<tr><td style="padding:6px 16px 6px 0;color:#475569;vertical-align:top;font-size:13px;text-transform:uppercase;letter-spacing:.06em">${label}</td><td style="padding:6px 0;color:#0F172A">${value}</td></tr>`;
 
+const MAX_BODY_BYTES = 16 * 1024;
+
+/**
+ * Every response is JSON, never cached, and carries no CORS headers: the
+ * endpoint is same-origin only (browsers block cross-origin reads by default).
+ * Error bodies are generic codes; they never echo input or internal details.
+ */
+function respond(body: Record<string, unknown>, status: number, headers: Record<string, string> = {}) {
+    return NextResponse.json(body, { status, headers: { 'Cache-Control': 'no-store', ...headers } });
+}
+
 export async function POST(request: Request) {
     // Vercel BotID: invisible challenge solved by the browser; rejects automated clients.
-    const verification = await checkBotId();
-    if (verification.isBot) {
-        return NextResponse.json({ code: 'forbidden' }, { status: 403 });
-    }
-
-    let body: Record<string, unknown>;
+    // Fail closed: if the check cannot run or errors (e.g. no BotID token on a direct request), reject.
     try {
-        body = await request.json();
-    } catch {
-        return NextResponse.json({ code: 'invalid_json' }, { status: 400 });
-    }
-
-    // Honeypot: bots fill every field. Pretend success, send nothing.
-    if (typeof body.website === 'string' && body.website.trim() !== '') {
-        return NextResponse.json({ ok: true }, { status: 200 });
-    }
-
-    const startedAt = Number(body.startedAt);
-    if (!Number.isFinite(startedAt) || Date.now() - startedAt < MIN_FILL_MS) {
-        return NextResponse.json({ code: 'too_fast' }, { status: 400 });
+        const verification = await checkBotId();
+        if (verification.isBot) return respond({ code: 'forbidden' }, 403);
+    } catch (error) {
+        console.error('BotID check failed:', error instanceof Error ? error.message : 'unknown error');
+        return respond({ code: 'forbidden' }, 403);
     }
 
     const ip = request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || 'unknown';
     if (rateLimited(ip)) {
-        return NextResponse.json({ code: 'rate_limited' }, { status: 429 });
+        return respond({ code: 'rate_limited' }, 429, { 'Retry-After': String(WINDOW_MS / 1000) });
+    }
+
+    const declaredLength = Number(request.headers.get('content-length'));
+    if (Number.isFinite(declaredLength) && declaredLength > MAX_BODY_BYTES) {
+        return respond({ code: 'payload_too_large' }, 413);
+    }
+
+    let body: Record<string, unknown>;
+    try {
+        const raw = await request.text();
+        if (raw.length > MAX_BODY_BYTES) return respond({ code: 'payload_too_large' }, 413);
+        const json: unknown = JSON.parse(raw);
+        // Reject null, arrays and primitives: only a JSON object is a valid body.
+        if (typeof json !== 'object' || json === null || Array.isArray(json)) {
+            return respond({ code: 'invalid_input' }, 400);
+        }
+        body = json as Record<string, unknown>;
+    } catch {
+        return respond({ code: 'invalid_json' }, 400);
+    }
+
+    // Honeypot: bots fill every field. Pretend success, send nothing.
+    if (typeof body.website === 'string' && body.website.trim() !== '') {
+        return respond({ ok: true }, 200);
+    }
+
+    const startedAt = Number(body.startedAt);
+    if (!Number.isFinite(startedAt) || Date.now() - startedAt < MIN_FILL_MS) {
+        return respond({ code: 'too_fast' }, 400);
     }
 
     const parsed = contactSchema.safeParse(body);
     if (!parsed.success) {
-        return NextResponse.json({ code: 'invalid_input', issues: parsed.error.issues.map((i) => ({ path: i.path, message: i.message })) }, { status: 400 });
+        return respond({ code: 'invalid_input' }, 400);
     }
 
     const { name, email, company, projectType, budget, message } = parsed.data;
     const mailer = createMailer();
     if (!mailer) {
         console.error('No mail transport configured: set SMTP_HOST/SMTP_USER/SMTP_PASS or RESEND_API_KEY');
-        return NextResponse.json({ code: 'not_configured' }, { status: 503 });
+        return respond({ code: 'not_configured' }, 503);
     }
 
     const subject = `Nuova richiesta da ${name.replace(/[\r\n]+/g, ' ')} [${projectType}]`;
@@ -162,7 +189,7 @@ export async function POST(request: Request) {
         await mailer.send({ to: mailer.to, replyTo: email, subject, html });
     } catch (error) {
         console.error('Contact email was not sent:', error);
-        return NextResponse.json({ code: 'send_failed' }, { status: 502 });
+        return respond({ code: 'send_failed' }, 502);
     }
 
     // Courtesy confirmation. A failure here must not fail the request.
@@ -179,5 +206,20 @@ export async function POST(request: Request) {
         console.warn('Confirmation email not sent:', error);
     }
 
-    return NextResponse.json({ ok: true }, { status: 200 });
+    return respond({ ok: true }, 200);
+}
+
+/** Any other method: 405 with an Allow header and a generic JSON body. */
+function methodNotAllowed() {
+    return respond({ code: 'method_not_allowed' }, 405, { Allow: 'POST, OPTIONS' });
+}
+export const GET = methodNotAllowed;
+export const HEAD = methodNotAllowed;
+export const PUT = methodNotAllowed;
+export const PATCH = methodNotAllowed;
+export const DELETE = methodNotAllowed;
+
+/** Preflight/discovery: advertise the allowed methods only; no Access-Control-* headers (same-origin only). */
+export function OPTIONS() {
+    return new Response(null, { status: 204, headers: { Allow: 'POST, OPTIONS', 'Cache-Control': 'no-store' } });
 }
