@@ -1,8 +1,4 @@
-'use client';
-
-import React from 'react';
 import Image from 'next/image';
-import { motion, useReducedMotion, type Variants } from 'motion/react';
 import type { PostSummary } from '@/lib/blog';
 import { BLUR_DATA_URL } from '@/lib/image';
 import { Link } from '@/i18n/navigation';
@@ -12,36 +8,12 @@ interface BlogGridProps {
     minReadLabel: string;
 }
 
-const container: Variants = {
-    hidden: {},
-    visible: {
-        transition: { staggerChildren: 0.04 },
-    },
-};
-
-const item: Variants = {
-    hidden: { opacity: 0, y: 24 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.35, ease: 'easeOut' } },
-};
-
-const BlogGrid: React.FC<BlogGridProps> = ({ posts, minReadLabel }) => {
-    const shouldReduceMotion = useReducedMotion();
-
+export default function BlogGrid({ posts, minReadLabel }: BlogGridProps) {
     return (
-        <motion.div
-            className="blog-grid"
-            initial={shouldReduceMotion ? false : 'hidden'}
-            whileInView="visible"
-            viewport={{ once: true, margin: '-80px' }}
-            variants={shouldReduceMotion ? undefined : container}
-        >
+        <div className="blog-grid">
             {posts.map((post) => (
-                <motion.article
-                    key={post.slug}
-                    className="blog-card"
-                    variants={shouldReduceMotion ? undefined : item}
-                >
-                    <Link href={`/blog/${post.slug}`}>
+                <article key={post.slug} className="blog-card reveal">
+                    <Link href={{ pathname: '/blog/[slug]', params: { slug: post.slug } }}>
                         <div className="blog-card-cover">
                             <Image
                                 src={post.cover}
@@ -64,10 +36,8 @@ const BlogGrid: React.FC<BlogGridProps> = ({ posts, minReadLabel }) => {
                             </div>
                         </div>
                     </Link>
-                </motion.article>
+                </article>
             ))}
-        </motion.div>
+        </div>
     );
-};
-
-export default BlogGrid;
+}

@@ -1,65 +1,67 @@
-/* ========================================
-   FLOW DIGITAL LAB - DESIGN TOKENS
-   Style: warm paper, ink and one brand-blue accent (from the logo) (editorial)
-   Single source of truth for color, type, space, radius, shadow, motion.
-   Dark mode is driven by [data-theme="dark"] on <html> (next-themes).
-   ======================================== */
+/* ==========================================================================
+   FLOW DIGITAL LAB — DESIGN TOKENS
+   Single source of truth. Monochrome, high contrast. No accent colour.
+   Depth comes from contrast, type, spacing, hairline borders and surface
+   steps — never from gradients, glow or shadows.
+   Dark mode: [data-theme="dark"] on <html> (next-themes, system default).
+   ========================================================================== */
 
 :root {
-  /* ---- Color: surfaces & text (light, default) ---- */
-  --color-bg: #F4F1EA;
-  --color-surface: #FBF9F4;
-  --color-surface-alt: #EAE5DA;
-  --color-text: #1A1612;
-  --color-text-secondary: #5A5148;
-  --color-border: #D8D1C2;
-  --color-border-strong: #1A1612;
+  /* Surfaces */
+  --bg-canvas: #FFFFFF;
+  --bg-surface: #F4F4F6;
+  --bg-elevated: #EBEBEF;
 
-  /* ---- Color: inverse band (always-dark full-width sections) ---- */
-  --color-bg-inverse: #1A1612;
-  --color-surface-inverse: #241F19;
-  --color-text-inverse: #F4F1EA;
-  --color-text-inverse-secondary: #B5ADA0;
-  --color-border-inverse: #3A332A;
+  /* Typography colour */
+  --ink-primary: #0F172A;
+  --ink-secondary: #475569;
+  --ink-muted: #94A3B8;
+  --ink-inverse: #FFFFFF;
 
-  /* ---- Color: the ONE accent (CTAs + links only) ---- */
-  --color-accent: #0E4370;
-  --color-accent-hover: #0A3253;
-  --color-accent-contrast: #FFFFFF;
-  --color-accent-on-dark: #7FC4C0;
-  /* Alias used by inline text emphasis: swaps automatically with theme. */
-  --color-accent-text: var(--color-accent);
+  /* Borders */
+  --border-subtle: #E2E8F0;
+  --border-strong: #0F172A;
 
-  /* ---- Semantic status ---- */
-  --color-success: #157F52;
-  --color-success-bg: #E7F5EE;
-  --color-error: #B3261E;
-  --color-error-bg: #FBEAE9;
+  /* Interactive */
+  --btn-bg: #0F172A;
+  --btn-text: #FFFFFF;
+  --btn-hover-bg: transparent;
+  --btn-hover-text: #0F172A;
 
-  /* ---- WhatsApp brand ---- */
-  --color-whatsapp: #22C55E;
-  --color-whatsapp-hover: #16A34A;
+  /* Font families (next/font injects the --font-*-loaded variables) */
+  --font-display: var(--font-space-grotesk-loaded), 'Space Grotesk', sans-serif;
+  --font-sans: var(--font-inter-loaded), 'Inter', sans-serif;
+  --font-mono: var(--font-jetbrains-loaded), 'JetBrains Mono', monospace;
 
-  /* ---- Typography ---- */
-  --font-heading: var(--font-fraunces), Georgia, 'Times New Roman', serif;
-  --font-body: var(--font-plex), 'Segoe UI', system-ui, sans-serif;
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 12px;
 
+  /* Motion */
+  --ease-flow: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 150ms;
+  --dur-base: 240ms;
+  --dur-slow: 600ms;
+
+  /* ---- Complementary tokens ---- */
+
+  /* Type scale (fluid). Body 16px / 1.6, max measure 65ch. */
   --text-xs: 0.75rem;
   --text-sm: 0.875rem;
   --text-base: 1rem;
   --text-lg: 1.125rem;
   --text-xl: 1.375rem;
-  --text-2xl: 1.75rem;
-  --text-3xl: 2.25rem;
-  --text-4xl: 3rem;
-  --text-hero: clamp(2.5rem, 6vw, 5rem);
+  --text-h3: clamp(1.25rem, 1.1rem + 0.6vw, 1.625rem);
+  --text-h2: clamp(1.875rem, 1.2rem + 2.6vw, 3.25rem);
+  --text-h1: clamp(2.25rem, 1.2rem + 4.4vw, 5rem);
+  --text-display: clamp(2.5rem, 0.9rem + 7.4vw, 8.25rem);
+  --leading-display: 1.02;
+  --leading-heading: 1.12;
+  --leading-body: 1.6;
+  --measure: 65ch;
 
-  --leading-tight: 1.02;
-  --leading-snug: 1.3;
-  --leading-normal: 1.6;
-  --leading-relaxed: 1.75;
-
-  /* ---- Spacing (8px rhythm) ---- */
+  /* Spacing — 8px rhythm */
   --space-1: 4px;
   --space-2: 8px;
   --space-3: 16px;
@@ -68,61 +70,42 @@
   --space-6: 48px;
   --space-7: 64px;
   --space-8: 96px;
-  --space-9: 120px;
-  --space-10: 140px;
+  --space-9: 128px;
+  --section-y: clamp(4rem, 2.5rem + 6vw, 8.5rem);
+  --gutter: clamp(1.25rem, 0.5rem + 3vw, 3rem);
 
-  /* ---- Radius ---- */
-  --radius-sm: 2px;
-  --radius-md: 4px;
+  /* Layout. Breakpoints (used in media queries, not as vars):
+     sm 480 · md 768 · lg 1024 · xl 1280 · 2xl 1536 */
+  --container-max: 1320px;
+  --grid-cols: 12;
+  --grid-gap: clamp(1rem, 0.5rem + 2vw, 2rem);
+  --nav-h: 64px;
 
-  /* ---- Elevation: ONE strategy = hairline borders. This single shadow
-     token is reserved for floating elements (WhatsApp FAB, mobile nav,
-     toasts) — never used on cards. ---- */
-  --shadow-floating: 0 8px 24px rgba(26, 22, 18, 0.18);
-
-  /* ---- Layout ---- */
-  --container-max: 1180px;
+  /* Layers */
   --z-nav: 100;
   --z-overlay: 200;
-  --z-fab: 150;
   --z-toast: 300;
 
-  /* ---- Motion ---- */
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-  --duration-fast: 150ms;
-  --duration-base: 220ms;
-  --duration-slow: 320ms;
+  color-scheme: light;
 }
 
-/* Dark mode: same tokens, roles swapped. Applied via next-themes
-   (attribute="data-theme") so both explicit toggle and system
-   preference are respected without any extra JS. */
-:root[data-theme='dark'] {
-  --color-bg: #14110E;
-  --color-surface: #1D1914;
-  --color-surface-alt: #26211A;
-  --color-text: #F4F1EA;
-  --color-text-secondary: #B5ADA0;
-  --color-border: #38312A;
-  --color-border-strong: #F4F1EA;
+[data-theme="dark"] {
+  --bg-canvas: #09090B;
+  --bg-surface: #111318;
+  --bg-elevated: #181B22;
 
-  --color-bg-inverse: #0C0A08;
-  --color-surface-inverse: #14110E;
+  --ink-primary: #FFFFFF;
+  --ink-secondary: #94A3B8;
+  --ink-muted: #64748B;
+  --ink-inverse: #0F172A;
 
-  --color-accent-text: var(--color-accent-on-dark);
+  --border-subtle: #1E293B;
+  --border-strong: #FFFFFF;
 
-  --color-success-bg: #0F2A1F;
-  --color-error-bg: #2E1512;
-}
+  --btn-bg: #FFFFFF;
+  --btn-text: #09090B;
+  --btn-hover-bg: transparent;
+  --btn-hover-text: #FFFFFF;
 
-@media (prefers-reduced-motion: reduce) {
-
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.001ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.001ms !important;
-    scroll-behavior: auto !important;
-  }
+  color-scheme: dark;
 }

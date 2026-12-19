@@ -1,9 +1,561 @@
 {
   "common": {
-    "whatsappCta": "Chat with us on WhatsApp",
-    "whatsappMessage": "Hi, I'd like some information about...",
+    "whatsappCta": "Contact us on WhatsApp",
+    "whatsappMessage": "Hi, I would like some information about...",
     "readMore": "Read more",
-    "allCategory": "All"
+    "allCategory": "All",
+    "skipToContent": "Skip to content",
+    "learnMore": "Learn more",
+    "backTo": "Back to"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact",
+    "blog": "Blog",
+    "cta": "Let's talk",
+    "mainLabel": "Main navigation",
+    "menu": "Open menu",
+    "close": "Close menu",
+    "mobileLabel": "Navigation menu",
+    "pricing": "Pricing"
+  },
+  "hero": {
+    "label": "Digital Creative & Technology Studio",
+    "line1": "We design.",
+    "line2": "We build.",
+    "line3": "We make things flow.",
+    "subtitle": "We design digital identities, web experiences and technology solutions that turn ideas into concrete results.",
+    "ctaPrimary": "Let's talk about your project",
+    "ctaSecondary": "See what we do",
+    "disciplinesLabel": "Disciplines",
+    "disciplines": [
+      "Branding & Identity",
+      "Web Design & UX",
+      "Web Development",
+      "Software & Automation",
+      "AI & Innovation"
+    ]
+  },
+  "manifesto": {
+    "label": "Manifesto",
+    "title": "Ideas need the right technology to become real.",
+    "text": "We don't separate those who think from those who build. Strategy, design and development work in the same team toward the same goal: a digital experience that works, makes sense and can be measured.",
+    "pillars": [
+      {
+        "title": "Strategy",
+        "text": "We start from goals, audience and real constraints. Then we decide what to build, and what not to."
+      },
+      {
+        "title": "Design",
+        "text": "Identity and interfaces designed together, with one coherent system from logo to button."
+      },
+      {
+        "title": "Development",
+        "text": "Clean, fast, accessible code. What gets designed is what goes live."
+      }
+    ]
+  },
+  "services": {
+    "label": "Services",
+    "title": "Five disciplines. One flow.",
+    "intro": "From brand to software: each service works on its own, but delivers more together.",
+    "viewAll": "All services",
+    "deliverables": "What's included",
+    "items": [
+      {
+        "slug": "branding",
+        "title": "Branding & Digital Identity",
+        "short": "Visual identity, brand strategy, design systems and digital communication.",
+        "tags": [
+          "Visual identity",
+          "Brand strategy",
+          "Design system",
+          "Digital communication"
+        ]
+      },
+      {
+        "slug": "web-design",
+        "title": "Web Design & UX",
+        "short": "Interfaces, UX/UI design, websites and conversion-focused landing pages.",
+        "tags": [
+          "UX/UI design",
+          "Websites",
+          "Landing pages",
+          "Prototypes"
+        ]
+      },
+      {
+        "slug": "development",
+        "title": "Web Development",
+        "short": "Frontend, backend, web platforms and custom applications.",
+        "tags": [
+          "Frontend",
+          "Backend",
+          "Web platforms",
+          "Custom applications"
+        ]
+      },
+      {
+        "slug": "software",
+        "title": "Software & Automation",
+        "short": "Business software, SaaS, API integrations and business automation.",
+        "tags": [
+          "Business software",
+          "SaaS",
+          "API integrations",
+          "Automation"
+        ]
+      },
+      {
+        "slug": "ai",
+        "title": "AI & Digital Innovation",
+        "short": "Artificial intelligence solutions and digital process optimization.",
+        "tags": [
+          "AI assistants",
+          "Intelligent automation",
+          "Process optimization"
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "label": "Selected projects",
+    "title": "The work, told in full.",
+    "intro": "Each project will be presented with the problem addressed, the solution delivered, the technologies used and, when verifiable, the results.",
+    "emptyBadge": "Coming soon",
+    "emptyTitle": "We are building the portfolio",
+    "emptyText": "We don't publish invented examples, fictional clients or unverifiable metrics. The first case studies will appear here when they are ready.",
+    "formatLabel": "How we will present each project",
+    "fields": [
+      {
+        "key": "Problem",
+        "text": "What wasn't working and why it mattered."
+      },
+      {
+        "key": "Solution",
+        "text": "What we designed and built."
+      },
+      {
+        "key": "Technologies",
+        "text": "The stack and tools used."
+      },
+      {
+        "key": "Results",
+        "text": "Verifiable data only."
+      }
+    ],
+    "cta": "All projects",
+    "ctaContact": "Have a project in mind?",
+    "fieldsHeading": "Anatomy of a case study"
+  },
+  "process": {
+    "label": "Our process",
+    "title": "Five steps, from first call to post-launch.",
+    "intro": "A simple, transparent method: you always know where we are and what comes next.",
+    "steps": [
+      {
+        "title": "Discover",
+        "text": "Analysis, listening and understanding the goals."
+      },
+      {
+        "title": "Strategize",
+        "text": "Defining direction and solution."
+      },
+      {
+        "title": "Design",
+        "text": "Designing the experience and the identity."
+      },
+      {
+        "title": "Develop",
+        "text": "Implementation and technical development."
+      },
+      {
+        "title": "Launch & Evolve",
+        "text": "Release, monitoring and improvement."
+      }
+    ]
+  },
+  "cta": {
+    "title1": "Got an idea?",
+    "title2": "Let's give it shape.",
+    "text": "Tell us about your project. Let's build the next step together.",
+    "button": "Let's start talking"
+  },
+  "footer": {
+    "tagline": "We turn visions into a digital flow.",
+    "description": "Digital Creative & Technology Studio. Branding, web, software and AI for projects that need to actually work.",
+    "navHeading": "Navigation",
+    "servicesHeading": "Services",
+    "contactHeading": "Contact",
+    "legalHeading": "Legal",
+    "location": "Italy, working remotely",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "cookie": "Cookie Policy",
+    "owner": "by Vito Strisciuglio, Bari",
+    "social": "Social",
+    "whatsapp": "WhatsApp",
+    "contract": "Full contract",
+    "pec": "Certified email (PEC)"
+  },
+  "home": {
+    "seoTitle": "Digital Creative & Technology Studio: branding, web, software and AI",
+    "seoDescription": "Flow Digital Lab is a creative and technology studio: brand identity, web design, development, custom software and AI. Let's talk about your project."
+  },
+  "servicesPage": {
+    "seoTitle": "Services: branding, web design, development, software and AI",
+    "seoDescription": "Five integrated services: brand identity, web design and UX, web development, software and automation, AI. See what each one includes.",
+    "label": "Services",
+    "title": "Strategy, design and technology in one studio.",
+    "lead": "We work on a single service or the whole path, from identity to software. Choose where to start.",
+    "processCta": "Not sure where to begin? Tell us the goal and we'll point to the simplest path."
+  },
+  "servicePages": {
+    "labels": {
+      "index": "Service",
+      "whatWeDo": "What we do",
+      "when": "When it makes sense",
+      "tools": "Tools and areas",
+      "others": "Other services",
+      "process": "How we work",
+      "processText": "Every project follows the same five-step process, adapted to your situation.",
+      "all": "All services"
+    },
+    "branding": {
+      "seoTitle": "Branding & Digital Identity: visual identity and brand strategy",
+      "seoDescription": "Brand strategy, visual identity, design systems and digital communication. A coherent identity from logo to website.",
+      "title": "An identity that gets recognized. Everywhere.",
+      "lead": "Logo, visual system and brand voice, designed to work on screen before they ever work on paper.",
+      "deliverables": [
+        {
+          "title": "Brand strategy",
+          "text": "Positioning, values and tone of voice: the foundation of every visual decision."
+        },
+        {
+          "title": "Visual identity",
+          "text": "Logo, palette, typography and usage rules, in light and dark versions."
+        },
+        {
+          "title": "Design system",
+          "text": "Tokens, components and guidelines that keep website, product and communication consistent."
+        },
+        {
+          "title": "Digital communication",
+          "text": "Templates and assets for social, presentations and online material."
+        }
+      ],
+      "when": [
+        "You are launching a business and want to start with a solid image.",
+        "Your brand has grown, but communication and product no longer look alike.",
+        "You need to renew a logo without losing what makes you recognizable."
+      ],
+      "tools": [
+        "Figma",
+        "SVG",
+        "Design tokens",
+        "Brand guidelines"
+      ],
+      "cta": "Let's talk about your identity"
+    },
+    "web-design": {
+      "seoTitle": "Web Design & UX: conversion-focused websites and landing pages",
+      "seoDescription": "UX/UI design, websites and landing pages designed to bring enquiries, sales and bookings.",
+      "title": "Interfaces that lead to action.",
+      "lead": "We design websites and landing pages starting from who uses them and what should happen next: an enquiry, a purchase, a booking.",
+      "deliverables": [
+        {
+          "title": "UX and information architecture",
+          "text": "Sitemap, user journeys and content hierarchy."
+        },
+        {
+          "title": "UI design",
+          "text": "Responsive layouts, typography and components, from mobile to desktop."
+        },
+        {
+          "title": "Websites and landing pages",
+          "text": "Pages designed to convert, with clear CTAs and essential forms."
+        },
+        {
+          "title": "Prototypes",
+          "text": "Clickable prototypes to validate before writing code."
+        }
+      ],
+      "when": [
+        "Your current website doesn't generate enquiries.",
+        "You are launching a campaign and need a dedicated landing page.",
+        "You want a reusable design system for upcoming pages."
+      ],
+      "tools": [
+        "Figma",
+        "Prototyping",
+        "WCAG accessibility",
+        "Conversion optimization"
+      ],
+      "cta": "Let's design your website"
+    },
+    "development": {
+      "seoTitle": "Web Development: custom websites, platforms and applications",
+      "seoDescription": "Frontend and backend development with Next.js, React and TypeScript. Performance, technical SEO and accessibility taken care of.",
+      "title": "Clean, fast, accessible code.",
+      "lead": "We build websites, platforms and web applications on a modern stack, caring for performance, technical SEO and maintainability.",
+      "deliverables": [
+        {
+          "title": "Frontend",
+          "text": "Interfaces in React and Next.js, responsive and accessible."
+        },
+        {
+          "title": "Backend and APIs",
+          "text": "Application logic, databases and APIs built around your needs."
+        },
+        {
+          "title": "Web platforms",
+          "text": "Editorial sites, e-commerce and portals with manageable content."
+        },
+        {
+          "title": "Performance and technical SEO",
+          "text": "Core Web Vitals, structured data, sitemap and analytics configured."
+        }
+      ],
+      "when": [
+        "Your website is slow or hard to update.",
+        "You need a platform with specific logic.",
+        "You want to move from a template to a codebase of your own."
+      ],
+      "tools": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js"
+      ],
+      "cta": "Tell us what you want to build"
+    },
+    "software": {
+      "seoTitle": "Software & Automation: business software, SaaS and API integrations",
+      "seoDescription": "Business software, SaaS, API integrations and automation that replace manual steps with reliable flows.",
+      "title": "Custom software for your processes.",
+      "lead": "Business tools, SaaS and integrations that replace spreadsheets and manual steps with reliable flows.",
+      "deliverables": [
+        {
+          "title": "Business software",
+          "text": "Internal tools built around the company's real processes."
+        },
+        {
+          "title": "SaaS",
+          "text": "From prototype to product: authentication, subscriptions, dashboards."
+        },
+        {
+          "title": "API integrations",
+          "text": "Connecting business systems, CRMs, e-commerce and external services."
+        },
+        {
+          "title": "Automation",
+          "text": "We remove repetitive tasks: notifications, reports, synchronization."
+        }
+      ],
+      "when": [
+        "You use several tools that don't talk to each other.",
+        "A manual process costs you time every week.",
+        "You have a product idea and want a solid MVP."
+      ],
+      "tools": [
+        "REST APIs",
+        "Webhooks",
+        "Databases",
+        "Cloud"
+      ],
+      "cta": "Let's analyze your processes"
+    },
+    "ai": {
+      "seoTitle": "AI & Digital Innovation: artificial intelligence for digital processes",
+      "seoDescription": "Assistants, intelligent automation and process optimization with artificial intelligence, with measurable goals.",
+      "title": "AI where it helps, not where it shows off.",
+      "lead": "We integrate artificial intelligence into digital processes to save time and improve the quality of work, with measurable goals.",
+      "deliverables": [
+        {
+          "title": "Assistants and chatbots",
+          "text": "Assistants that answer using your own content, for customer support and internal use."
+        },
+        {
+          "title": "Intelligent automation",
+          "text": "Classification, data extraction and content generation inside your workflows."
+        },
+        {
+          "title": "Analysis and optimization",
+          "text": "We identify where AI brings real value and where it doesn't."
+        },
+        {
+          "title": "Responsible integration",
+          "text": "Attention to privacy, usage costs and human oversight."
+        }
+      ],
+      "when": [
+        "You want to understand concretely what AI can do for your business.",
+        "You have repetitive work on texts, documents or requests.",
+        "You want an assistant that answers with your information."
+      ],
+      "tools": [
+        "Language models",
+        "RAG",
+        "APIs",
+        "Workflow automation"
+      ],
+      "cta": "Let's assess a use case"
+    }
+  },
+  "projectsPage": {
+    "seoTitle": "Projects: portfolio and open source",
+    "seoDescription": "The Flow Digital Lab portfolio is under construction: case studies will be published with problem, solution, technologies and verifiable results.",
+    "label": "Projects",
+    "title": "Case studies, no fiction.",
+    "lead": "We'd rather show a few real projects than many invented examples. Here is how we will present them and where to follow updates.",
+    "openSourceTitle": "In the meantime: open code",
+    "openSourceText": "Public components, templates and tools are on GitHub.",
+    "githubCta": "Go to GitHub",
+    "instagramTitle": "Updates",
+    "instagramText": "New work appears on Instagram first.",
+    "instagramCta": "Follow us on Instagram"
+  },
+  "aboutPage": {
+    "seoTitle": "About: a creative and technology studio",
+    "seoDescription": "Flow Digital Lab brings strategy, design and development together in one studio. Discover our approach and the principles we work by.",
+    "label": "About",
+    "title": "A studio where those who design and those who build work together.",
+    "lead": "Flow Digital Lab is a Digital Creative & Technology Studio based in Bari, Italy. We work remotely with clients across Italy, combining identity, web and software in a single flow.",
+    "principlesLabel": "Principles",
+    "principlesTitle": "How we work, and why.",
+    "principles": [
+      {
+        "title": "Precision",
+        "text": "Cared-for details, reasoned choices, nothing decorative that isn't needed."
+      },
+      {
+        "title": "Technical competence",
+        "text": "We design knowing how it will be built, and build knowing what it is for."
+      },
+      {
+        "title": "Creativity",
+        "text": "Original ideas, not reworked templates: every project starts from a blank page."
+      },
+      {
+        "title": "Reliability",
+        "text": "Clear timing and costs, direct communication, verifiable deliveries."
+      },
+      {
+        "title": "Innovation",
+        "text": "We adopt new tools, AI included, when they genuinely improve the result."
+      },
+      {
+        "title": "Focus on results",
+        "text": "We measure what matters: enquiries, load times, conversions."
+      }
+    ],
+    "factsLabel": "At a glance",
+    "facts": [
+      {
+        "key": "Based in",
+        "value": "Bari, Italy"
+      },
+      {
+        "key": "Mode",
+        "value": "Remote, across Italy"
+      },
+      {
+        "key": "Languages",
+        "value": "Italian, English"
+      },
+      {
+        "key": "Reply time",
+        "value": "Within 24 hours"
+      }
+    ],
+    "factsIntro": "A studio by Vito Strisciuglio.",
+    "ctaTitle": "Want to see if we are the right fit?",
+    "ctaText": "A half-hour conversation is enough to find out, no commitment."
+  },
+  "contactPage": {
+    "seoTitle": "Contact: let's talk about your project",
+    "seoDescription": "Tell us about your project: branding, web, software or AI. We reply within 24 hours.",
+    "label": "Contact",
+    "title": "Tell us about your project.",
+    "lead": "The more detail you give, the more useful our reply. We respond within 24 hours.",
+    "directTitle": "Direct contact",
+    "methods": {
+      "email": "Email",
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram",
+      "location": "Based in",
+      "locationValue": "Bari, Italy. We work remotely."
+    },
+    "hoursTitle": "Hours",
+    "hours": [
+      "Mon - Fri: 9:00 - 18:00",
+      "Saturday: by appointment",
+      "Sunday: closed"
+    ],
+    "form": {
+      "nameLabel": "Name",
+      "emailLabel": "Email",
+      "companyLabel": "Company",
+      "optional": "optional",
+      "typeLabel": "Project type",
+      "typePlaceholder": "Select",
+      "types": {
+        "branding": "Branding & identity",
+        "web-design": "Web design & UX",
+        "development": "Web development",
+        "software": "Software & automation",
+        "ai": "AI & innovation",
+        "other": "Not sure yet / other"
+      },
+      "budgetLabel": "Indicative budget",
+      "budgetPlaceholder": "I prefer not to say",
+      "budgets": {
+        "lt-3k": "Under €3,000",
+        "3k-8k": "€3,000 - 8,000",
+        "8k-20k": "€8,000 - 20,000",
+        "gt-20k": "Over €20,000",
+        "tbd": "To be defined"
+      },
+      "messageLabel": "Project description",
+      "messageHint": "Goals, timing, references you like: even a few lines help.",
+      "privacyPrefix": "I have read the",
+      "privacyLink": "Privacy Policy",
+      "privacySuffix": "and I know my data will be processed to reply to my request. *",
+      "submit": "Send request",
+      "submitting": "Sending...",
+      "success": "Request sent. We will reply within 24 hours.",
+      "error": "We couldn't send your message. Please try again shortly or write to",
+      "rateLimited": "Too many attempts in a short time. Wait a minute and try again.",
+      "validation": {
+        "nameMin": "Enter your name (at least 2 characters).",
+        "emailInvalid": "Enter a valid email address.",
+        "typeRequired": "Select a project type.",
+        "messageMin": "Describe the project in at least 20 characters.",
+        "privacyRequired": "To submit, confirm that you have read the Privacy Policy."
+      },
+      "choice": {
+        "title": "How would you like to send your request?",
+        "text": "We prepared the message with the details you entered. Choose where to send it.",
+        "whatsapp": "Send on WhatsApp",
+        "whatsappHint": "WhatsApp opens with the message ready.",
+        "email": "Send by email",
+        "emailHint": "We receive it right away and reply by email.",
+        "cancel": "Cancel and edit",
+        "whatsappOpened": "WhatsApp is open: press send to deliver the message.",
+        "wa": {
+          "greeting": "Hi, I'm {name}.",
+          "email": "Email",
+          "company": "Company",
+          "project": "Project",
+          "budget": "Budget"
+        }
+      },
+      "requiredLegend": "* required field"
+    }
   },
   "theme": {
     "light": "Light",
@@ -14,202 +566,6 @@
     "switchLabel": "Switch language",
     "it": "Italian",
     "en": "English"
-  },
-  "nav": {
-    "home": "Home",
-    "servizi": "Services",
-    "progetti": "Projects",
-    "blog": "Blog",
-    "contatti": "Contact",
-    "contactCta": "Contact us"
-  },
-  "hero": {
-    "badge": "Web agency for small businesses",
-    "titleLine1": "Websites and brands that bring",
-    "titleAccent": "customers",
-    "titleLine2Full": "customers to your business.",
-    "subtitle": "We design and build your website, your visual identity and the strategy to get you found online. We reply within 24 hours.",
-    "ctaPrimary": "Get a free quote",
-    "ctaSecondary": "See our services",
-    "stats": [
-      {
-        "value": "24 h",
-        "label": "To reply to your request"
-      },
-      {
-        "value": "2",
-        "label": "Design revision rounds"
-      },
-      {
-        "value": "Italy",
-        "label": "We work remotely"
-      }
-    ]
-  },
-  "services": {
-    "heading": "What we",
-    "headingAccent": "do",
-    "subtitle": "Three services. Each one lists what you get.",
-    "items": [
-      {
-        "title": "Websites",
-        "description": "Showcase site or online shop built in Next.js, fast on mobile, with baseline SEO and accessibility. Delivered live, with analytics set up.",
-        "features": [
-          "Custom design",
-          "Next.js development",
-          "Technical SEO",
-          "Training on how to use it"
-        ]
-      },
-      {
-        "title": "Brand identity",
-        "description": "Logo, palette, typography and a short usage guide, so every piece you publish looks like it came from the same hand.",
-        "features": [
-          "Logo",
-          "Palette and typography",
-          "Usage guide"
-        ]
-      },
-      {
-        "title": "Digital strategy",
-        "description": "A plan built for you: which channels to use, what to publish, what to measure.",
-        "features": [
-          "Channel analysis",
-          "Editorial plan",
-          "Analytics and KPIs"
-        ]
-      }
-    ]
-  },
-  "manifesto": {
-    "heading": "After launch",
-    "headingAccent": "the work goes on",
-    "text": "A website doesn't end at launch. After go-live we measure it, fix it and update it with you, because your customers and your market change. That's why we work in short phases and show you progress at each step.",
-    "ctaText": "Got a project? Tell us in two minutes.",
-    "ctaButton": "Write to us"
-  },
-  "footer": {
-    "tagline": "Websites, brands and digital strategy for small businesses in Italy.",
-    "navHeading": "Navigation",
-    "servicesHeading": "Services",
-    "contactHeading": "Contact",
-    "location": "Italy",
-    "rights": "All rights reserved.",
-    "privacy": "Privacy Policy",
-    "terms": "Terms & Conditions",
-    "cookie": "Cookie Policy",
-    "owner": "by Vito Strisciuglio, Bari"
-  },
-  "home": {
-    "seoTitle": "Web agency for small businesses: websites, brand and strategy",
-    "seoDescription": "Flow Digital Lab designs websites, brand identities and digital strategies for small businesses in Italy. Free quote, reply within 24 hours."
-  },
-  "serviziPage": {
-    "seoTitle": "Services: websites, brand identity and digital strategy",
-    "seoDescription": "Next.js websites, brand identity and digital strategy for small businesses in Italy. See what you get in each phase of the project.",
-    "title": "Our",
-    "titleAccent": "Services",
-    "subtitle": "Websites, brand identity and digital strategy for small businesses in Italy",
-    "processHeading": "How we",
-    "processHeadingAccent": "work",
-    "processSubtitle": "Four phases. We deliver something at each one.",
-    "steps": [
-      {
-        "title": "Discovery",
-        "timing": "Days 1-3",
-        "description": "One call and a questionnaire.",
-        "output": "Agreed goals, audience and sitemap."
-      },
-      {
-        "title": "Design",
-        "timing": "Weeks 1-2",
-        "description": "Mockups of key pages.",
-        "output": "Two revision rounds."
-      },
-      {
-        "title": "Build and test",
-        "timing": "",
-        "description": "We build and test on mobile and desktop.",
-        "output": "A live preview."
-      },
-      {
-        "title": "Launch and support",
-        "timing": "",
-        "description": "Go-live and analytics setup.",
-        "output": "Support after launch, as listed in the quote."
-      }
-    ],
-    "receive": "You get"
-  },
-  "progettiPage": {
-    "seoTitle": "Projects and open source",
-    "seoDescription": "The Flow Digital Lab portfolio is being built. Meanwhile, you can find our open-source projects on GitHub.",
-    "title": "Our",
-    "titleAccent": "Projects",
-    "subtitle": "The portfolio is being built: our first projects will appear here.",
-    "githubHeading": "Our code is on GitHub",
-    "githubText": "Our public projects are on GitHub: components, templates and tools you can use and improve.",
-    "githubCta": "Visit our GitHub",
-    "buildHeading": "What We",
-    "buildHeadingAccent": "Build",
-    "build": [
-      {
-        "title": "Websites",
-        "description": "Landing pages, portfolios and company sites that load fast on mobile."
-      },
-      {
-        "title": "Web apps",
-        "description": "Interactive web applications built with React and TypeScript."
-      },
-      {
-        "title": "Open source",
-        "description": "Components, templates and tools we share."
-      }
-    ],
-    "comingSoonBadge": "Coming soon",
-    "comingSoonTitle": "We are building our portfolio",
-    "comingSoonText": "We do not publish made-up examples. Real projects will appear here, and updates go out on Instagram first.",
-    "comingSoonCta": "Follow us on Instagram"
-  },
-  "contattiPage": {
-    "seoTitle": "Contact and free quote",
-    "seoDescription": "Tell us about your project. Flow Digital Lab replies within 24 hours with a free quote for websites, brand and strategy.",
-    "title": "Contact Us",
-    "subtitle": "Tell us in two minutes. We reply within 24 hours.",
-    "infoTitle": "Let's talk about your project",
-    "infoDescription": "Tell us what you need, even in a few lines. We reply within 24 hours.",
-    "methods": {
-      "email": "Email",
-      "whatsapp": "WhatsApp",
-      "location": "Base",
-      "locationValue": "Italy - We work remotely"
-    },
-    "hoursTitle": "Business Hours",
-    "hours": [
-      "Mon - Fri: 9:00 - 18:00",
-      "Saturday: By appointment",
-      "Sunday: Closed"
-    ],
-    "form": {
-      "nameLabel": "Full Name *",
-      "namePlaceholder": "John Smith",
-      "emailLabel": "Email *",
-      "emailPlaceholder": "john@example.com",
-      "messageLabel": "Message *",
-      "messagePlaceholder": "Tell us about your project...",
-      "privacyLabelPrefix": "I have read and accept the",
-      "privacyLabelLink": "Privacy Policy",
-      "submit": "Send Message",
-      "submitting": "Sending...",
-      "success": "Message sent. We reply within 24 hours.",
-      "error": "Something went wrong. Try again or message us on Instagram.",
-      "validation": {
-        "nameMin": "Name must be at least 2 characters.",
-        "emailInvalid": "Please enter a valid email address.",
-        "messageMin": "Message must be at least 10 characters.",
-        "privacyRequired": "You must accept the Privacy Policy to send the message."
-      }
-    }
   },
   "blog": {
     "seoTitle": "Blog - Guides and Insights",
@@ -229,35 +585,40 @@
       "title": "Privacy",
       "titleAccent": "Policy",
       "subtitle": "Which data we collect and how we use it.",
-      "updated": "Last updated: October 2026",
+      "updated": "Last updated: 18 December 2026",
       "sections": [
         {
           "heading": "1. Data controller",
           "body": "The controller is **Vito Strisciuglio**, trading as Flow Digital Lab, based in Bari (Puglia, Italy).",
-          "footer": "For any request about your data, write to **info@flowdigitallab.it**."
+          "footer": "For any request about your data, write to **info@flowdigitallab.it** or to the certified email (PEC) **vito.stri@pec.cloud**."
         },
         {
           "heading": "2. Which data we process and why",
-          "body": "We only process data you give us or that the site records in order to work:",
+          "body": "We only process data you give us or that the site records in order to work. It depends on the channel you choose:",
           "list": [
-            "**Messages from the form or WhatsApp:** name, email and the text of your message. We use them to reply and prepare a quote. Legal basis: pre-contractual steps you request (Art. 6.1.b GDPR). We keep them for 24 months after the last contact. If a contract starts, we keep them for its duration and then for 10 years for tax obligations.",
-            "**Technical browsing data:** IP address and requests recorded in the hosting provider's logs. They keep the site secure and working. Legal basis: legitimate interest (Art. 6.1.f GDPR). The provider keeps them for the period set in its own policy."
+            "**Contact form, sent by email:** name, email, company (optional), project type, indicative budget (optional) and project description. The form sends them to the controller's inbox and emails you an automatic confirmation at the address you give. We use them to reply and prepare a quote. Legal basis: pre-contractual steps you request (Art. 6.1.b GDPR).",
+            "**Contact form, sent on WhatsApp:** if you choose WhatsApp, the site sends nothing to our servers: it opens WhatsApp with a message pre-filled with the same form data (name, email, company, project type, budget, description), which you send from your own account. We receive the message, your phone number and your WhatsApp profile data (for example name and photo, if visible). Legal basis: pre-contractual steps you request (Art. 6.1.b GDPR).",
+            "**Email or PEC you write directly:** your address, the content of the message and any attachments. Same purpose and same legal basis.",
+            "**Retention of requests and messages:** 24 months after the last contact. If a contract starts, we keep them for its duration and then for 10 years for tax obligations.",
+            "**Technical browsing data:** IP address and requests recorded in the hosting provider's logs. They keep the site secure and working. Legal basis: legitimate interest (Art. 6.1.f GDPR). Logs are kept for a short period which, on the hosting plan we use, does not exceed 24 hours.",
+            "**Anti-bot protection and aggregate statistics:** the form is protected by Vercel BotID, which uses technical browser signals to check that the request is not automated. The site uses Vercel Web Analytics and Vercel Speed Insights, which measure pages visited and performance in aggregate form, without cookies and without identifying you. Legal basis: legitimate interest in the security and proper working of the site (Art. 6.1.f GDPR)."
           ],
-          "footer": "Providing the form data is optional. Without name, email and message we cannot reply. We do not use your data for advertising and we do not make automated decisions."
+          "footer": "In the form, fields marked * are needed to reply to you; company and budget are optional. If you do not provide them we cannot follow up on your request. We do not use your data for advertising and we do not make automated decisions."
         },
         {
           "heading": "3. Who we share data with",
-          "body": "We use providers that process data on our behalf:",
+          "body": "We use providers that process data on our behalf (processors):",
           "list": [
-            "**Vercel Inc.:** site hosting.",
-            "**Resend:** sending the contact form emails.",
-            "**Meta (WhatsApp):** only if you message us on WhatsApp, under their privacy notice."
+            "**Vercel Inc. (United States):** site hosting, technical logs, Web Analytics, Speed Insights and BotID.",
+            "**Resend, Inc. (United States):** sending the contact form emails (the one to us and the confirmation to you).",
+            "**Register S.p.A. (Florence, Italy):** provider of the info@flowdigitallab.it mailbox, where the requests we receive are kept for 24 months. It acts as a processor under Art. 28 GDPR.",
+            "**Meta (WhatsApp):** only if you message us on WhatsApp. It acts as an independent controller, under its own privacy notice."
           ],
-          "footer": "Some providers are based in the United States. Transfers use the safeguards the GDPR provides: the European Commission's standard contractual clauses or the EU-US Data Privacy Framework. **We do not sell your data.**"
+          "footer": "**Transfers outside the EU:** Vercel Inc. and Resend, Inc. are based in the United States and certified under the EU-US Data Privacy Framework, which the European Commission has recognised as adequate (decision of 10 July 2023). For Vercel, the data processing agreement also includes the European Commission's standard contractual clauses. For WhatsApp, Meta's privacy notice applies. **We do not sell your data.**"
         },
         {
           "heading": "4. Security",
-          "body": "The site uses an HTTPS connection. Messages arrive in the controller's email inbox and only the controller can access it."
+          "body": "The site uses an HTTPS connection. Requests arrive in the controller's email inbox and only the controller can access it."
         },
         {
           "heading": "5. Your rights",
@@ -270,7 +631,7 @@
             "**Portability:** receive your data in a structured format.",
             "**Objection:** object to processing based on legitimate interest."
           ],
-          "footer": "Write to info@flowdigitallab.it. We reply within 30 days. You can also lodge a complaint with the **Italian Data Protection Authority (Garante)** (garanteprivacy.it)."
+          "footer": "Write to info@flowdigitallab.it or to the PEC vito.stri@pec.cloud. We reply within 30 days. You can also lodge a complaint with the **Italian Data Protection Authority (Garante)** (garanteprivacy.it)."
         },
         {
           "heading": "6. Contact",
@@ -284,33 +645,35 @@
       "title": "Terms &",
       "titleAccent": "Conditions",
       "subtitle": "The rules that apply to our services.",
-      "updated": "Last updated: October 2026",
+      "updated": "Last updated: 18 December 2026",
       "sections": [
         {
           "heading": "1. Who we are and how a contract starts",
           "body": "The site belongs to **Vito Strisciuglio**, trading as Flow Digital Lab, based in Bari. The site presents our services for information. A contract starts when you accept the quote in writing.",
-          "footer": "We may update these terms. Changes apply from the date they are published and do not alter quotes already accepted."
+          "footer": "The full contract, which governs every project together with the accepted quote, is on the Pricing page (Contract section, also reachable from the footer). In case of conflict, the following prevail in this order: the accepted quote, the contract and these Terms. We may update these terms: changes apply from the date they are published and do not alter quotes already accepted."
         },
         {
           "heading": "2. Services",
           "body": "We offer:",
           "list": [
             "**Websites:** design and development of showcase sites and online shops.",
+            "**Landing page, management app and e-commerce:** the three products described on the Pricing page, governed by the full contract.",
             "**Brand identity:** logo, palette, typography and usage guide.",
-            "**Digital strategy:** a plan for channels, content and metrics."
+            "**Digital strategy:** a plan for channels, content and metrics.",
+            "**Maintenance (optional):** a monthly subscription that can be activated at delivery or later, with the fees and conditions of Art. 6 of the full contract."
           ],
           "footer": "The quote sets out the details of each project and forms part of the contract."
         },
         {
-          "heading": "3. Payments and invoicing",
+          "heading": "3. Payments and payment documents",
           "body": "Unless the quote says otherwise:",
           "list": [
             "**Deposit:** 50% of the amount at the start of the project.",
             "**Balance:** the remaining 50% on delivery.",
             "**Methods:** bank transfer, PayPal or credit card.",
-            "**Invoicing:** we issue an electronic invoice for each payment. Payment terms are stated on the invoice."
+            "**Payment document:** we issue a payment document (receipt) for each payment. Payment terms are stated on the document."
           ],
-          "footer": "Prices exclude VAT unless stated otherwise."
+          "footer": "Amounts are indicative and are confirmed in the accepted quote."
         },
         {
           "heading": "4. Revisions and changes",
@@ -320,7 +683,7 @@
         {
           "heading": "5. Intellectual property",
           "body": "**Before the balance:** the materials produced remain Flow Digital Lab's property.",
-          "footer": "**After the balance:** the client owns the agreed deliverables in full, including source files, graphics and code. Third-party components and open-source software stay under their own licence. We may show the work in our portfolio. The client's name and logo appear only with their consent, unless a non-disclosure agreement (NDA) applies."
+          "footer": "**After the balance:** we assign to the client the economic rights of use in the custom-made deliverables, including graphics and project-specific source code. Third-party components and open-source software stay under their own licence. Generic reusable tools, methods and components remain Flow Digital Lab's (know-how). We may show the work in our portfolio. The client's name and logo appear only with their consent, unless a non-disclosure agreement (NDA) applies."
         },
         {
           "heading": "6. Limitation of liability",
@@ -330,7 +693,7 @@
             "Problems with third-party services, such as hosting and domain.",
             "Delays caused by late feedback or lack of cooperation from the client."
           ],
-          "footer": "Maximum liability is limited to the amount paid for the project. This clause also appears in the quote and needs your specific written approval. If you are a consumer, your mandatory rights under the Italian Consumer Code remain valid."
+          "footer": "Maximum liability is limited to the amount actually paid by the client in the 12 months before the event. This clause also appears in the quote and needs your specific written approval. If you are a consumer, your mandatory rights under the Italian Consumer Code remain valid."
         },
         {
           "heading": "7. Governing law and jurisdiction",
@@ -346,7 +709,7 @@
       "title": "Cookie",
       "titleAccent": "Policy",
       "subtitle": "This site does not set cookies.",
-      "updated": "Last updated: October 2026",
+      "updated": "Last updated: 18 December 2026",
       "sections": [
         {
           "heading": "1. What we use",
@@ -354,7 +717,7 @@
           "list": [
             "**Theme preference (localStorage):** remembers the light or dark theme you choose. It stays on your device and is not sent to us. You can delete it from your browser settings."
           ],
-          "footer": "It is a technical tool tied to a choice you make, so it does not need your consent (Art. 122 Italian Privacy Code)."
+          "footer": "It is a technical tool tied to a choice you make, so it does not need your consent (Art. 122 Italian Privacy Code). The site also uses Vercel Web Analytics and Vercel Speed Insights, which measure visits and performance in aggregate form, without cookies and without identifying you, and Vercel BotID, which protects the form from bots: they use no cookies and do not require your consent. See the Privacy Policy for details."
         },
         {
           "heading": "2. What we do not use",
@@ -374,35 +737,231 @@
       ]
     }
   },
-  "audit": {
-    "heading": "Free website audit",
-    "text": "In 30 minutes we tell you what slows your site down, what Google is missing and what we'd fix first.",
-    "cta": "Book the audit"
-  },
-  "faq": {
-    "heading": "Frequently asked",
-    "headingAccent": "questions",
-    "items": [
+  "pricingPage": {
+    "seoTitle": "Pricing and contract: landing page, management app, e-commerce",
+    "seoDescription": "Landing page from €300, management app or e-commerce from €1,000. Maintenance from €30/month. Clear pricing and a full contract, no surprises.",
+    "label": "Pricing",
+    "title": "Clear pricing. Clear contract.",
+    "lead": "Three fixed-price solutions with optional monthly maintenance. Below you will also find the full contract, written out in full before you sign anything.",
+    "plansLabel": "Packages",
+    "plansTitle": "Choose what you need.",
+    "plansIntro": "Indicative prices, to be confirmed with a free quote. The build cost is paid once; maintenance is an optional monthly subscription.",
+    "setup": "Build",
+    "oneOff": "one-off",
+    "maintenance": "Maintenance",
+    "perMonth": "/month",
+    "includes": "Included in the build",
+    "maintenanceIncludes": "Included in maintenance",
+    "cta": "Request this package",
+    "plans": [
       {
-        "q": "How much does a website cost?",
-        "a": "It depends on pages, features and content. After a first call we send a free quote with costs and timing. You pay 50% at the start and 50% on delivery."
+        "name": "Landing page",
+        "tagline": "One page that converts: one offer, one action.",
+        "setup": "300",
+        "monthly": "30",
+        "features": [
+          "One-page site, responsive and fast",
+          "Custom design with your visual identity",
+          "Contact form and WhatsApp button",
+          "Basic SEO and social meta tags",
+          "Publishing on domain and hosting",
+          "Two rounds of design revisions"
+        ],
+        "maintenanceFeatures": [
+          "Hosting, SSL certificate and technical updates",
+          "Regular backups and monitoring",
+          "Small text and image changes",
+          "Support by email and WhatsApp"
+        ]
       },
       {
-        "q": "How long does it take?",
-        "a": "It depends on the project. After the call, the delivery date is written in the quote."
+        "name": "Management app",
+        "tagline": "Custom software to organise your work.",
+        "setup": "1,000",
+        "monthly": "150",
+        "featured": true,
+        "features": [
+          "Custom web application with private access",
+          "User, role and permission management",
+          "Records, registries and agreed workflows",
+          "Dashboard, filters and data export",
+          "Responsive interface for computer and smartphone",
+          "Initial training and user documentation"
+        ],
+        "maintenanceFeatures": [
+          "Hosting, database and security updates",
+          "Daily backups and monitoring",
+          "Bug fixes and small improvements",
+          "Priority support"
+        ]
       },
       {
-        "q": "What happens after launch?",
-        "a": "We measure results and fix what needs fixing. The support included is listed in the quote."
-      },
-      {
-        "q": "Can I update the content myself?",
-        "a": "Yes. At delivery we show you how to edit text and images, and the quote states how you will manage content."
-      },
-      {
-        "q": "Do you work with clients outside my city?",
-        "a": "Yes, we work remotely across Italy."
+        "name": "E-commerce",
+        "tagline": "Your online shop, ready to sell.",
+        "setup": "1,000",
+        "monthly": "150",
+        "features": [
+          "Product catalogue, categories and variants",
+          "Cart, checkout and online payments",
+          "Order, shipping and customer management",
+          "Legal pages and basic e-commerce compliance",
+          "Basic SEO and responsive design",
+          "Initial training on the admin panel"
+        ],
+        "maintenanceFeatures": [
+          "Hosting, database and security updates",
+          "Daily backups and monitoring",
+          "Bug fixes and small improvements",
+          "Priority support"
+        ]
       }
-    ]
+    ],
+    "notesTitle": "What is not included",
+    "notes": [
+      "The domain, third-party licences and payment provider fees are paid by the client.",
+      "Features not in the quote (integrations, extra modules, new pages) are quoted separately, before we start.",
+      "Maintenance is not mandatory: you can activate it at delivery or later."
+    ],
+    "contract": {
+      "label": "Contract",
+      "title": "The contract, in full.",
+      "intro": "This is the text that governs every project. It applies together with the accepted quote, which states the chosen package, features, timeline and price. Read it carefully: if anything is unclear, write to us before accepting.",
+      "updated": "Version 1.1, last updated: 18 December 2026",
+      "sections": [
+        {
+          "heading": "Art. 1 · Parties and subject matter",
+          "body": "The contract is concluded between **Vito Strisciuglio**, trading as Flow Digital Lab, based in Bari, Italy (the **Supplier**), and the person who accepts the quote (the **Client**). The Supplier undertakes to build one of the following digital products for the Client:",
+          "list": [
+            "**Landing page:** a one-page website for promotion or contact purposes.",
+            "**Management app:** a custom web application to manage the Client's data and processes.",
+            "**E-commerce:** an online shop with catalogue, cart, orders and payments."
+          ],
+          "footer": "The Client may also entrust the product's maintenance to the Supplier, for a fee, under Art. 6. The exact subject matter, features and specifications are those in the accepted quote, which forms an integral part of the contract."
+        },
+        {
+          "heading": "Art. 2 · Formation of the contract and documents",
+          "body": "The contract is formed when the Client accepts the quote in writing (including by email or other traceable means) and, where required, pays the deposit. In case of conflict, the following prevail in this order: the accepted quote, this contract, the website Terms and Conditions.",
+          "footer": "The Client declares to have the authority to be bound. If acting for a company, the Client is liable as legal representative or attorney."
+        },
+        {
+          "heading": "Art. 3 · Fees",
+          "body": "Unless a different amount is stated in the accepted quote, the build fees are:",
+          "list": [
+            "**Landing page:** €300.00 one-off.",
+            "**Management app:** €1,000.00 one-off.",
+            "**E-commerce:** €1,000.00 one-off."
+          ],
+          "footer": "The amounts shown are to be confirmed in the accepted quote, which states the final fee. Features not in the quote are quoted separately and started only after the Client's written approval."
+        },
+        {
+          "heading": "Art. 4 · Payment, payment documents and late payment",
+          "body": "Unless otherwise agreed in the quote, the build is paid as follows:",
+          "list": [
+            "**50% deposit** on confirmation of the quote, before work starts.",
+            "**50% balance** on delivery of the product ready for publication, within 7 days of the payment document.",
+            "**Methods:** bank transfer, PayPal or credit card.",
+            "**Payment document:** the Supplier issues a payment document (receipt) for each payment."
+          ],
+          "footer": "In case of late payment, default interest accrues as set by Italian Legislative Decree 231/2002 for commercial transactions and, for consumers, statutory interest. The Supplier may suspend work and publication until overdue amounts are paid, giving written notice. Non-payment of the balance prevents the transfer of rights under Art. 9."
+        },
+        {
+          "heading": "Art. 5 · Timeline and Client cooperation",
+          "body": "Delivery times are stated in the quote and are estimated in good faith. They start from receipt of the deposit and all necessary materials (texts, logos, images, access, data). The Client undertakes to:",
+          "list": [
+            "provide complete, correct materials and information, free of third-party rights;",
+            "reply to requests and give feedback within 5 business days;",
+            "appoint a contact person to approve each phase."
+          ],
+          "footer": "Delays due to missing materials, late feedback or changes requested during the work extend delivery times accordingly and are not a breach by the Supplier. If the Client does not respond for more than 30 days, the Supplier may treat the project as paused and charge the phases already completed."
+        },
+        {
+          "heading": "Art. 6 · Maintenance (optional service)",
+          "body": "Maintenance is an optional monthly subscription service, which can be activated at delivery or later, at these fees:",
+          "list": [
+            "**Landing page:** €30.00 per month.",
+            "**Management app or e-commerce:** €150.00 per month."
+          ],
+          "footer": "The fee is charged monthly in advance, unless otherwise agreed, and covers hosting, technical and security updates, backups, monitoring, fixing malfunctions (bugs) attributable to the Supplier, and ordinary support, within the limits described in the chosen package. Development of new features, new content, redesigns and work caused by changes made by the Client or third parties are excluded and quoted separately. The service runs month to month and renews automatically. Either party may withdraw with 30 days' written notice, effective at the end of the current month; fees already paid are not refundable for the remaining period. The Supplier may adjust fees with 60 days' written notice: if the Client does not accept, they may withdraw before the adjustment applies. If maintenance ends, the Client may ask to move the product to their own hosting (Art. 9), with any migration costs agreed in advance."
+        },
+        {
+          "heading": "Art. 7 · Revisions, delivery and acceptance",
+          "body": "The build fee includes two rounds of design revisions. Further revisions, or substantial changes after a phase is approved, are quoted separately and may change timelines.",
+          "footer": "On delivery the Client has 10 days to check the product and report in writing any non-conformity with the quote. The Supplier fixes them at no extra cost within a reasonable time. If no objection is raised by then, the product is deemed accepted. Putting the product into production or using it counts as acceptance."
+        },
+        {
+          "heading": "Art. 8 · Warranty on defects",
+          "body": "For 30 days from delivery the Supplier fixes free of charge any malfunctions attributable to their work, even without active maintenance. After that period, fixes are included only if maintenance is active; otherwise they are quoted separately.",
+          "footer": "The warranty does not cover defects caused by changes made by the Client or third parties, misuse, malfunctions of external services (hosting, domain, payment gateway, third-party APIs), updates refused by the Client, or unforeseeable events. Mandatory consumer rights are unaffected."
+        },
+        {
+          "heading": "Art. 9 · Intellectual property",
+          "body": "Until the fee is paid in full, all materials produced remain the Supplier's property and the Client may not publish or use them in production. On full payment, the Supplier assigns to the Client the economic exploitation rights in the custom deliverables, including graphics and project-specific source code, for the legal term and without territorial limits.",
+          "list": [
+            "**Third-party components:** libraries, frameworks, fonts, images and open source software remain under their own licences, which the Client agrees to respect.",
+            "**Know-how:** the Supplier retains ownership of generic, reusable tools, methods and components, whether pre-existing or independently developed.",
+            "**Portfolio:** the Supplier may show the work in their portfolio. The Client's name and logo are used only with their consent, unless an NDA applies.",
+            "**Client materials:** the Client warrants they hold the rights to them and holds the Supplier harmless from third-party claims arising from their use."
+          ]
+        },
+        {
+          "heading": "Art. 10 · Hosting, domain and third-party services",
+          "body": "Domain, hosting, email services, payment platforms and other third-party services are governed by their own contracts. If the Supplier manages them on the Client's behalf, they do so in the Client's name and interest; the Client remains the holder and bears the costs. The Supplier is not liable for interruptions, limits or price changes imposed by third-party providers. On request, the Client receives the admin credentials and may move the services to another provider."
+        },
+        {
+          "heading": "Art. 11 · Personal data and security",
+          "body": "The Client is the data controller for personal data collected through the product (customers, users, orders). When the Supplier processes that data to provide hosting, maintenance or support, they act as data processor under Art. 28 of Regulation (EU) 2016/679 (GDPR) and undertake to:",
+          "list": [
+            "process data only on the Client's documented instructions and for the purposes of the contract;",
+            "adopt appropriate security measures and bind anyone with access to confidentiality;",
+            "use sub-processors (for example the hosting provider) only in compliance with the GDPR and inform the Client on request;",
+            "assist the Client with data subject requests and notify them without delay of any data breach;",
+            "delete or return the data at the end of the service, unless required by law."
+          ],
+          "footer": "The Client remains responsible for privacy notices, legal bases, cookie banners and duties toward data subjects, unless the Supplier has included them in writing in the quote. For processing the Client's data as a business contact, the website Privacy Policy applies."
+        },
+        {
+          "heading": "Art. 12 · Confidentiality",
+          "body": "Each party keeps the other's non-public information, received in connection with the contract, confidential and uses it only to perform the contract. The obligation lasts for the term of the contract and for 3 years after it ends, and does not apply to information that is already public, already known, or that the law or an authority requires to be disclosed."
+        },
+        {
+          "heading": "Art. 13 · Limitation of liability",
+          "body": "The Supplier is liable within the limits of the professional diligence required. Except in cases of wilful misconduct or gross negligence, and to the extent permitted by law:",
+          "list": [
+            "the Supplier is not liable for indirect or consequential damages, lost profits, loss of data not covered by backups, or loss of business opportunities;",
+            "total liability is limited to the amount actually paid by the Client in the 12 months before the event;",
+            "the Supplier does not guarantee commercial results, search engine ranking or sales volumes."
+          ],
+          "footer": "Nothing in this article limits liability that cannot be excluded by law or mandatory consumer rights."
+        },
+        {
+          "heading": "Art. 14 · Withdrawal, suspension and termination",
+          "body": "**Withdrawal by a business Client:** the Client may withdraw from the build at any time by written notice, paying for work already done, calculated in proportion to progress, and expenses incurred. The deposit paid is non-refundable up to those amounts.",
+          "list": [
+            "**Consumers:** if the Client is a consumer and the contract is concluded at a distance, they may withdraw within 14 days of conclusion under Arts. 52 ff. of the Italian Consumer Code (Legislative Decree 206/2005). If they expressly ask to start work before the period ends, on withdrawal they pay for the service already provided (Art. 57). The right of withdrawal is lost once the service is fully performed, if performance began with their express consent and acknowledgment of that loss (Art. 59).",
+            "**Termination for breach:** either party may terminate the contract by a 15-day written notice to perform (Art. 1454 Italian Civil Code) in case of serious breach. The Supplier may also terminate if payment remains unpaid more than 30 days after the due date (express termination clause, Art. 1456 Civil Code).",
+            "**Effects:** on termination the Client pays what is due up to that point; the Supplier hands over the work done, subject to Art. 9 on full payment."
+          ]
+        },
+        {
+          "heading": "Art. 15 · Force majeure",
+          "body": "Neither party is liable for delays or failures due to unforeseeable events beyond their control (disasters, network or third-party service outages, acts of authorities, serious illness). The affected party informs the other promptly and resumes performance as soon as possible. If the impediment lasts more than 60 days, either party may withdraw without penalty, subject to payment for work already done."
+        },
+        {
+          "heading": "Art. 16 · Communications, amendments and assignment",
+          "body": "Communications are made by email to the addresses stated in the quote, and are valid if sent to the last address notified. The Supplier may update this contract for future contracts, effective on publication and without changing quotes already accepted. Any other change requires writing. The Client may not assign the contract without the Supplier's written consent. If a clause is void or ineffective, the others remain valid. A party's tolerance is not a waiver of its rights."
+        },
+        {
+          "heading": "Art. 17 · Governing law, jurisdiction and dispute resolution",
+          "body": "The contract is governed by Italian law. The parties first try to resolve disputes amicably, stating the reason for the disagreement in writing. The courts of **Bari** have exclusive jurisdiction. If the Client is a consumer, the courts of their place of residence or domicile have jurisdiction, and out-of-court dispute resolution tools provided by law remain available.",
+          "footer": "Under Arts. 1341 and 1342 of the Italian Civil Code, the business Client declares they have read and specifically approve these clauses: Art. 4 (late payment and suspension), Art. 5 (timeline and cooperation), Art. 6 (renewal, withdrawal and fee adjustment), Art. 7 (implied acceptance), Art. 8 (warranty), Art. 13 (limitation of liability), Art. 14 (withdrawal and termination), Art. 15 (force majeure) and Art. 17 (jurisdiction)."
+        }
+      ],
+      "contactNote": "To receive the contract as a PDF or ask about the terms, write to",
+      "email": "info@flowdigitallab.it",
+      "pec": "vito.stri@pec.cloud"
+    },
+    "ctaTitle1": "Ready to start?",
+    "ctaTitle2": "Ask for a quote.",
+    "ctaText": "Tell us what you need: we reply with a written quote stating the package price and timeline."
   }
 }

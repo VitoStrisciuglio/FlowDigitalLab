@@ -1,158 +1,103 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
-import { Menu, X, ArrowRight } from 'lucide-react';
-import { motion, AnimatePresence, useReducedMotion } from 'motion/react';
+import { useEffect, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { Link, usePathname } from '@/i18n/navigation';
-import ThemeToggle from './ThemeToggle';
-import LanguageSwitcher from './LanguageSwitcher';
+import Logo from '@/components/brand/Logo';
+import LanguageSwitcher from '@/components/LanguageSwitcher';
+import ThemeToggle from '@/components/ThemeToggle';
+import Button from '@/components/ui/Button';
+import MobileMenu from '@/components/nav/MobileMenu';
+import { PRIMARY_LINKS, isActive } from '@/components/nav/nav-links';
 
-interface NavbarProps { }
-
-const Navbar: React.FC<NavbarProps> = () => {
-    const [isScrolled, setIsScrolled] = useState<boolean>(false);
-    const [isMobileMenuOpen, setIsMobileMenuOpen] = useState<boolean>(false);
-    const pathname = usePathname();
+/**
+ * Sticky header: hides while scrolling down, returns on scroll up, so it
+ * only takes space when needed. Desktop shows inline links; below 1024px
+ * the burger opens the full-screen menu.
+ */
+export default function Navbar() {
     const t = useTranslations('nav');
-    const shouldReduceMotion = useReducedMotion();
+    const pathname = usePathname();
+    const [open, setOpen] = useState(false);
+    const [hidden, setHidden] = useState(false);
+    const lastY = useRef(0);
 
+    // Close the menu on navigation.
+    useEffect(() => setOpen(false), [pathname]);
+
+    // Lock page scroll while the menu is open.
     useEffect(() => {
-        const handleScroll = () => {
-            setIsScrolled(window.scrollY > 50);
+        document.documentElement.style.overflow = open ? 'hidden' : '';
+        return () => {
+            document.documentElement.style.overflow = '';
         };
-
-        window.addEventListener('scroll', handleScroll);
-        return () => window.removeEventListener('scroll', handleScroll);
-    }, []);
+    }, [open]);
 
     useEffect(() => {
-        if (isMobileMenuOpen) {
-            document.body.style.overflow = 'hidden';
-        } else {
-            document.body.style.overflow = 'auto';
-        }
-
-        return () => { document.body.style.overflow = 'auto'; };
-    }, [isMobileMenuOpen]);
-
-    const navLinks = [
-        { name: t('home'), path: '/' },
-        { name: t('servizi'), path: '/servizi' },
-        { name: t('progetti'), path: '/progetti' },
-        { name: t('blog'), path: '/blog' },
-        { name: t('contatti'), path: '/contatti' },
-    ];
+        let frame = 0;
+        const onScroll = () => {
+            cancelAnimationFrame(frame);
+            frame = requestAnimationFrame(() => {
+                const y = window.scrollY;
+                const delta = y - lastY.current;
+                if (Math.abs(delta) > 6) {
+                    setHidden(y > 160 && delta > 0);
+                    lastY.current = y;
+                }
+            });
+        };
+        window.addEventListener('scroll', onScroll, { passive: true });
+        return () => {
+            window.removeEventListener('scroll', onScroll);
+            cancelAnimationFrame(frame);
+        };
+    }, []);
 
     return (
         <>
-            <motion.nav
-                className={`navbar ${isScrolled ? 'scrolled' : ''}`}
-                initial={shouldReduceMotion ? false : { y: -100 }}
-                animate={{ y: 0 }}
-                transition={{ duration: 0.4 }}
-            >
-                <div className="container navbar-content">
-                    <Link href="/" className="navbar-logo" onClick={() => setIsMobileMenuOpen(false)}>
-                        <span className="text-accent">Flow</span>
-                        <span className="logo-subtitle">Digital Lab</span>
+            <header className="site-header" data-hidden={hidden && !open} data-menu-open={open}>
+                <div className="container nav-inner">
+                    <Link href="/" className="nav-logo" aria-label="Flow Digital Lab — Home">
+                        <Logo variant="horizontal" height={38} title="Flow Digital Lab" />
                     </Link>
 
-                    <ul className="navbar-links desktop-nav">
-                        {navLinks.map((link) => (
-                            <li key={link.path}>
-                                <Link
-                                    href={link.path}
-                                    className={`nav-link ${pathname === link.path ? 'active' : ''}`}
-                                >
-                                    {link.name}
-                                </Link>
-                            </li>
-                        ))}
-                    </ul>
+                    <nav className="nav-links" aria-label={t('mainLabel')}>
+                        <ul role="list">
+                            {PRIMARY_LINKS.map((link) => (
+                                <li key={link.href}>
+                                    <Link
+                                        href={link.href}
+                                        className="nav-link"
+                                        aria-current={isActive(pathname, link.href) ? 'page' : undefined}
+                                    >
+                                        {t(link.key)}
+                                    </Link>
+                                </li>
+                            ))}
+                        </ul>
+                    </nav>
 
-                    <div className="navbar-actions">
-                        <LanguageSwitcher />
-                        <ThemeToggle />
-                        <Link href="/contatti" className="btn btn-primary navbar-cta">
-                            {t('contactCta')}
-                        </Link>
-
+                    <div className="nav-actions">
+                        <div className="nav-desktop-only">
+                            <LanguageSwitcher />
+                            <ThemeToggle />
+                            <Button href="/contact" className="nav-cta">{t('cta')}</Button>
+                        </div>
                         <button
-                            className="mobile-menu-toggle"
-                            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-                            aria-label={isMobileMenuOpen ? 'Chiudi menu' : 'Apri menu'}
+                            type="button"
+                            className="nav-burger"
+                            aria-expanded={open}
+                            aria-controls="mobile-menu"
+                            aria-label={open ? t('close') : t('menu')}
+                            onClick={() => setOpen((v) => !v)}
                         >
-                            <motion.div
-                                initial={false}
-                                animate={{ rotate: isMobileMenuOpen ? 90 : 0 }}
-                                transition={{ duration: 0.2 }}
-                            >
-                                {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
-                            </motion.div>
+                            <span className="burger-bar" />
+                            <span className="burger-bar" />
                         </button>
                     </div>
                 </div>
-            </motion.nav>
-
-            <AnimatePresence>
-                {isMobileMenuOpen && (
-                    <motion.div
-                        className="mobile-nav-overlay"
-                        initial={{ opacity: 0, clipPath: 'circle(0% at 100% 0)' }}
-                        animate={{ opacity: 1, clipPath: 'circle(150% at 100% 0)' }}
-                        exit={{ opacity: 0, clipPath: 'circle(0% at 100% 0)' }}
-                        transition={{ type: 'spring', damping: 25, stiffness: 100, duration: 0.4 }}
-                    >
-                        <div className="mobile-nav-content">
-                            <ul className="mobile-nav-links">
-                                {navLinks.map((link, index) => (
-                                    <motion.li
-                                        key={link.path}
-                                        initial={{ opacity: 0, x: 50 }}
-                                        animate={{ opacity: 1, x: 0 }}
-                                        transition={{ delay: 0.15 + index * 0.05 }}
-                                    >
-                                        <Link
-                                            href={link.path}
-                                            className={`mobile-nav-link ${pathname === link.path ? 'active' : ''}`}
-                                            onClick={() => setIsMobileMenuOpen(false)}
-                                        >
-                                            <span className="link-text">{link.name}</span>
-                                            {pathname === link.path && <ArrowRight size={20} className="active-indicator" />}
-                                        </Link>
-                                    </motion.li>
-                                ))}
-                            </ul>
-
-                            <motion.div
-                                className="mobile-nav-utility"
-                                initial={{ opacity: 0, y: 20 }}
-                                animate={{ opacity: 1, y: 0 }}
-                                transition={{ delay: 0.4 }}
-                            >
-                                <LanguageSwitcher />
-                                <ThemeToggle />
-                            </motion.div>
-
-                            <motion.div
-                                className="mobile-socials"
-                                initial={{ opacity: 0, y: 20 }}
-                                animate={{ opacity: 1, y: 0 }}
-                                transition={{ delay: 0.5 }}
-                            >
-                                <p>Seguici sui social</p>
-                                <div className="social-links">
-                                    <a href="https://instagram.com/flow_digital.lab" target="_blank" rel="noopener noreferrer">Instagram</a>
-                                    <a href="mailto:info@flowdigitallab.it">Email</a>
-                                </div>
-                            </motion.div>
-                        </div>
-                    </motion.div>
-                )}
-            </AnimatePresence>
+            </header>
+            <MobileMenu open={open} onClose={() => setOpen(false)} />
         </>
     );
-};
-
-export default Navbar;
+}

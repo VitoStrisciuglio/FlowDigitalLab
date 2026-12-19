@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
     if (!post) return {};
     return buildMetadata({
         locale,
-        path: `/blog/${slug}`,
+        href: { pathname: '/blog/[slug]', params: { slug } },
         title: post.title,
         description: post.excerpt,
         type: 'article',
@@ -56,7 +56,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         inLanguage: locale,
         mainEntityOfPage: `${SITE_URL}/${locale}/blog/${slug}`,
         author: { '@type': 'Organization', name: SITE_NAME },
-        publisher: { '@type': 'Organization', name: SITE_NAME, logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo.svg` } },
+        publisher: { '@type': 'Organization', name: SITE_NAME, logo: { '@type': 'ImageObject', url: `${SITE_URL}/brand/symbol.svg` } },
     };
 
     return (

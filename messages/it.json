@@ -3,7 +3,559 @@
     "whatsappCta": "Contattaci su WhatsApp",
     "whatsappMessage": "Ciao, vorrei informazioni su...",
     "readMore": "Leggi di più",
-    "allCategory": "Tutti"
+    "allCategory": "Tutti",
+    "skipToContent": "Vai al contenuto",
+    "learnMore": "Scopri di più",
+    "backTo": "Torna a"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Servizi",
+    "projects": "Progetti",
+    "about": "Chi siamo",
+    "contact": "Contatti",
+    "blog": "Blog",
+    "cta": "Parliamo del progetto",
+    "mainLabel": "Navigazione principale",
+    "menu": "Apri il menu",
+    "close": "Chiudi il menu",
+    "mobileLabel": "Menu di navigazione",
+    "pricing": "Prezzi"
+  },
+  "hero": {
+    "label": "Digital Creative & Technology Studio",
+    "line1": "Progettiamo.",
+    "line2": "Costruiamo.",
+    "line3": "Diamo flusso.",
+    "subtitle": "Progettiamo identità digitali, esperienze web e soluzioni tecnologiche che trasformano le idee in risultati concreti.",
+    "ctaPrimary": "Parliamo del tuo progetto",
+    "ctaSecondary": "Scopri cosa facciamo",
+    "disciplinesLabel": "Discipline",
+    "disciplines": [
+      "Branding & Identity",
+      "Web Design & UX",
+      "Web Development",
+      "Software & Automation",
+      "AI & Innovation"
+    ]
+  },
+  "manifesto": {
+    "label": "Manifesto",
+    "title": "Le idee hanno bisogno della tecnologia giusta per diventare realtà.",
+    "text": "Non separiamo chi pensa da chi costruisce. Strategia, design e sviluppo lavorano nello stesso team, sullo stesso obiettivo: un'esperienza digitale che funziona, si capisce e si può misurare.",
+    "pillars": [
+      {
+        "title": "Strategia",
+        "text": "Partiamo da obiettivi, pubblico e vincoli reali. Poi decidiamo cosa costruire, e cosa no."
+      },
+      {
+        "title": "Design",
+        "text": "Identità e interfacce progettate insieme, con un sistema coerente dal logo al bottone."
+      },
+      {
+        "title": "Sviluppo",
+        "text": "Codice pulito, veloce e accessibile. Quello che viene disegnato è quello che va online."
+      }
+    ]
+  },
+  "services": {
+    "label": "Servizi",
+    "title": "Cinque discipline. Un unico flusso.",
+    "intro": "Dalla marca al software: ogni servizio funziona da solo, ma rende di più insieme agli altri.",
+    "viewAll": "Tutti i servizi",
+    "deliverables": "Cosa include",
+    "items": [
+      {
+        "slug": "branding",
+        "title": "Branding & Digital Identity",
+        "short": "Identità visiva, brand strategy, design system e comunicazione digitale.",
+        "tags": [
+          "Identità visiva",
+          "Brand strategy",
+          "Design system",
+          "Comunicazione digitale"
+        ]
+      },
+      {
+        "slug": "web-design",
+        "title": "Web Design & UX",
+        "short": "Interfacce, UX/UI design, siti web e landing page orientate alla conversione.",
+        "tags": [
+          "UX/UI design",
+          "Siti web",
+          "Landing page",
+          "Prototipi"
+        ]
+      },
+      {
+        "slug": "development",
+        "title": "Web Development",
+        "short": "Sviluppo frontend, backend, piattaforme web e applicazioni personalizzate.",
+        "tags": [
+          "Frontend",
+          "Backend",
+          "Piattaforme web",
+          "Applicazioni custom"
+        ]
+      },
+      {
+        "slug": "software",
+        "title": "Software & Automation",
+        "short": "Software gestionali, SaaS, integrazioni API e automazioni aziendali.",
+        "tags": [
+          "Gestionali",
+          "SaaS",
+          "Integrazioni API",
+          "Automazioni"
+        ]
+      },
+      {
+        "slug": "ai",
+        "title": "AI & Digital Innovation",
+        "short": "Soluzioni basate su intelligenza artificiale e ottimizzazione dei processi digitali.",
+        "tags": [
+          "Assistenti AI",
+          "Automazione intelligente",
+          "Ottimizzazione dei processi"
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "label": "Progetti selezionati",
+    "title": "Il lavoro, raccontato per intero.",
+    "intro": "Ogni progetto verrà presentato con il problema affrontato, la soluzione realizzata, le tecnologie usate e, quando verificabili, i risultati.",
+    "emptyBadge": "In arrivo",
+    "emptyTitle": "Stiamo costruendo il portfolio",
+    "emptyText": "Non pubblichiamo esempi inventati, clienti fittizi o metriche non verificabili. I primi casi studio compariranno qui quando saranno pronti.",
+    "formatLabel": "Come presenteremo ogni progetto",
+    "fields": [
+      {
+        "key": "Problema",
+        "text": "Che cosa non funzionava e perché contava."
+      },
+      {
+        "key": "Soluzione",
+        "text": "Cosa abbiamo progettato e costruito."
+      },
+      {
+        "key": "Tecnologie",
+        "text": "Lo stack e gli strumenti utilizzati."
+      },
+      {
+        "key": "Risultati",
+        "text": "Solo dati verificabili."
+      }
+    ],
+    "cta": "Tutti i progetti",
+    "ctaContact": "Hai un progetto in mente?",
+    "fieldsHeading": "Struttura di un caso studio"
+  },
+  "process": {
+    "label": "Il nostro processo",
+    "title": "Cinque passi, dalla prima call al dopo lancio.",
+    "intro": "Un metodo semplice e trasparente: sai sempre dove siamo e cosa arriva dopo.",
+    "steps": [
+      {
+        "title": "Discover",
+        "text": "Analisi, ascolto e comprensione degli obiettivi."
+      },
+      {
+        "title": "Strategize",
+        "text": "Definizione della direzione e della soluzione."
+      },
+      {
+        "title": "Design",
+        "text": "Progettazione dell'esperienza e dell'identità."
+      },
+      {
+        "title": "Develop",
+        "text": "Implementazione e sviluppo tecnologico."
+      },
+      {
+        "title": "Launch & Evolve",
+        "text": "Pubblicazione, monitoraggio e miglioramento."
+      }
+    ]
+  },
+  "cta": {
+    "title1": "Hai un'idea?",
+    "title2": "Diamole forma.",
+    "text": "Raccontaci il tuo progetto. Costruiamo insieme il prossimo passo.",
+    "button": "Iniziamo a parlarne"
+  },
+  "footer": {
+    "tagline": "Trasformiamo le visioni in un flusso digitale.",
+    "description": "Digital Creative & Technology Studio. Branding, web, software e AI per progetti che vogliono funzionare davvero.",
+    "navHeading": "Navigazione",
+    "servicesHeading": "Servizi",
+    "contactHeading": "Contatti",
+    "legalHeading": "Legale",
+    "location": "Italia, lavoriamo da remoto",
+    "rights": "Tutti i diritti riservati.",
+    "privacy": "Privacy Policy",
+    "terms": "Termini & Condizioni",
+    "cookie": "Cookie Policy",
+    "owner": "di Vito Strisciuglio, Bari",
+    "social": "Social",
+    "whatsapp": "WhatsApp",
+    "contract": "Contratto completo",
+    "pec": "PEC"
+  },
+  "home": {
+    "seoTitle": "Digital Creative & Technology Studio: branding, web, software e AI",
+    "seoDescription": "Flow Digital Lab è uno studio creativo e tecnologico: brand identity, web design, sviluppo, software su misura e AI. Parliamo del tuo progetto."
+  },
+  "servicesPage": {
+    "seoTitle": "Servizi: branding, web design, sviluppo, software e AI",
+    "seoDescription": "Cinque servizi integrati: brand identity, web design e UX, web development, software e automazioni, AI. Scopri cosa include ciascuno.",
+    "label": "Servizi",
+    "title": "Strategia, design e tecnologia nello stesso studio.",
+    "lead": "Lavoriamo su un singolo servizio o su tutto il percorso, dall'identità al software. Scegli da dove partire.",
+    "processCta": "Hai dubbi su da dove iniziare? Raccontaci l'obiettivo e ti indichiamo il percorso più semplice."
+  },
+  "servicePages": {
+    "labels": {
+      "index": "Servizio",
+      "whatWeDo": "Cosa facciamo",
+      "when": "Quando ha senso",
+      "tools": "Strumenti e ambiti",
+      "others": "Altri servizi",
+      "process": "Come lavoriamo",
+      "processText": "Ogni progetto segue lo stesso processo in cinque passi, adattato alla tua situazione.",
+      "all": "Tutti i servizi"
+    },
+    "branding": {
+      "seoTitle": "Branding & Digital Identity: identità visiva e brand strategy",
+      "seoDescription": "Brand strategy, identità visiva, design system e comunicazione digitale. Un'identità coerente dal logo al sito.",
+      "title": "Un'identità che si riconosce. Ovunque.",
+      "lead": "Logo, sistema visivo e voce del brand, progettati per funzionare sullo schermo prima ancora che sulla carta.",
+      "deliverables": [
+        {
+          "title": "Brand strategy",
+          "text": "Posizionamento, valori e tono di voce: la base su cui poggia ogni scelta visiva."
+        },
+        {
+          "title": "Identità visiva",
+          "text": "Logo, palette, tipografia e regole d'uso, in versione chiara e scura."
+        },
+        {
+          "title": "Design system",
+          "text": "Token, componenti e linee guida per mantenere coerenza tra sito, prodotto e comunicazione."
+        },
+        {
+          "title": "Comunicazione digitale",
+          "text": "Template e asset per social, presentazioni e materiali online."
+        }
+      ],
+      "when": [
+        "Stai lanciando un'attività e vuoi partire con un'immagine solida.",
+        "Il tuo brand è cresciuto, ma comunicazione e prodotto non si somigliano più.",
+        "Devi rinnovare un logo senza perdere ciò che ti rende riconoscibile."
+      ],
+      "tools": [
+        "Figma",
+        "SVG",
+        "Design token",
+        "Brand guidelines"
+      ],
+      "cta": "Parliamo della tua identità"
+    },
+    "web-design": {
+      "seoTitle": "Web Design & UX: siti e landing page orientati alla conversione",
+      "seoDescription": "UX/UI design, siti web e landing page progettati per portare richieste, vendite e prenotazioni.",
+      "title": "Interfacce che guidano all'azione.",
+      "lead": "Progettiamo siti e landing page partendo da chi li usa e da cosa deve succedere dopo: una richiesta, un acquisto, una prenotazione.",
+      "deliverables": [
+        {
+          "title": "UX e architettura dell'informazione",
+          "text": "Mappa del sito, percorsi utente e gerarchia dei contenuti."
+        },
+        {
+          "title": "UI design",
+          "text": "Layout, tipografia e componenti responsive, dal mobile al desktop."
+        },
+        {
+          "title": "Siti web e landing page",
+          "text": "Pagine progettate per convertire, con CTA chiare e form essenziali."
+        },
+        {
+          "title": "Prototipi",
+          "text": "Prototipi cliccabili da validare prima di scrivere codice."
+        }
+      ],
+      "when": [
+        "Il sito attuale non genera richieste.",
+        "Devi lanciare una campagna e ti serve una landing dedicata.",
+        "Vuoi un design system riutilizzabile per le prossime pagine."
+      ],
+      "tools": [
+        "Figma",
+        "Prototipazione",
+        "Accessibilità WCAG",
+        "Ottimizzazione della conversione"
+      ],
+      "cta": "Progettiamo il tuo sito"
+    },
+    "development": {
+      "seoTitle": "Web Development: siti, piattaforme e applicazioni su misura",
+      "seoDescription": "Sviluppo frontend e backend con Next.js, React e TypeScript. Performance, SEO tecnica e accessibilità curate.",
+      "title": "Codice pulito, veloce, accessibile.",
+      "lead": "Sviluppiamo siti, piattaforme e applicazioni web con uno stack moderno, curando performance, SEO tecnica e manutenibilità.",
+      "deliverables": [
+        {
+          "title": "Frontend",
+          "text": "Interfacce in React e Next.js, responsive e accessibili."
+        },
+        {
+          "title": "Backend e API",
+          "text": "Logica applicativa, database e API costruiti sulle tue esigenze."
+        },
+        {
+          "title": "Piattaforme web",
+          "text": "Siti editoriali, e-commerce e portali con contenuti gestibili."
+        },
+        {
+          "title": "Performance e SEO tecnica",
+          "text": "Core Web Vitals, dati strutturati, sitemap e analytics configurati."
+        }
+      ],
+      "when": [
+        "Hai un sito lento o difficile da aggiornare.",
+        "Ti serve una piattaforma con logiche specifiche.",
+        "Vuoi passare da un template a una base di codice tua."
+      ],
+      "tools": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js"
+      ],
+      "cta": "Raccontaci cosa vuoi costruire"
+    },
+    "software": {
+      "seoTitle": "Software & Automation: gestionali, SaaS e integrazioni API",
+      "seoDescription": "Software gestionali, SaaS, integrazioni API e automazioni che sostituiscono i passaggi manuali con flussi affidabili.",
+      "title": "Software su misura per i tuoi processi.",
+      "lead": "Gestionali, SaaS e integrazioni che sostituiscono fogli di calcolo e passaggi manuali con flussi affidabili.",
+      "deliverables": [
+        {
+          "title": "Software gestionali",
+          "text": "Strumenti interni costruiti sui processi reali dell'azienda."
+        },
+        {
+          "title": "SaaS",
+          "text": "Dal prototipo al prodotto: autenticazione, abbonamenti, dashboard."
+        },
+        {
+          "title": "Integrazioni API",
+          "text": "Collegamento tra gestionali, CRM, e-commerce e servizi esterni."
+        },
+        {
+          "title": "Automazioni",
+          "text": "Eliminiamo i compiti ripetitivi: notifiche, report, sincronizzazioni."
+        }
+      ],
+      "when": [
+        "Usi più strumenti che non comunicano tra loro.",
+        "Un processo manuale ti costa tempo ogni settimana.",
+        "Hai un'idea di prodotto e vuoi un MVP solido."
+      ],
+      "tools": [
+        "API REST",
+        "Webhook",
+        "Database",
+        "Cloud"
+      ],
+      "cta": "Analizziamo i tuoi processi"
+    },
+    "ai": {
+      "seoTitle": "AI & Digital Innovation: intelligenza artificiale per i processi digitali",
+      "seoDescription": "Assistenti, automazione intelligente e ottimizzazione dei processi con intelligenza artificiale, con obiettivi misurabili.",
+      "title": "L'AI dove serve, non dove fa scena.",
+      "lead": "Integriamo l'intelligenza artificiale nei processi digitali per risparmiare tempo e migliorare la qualità del lavoro, con obiettivi misurabili.",
+      "deliverables": [
+        {
+          "title": "Assistenti e chatbot",
+          "text": "Assistenti che rispondono usando i tuoi contenuti, per supporto clienti e uso interno."
+        },
+        {
+          "title": "Automazione intelligente",
+          "text": "Classificazione, estrazione di dati e generazione di contenuti dentro i tuoi flussi."
+        },
+        {
+          "title": "Analisi e ottimizzazione",
+          "text": "Individuiamo dove l'AI porta valore reale e dove no."
+        },
+        {
+          "title": "Integrazione responsabile",
+          "text": "Attenzione a privacy, costi di utilizzo e supervisione umana."
+        }
+      ],
+      "when": [
+        "Vuoi capire concretamente cosa può fare l'AI per la tua attività.",
+        "Hai attività ripetitive su testi, documenti o richieste.",
+        "Vuoi un assistente che risponda con le tue informazioni."
+      ],
+      "tools": [
+        "Modelli linguistici",
+        "RAG",
+        "API",
+        "Automazione dei flussi"
+      ],
+      "cta": "Valutiamo un caso d'uso"
+    }
+  },
+  "projectsPage": {
+    "seoTitle": "Progetti: portfolio e open source",
+    "seoDescription": "Il portfolio di Flow Digital Lab è in costruzione: i casi studio verranno pubblicati con problema, soluzione, tecnologie e risultati verificabili.",
+    "label": "Progetti",
+    "title": "Casi studio, senza finzioni.",
+    "lead": "Preferiamo mostrare pochi lavori veri che molti esempi inventati. Qui trovi come li presenteremo e dove seguire gli aggiornamenti.",
+    "openSourceTitle": "Nel frattempo: codice aperto",
+    "openSourceText": "Componenti, template e strumenti pubblici si trovano su GitHub.",
+    "githubCta": "Vai su GitHub",
+    "instagramTitle": "Aggiornamenti",
+    "instagramText": "I nuovi lavori escono prima su Instagram.",
+    "instagramCta": "Seguici su Instagram"
+  },
+  "aboutPage": {
+    "seoTitle": "Chi siamo: uno studio creativo e tecnologico",
+    "seoDescription": "Flow Digital Lab unisce strategia, design e sviluppo in un unico studio. Scopri il nostro approccio e i principi con cui lavoriamo.",
+    "label": "Chi siamo",
+    "title": "Uno studio dove chi progetta e chi sviluppa lavora insieme.",
+    "lead": "Flow Digital Lab è un Digital Creative & Technology Studio con base a Bari. Lavoriamo da remoto con clienti in tutta Italia, unendo identità, web e software in un unico flusso.",
+    "principlesLabel": "Principi",
+    "principlesTitle": "Come lavoriamo, e perché.",
+    "principles": [
+      {
+        "title": "Precisione",
+        "text": "Dettagli curati, scelte motivate, niente di decorativo che non serva."
+      },
+      {
+        "title": "Competenza tecnologica",
+        "text": "Progettiamo sapendo come verrà costruito, e costruiamo sapendo a cosa serve."
+      },
+      {
+        "title": "Creatività",
+        "text": "Idee originali, non template riadattati: ogni progetto parte da un foglio bianco."
+      },
+      {
+        "title": "Affidabilità",
+        "text": "Tempi e costi chiari, comunicazione diretta, consegne verificabili."
+      },
+      {
+        "title": "Innovazione",
+        "text": "Adottiamo nuovi strumenti, AI compresa, quando migliorano davvero il risultato."
+      },
+      {
+        "title": "Attenzione ai risultati",
+        "text": "Misuriamo ciò che conta: richieste, tempi di caricamento, conversioni."
+      }
+    ],
+    "factsLabel": "In breve",
+    "facts": [
+      {
+        "key": "Sede",
+        "value": "Bari, Italia"
+      },
+      {
+        "key": "Modalità",
+        "value": "Da remoto, in tutta Italia"
+      },
+      {
+        "key": "Lingue",
+        "value": "Italiano, inglese"
+      },
+      {
+        "key": "Risposta",
+        "value": "Entro 24 ore"
+      }
+    ],
+    "factsIntro": "Studio di Vito Strisciuglio.",
+    "ctaTitle": "Vuoi capire se siamo la scelta giusta?",
+    "ctaText": "Una conversazione di mezz'ora basta per capirlo, senza impegno."
+  },
+  "contactPage": {
+    "seoTitle": "Contatti: parliamo del tuo progetto",
+    "seoDescription": "Raccontaci il tuo progetto: branding, web, software o AI. Rispondiamo entro 24 ore.",
+    "label": "Contatti",
+    "title": "Raccontaci il tuo progetto.",
+    "lead": "Più dettagli ci dai, più la risposta sarà utile. Rispondiamo entro 24 ore.",
+    "directTitle": "Contatto diretto",
+    "methods": {
+      "email": "Email",
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram",
+      "location": "Sede",
+      "locationValue": "Bari, Italia. Lavoriamo da remoto."
+    },
+    "hoursTitle": "Orari",
+    "hours": [
+      "Lun - Ven: 9:00 - 18:00",
+      "Sabato: su appuntamento",
+      "Domenica: chiuso"
+    ],
+    "form": {
+      "nameLabel": "Nome",
+      "emailLabel": "Email",
+      "companyLabel": "Azienda",
+      "optional": "facoltativo",
+      "typeLabel": "Tipologia di progetto",
+      "typePlaceholder": "Seleziona",
+      "types": {
+        "branding": "Branding & identità",
+        "web-design": "Web design & UX",
+        "development": "Web development",
+        "software": "Software & automazioni",
+        "ai": "AI & innovazione",
+        "other": "Non lo so ancora / altro"
+      },
+      "budgetLabel": "Budget indicativo",
+      "budgetPlaceholder": "Preferisco non indicarlo",
+      "budgets": {
+        "lt-3k": "Meno di 3.000 €",
+        "3k-8k": "3.000 - 8.000 €",
+        "8k-20k": "8.000 - 20.000 €",
+        "gt-20k": "Oltre 20.000 €",
+        "tbd": "Da definire"
+      },
+      "messageLabel": "Descrizione del progetto",
+      "messageHint": "Obiettivi, tempi, riferimenti che ti piacciono: anche poche righe.",
+      "privacyPrefix": "Ho letto la",
+      "privacyLink": "Privacy Policy",
+      "privacySuffix": "e so che i miei dati saranno trattati per rispondere alla mia richiesta. *",
+      "submit": "Invia la richiesta",
+      "submitting": "Invio in corso...",
+      "success": "Richiesta inviata. Ti rispondiamo entro 24 ore.",
+      "error": "Non siamo riusciti a inviare il messaggio. Riprova tra poco oppure scrivici a",
+      "rateLimited": "Troppi tentativi ravvicinati. Attendi un minuto e riprova.",
+      "validation": {
+        "nameMin": "Inserisci il tuo nome (almeno 2 caratteri).",
+        "emailInvalid": "Inserisci un indirizzo email valido.",
+        "typeRequired": "Seleziona una tipologia di progetto.",
+        "messageMin": "Descrivi il progetto in almeno 20 caratteri.",
+        "privacyRequired": "Per inviare conferma di aver letto la Privacy Policy."
+      },
+      "choice": {
+        "title": "Come vuoi inviare la richiesta?",
+        "text": "Abbiamo preparato il messaggio con i dati che hai inserito. Scegli dove mandarlo.",
+        "whatsapp": "Invia su WhatsApp",
+        "whatsappHint": "Si apre WhatsApp con il messaggio già pronto.",
+        "email": "Invia via email",
+        "emailHint": "Lo riceviamo subito e ti rispondiamo per email.",
+        "cancel": "Annulla e modifica",
+        "whatsappOpened": "Ti abbiamo aperto WhatsApp: premi invio per mandare il messaggio.",
+        "wa": {
+          "greeting": "Ciao, sono {name}.",
+          "email": "Email",
+          "company": "Azienda",
+          "project": "Progetto",
+          "budget": "Budget"
+        }
+      },
+      "requiredLegend": "* campo obbligatorio"
+    }
   },
   "theme": {
     "light": "Chiaro",
@@ -14,202 +566,6 @@
     "switchLabel": "Cambia lingua",
     "it": "Italiano",
     "en": "Inglese"
-  },
-  "nav": {
-    "home": "Home",
-    "servizi": "Servizi",
-    "progetti": "Progetti",
-    "blog": "Blog",
-    "contatti": "Contatti",
-    "contactCta": "Contattaci"
-  },
-  "hero": {
-    "badge": "Web agency per PMI italiane",
-    "titleLine1": "Siti web e brand che portano",
-    "titleAccent": "clienti",
-    "titleLine2Full": "clienti alla tua attività.",
-    "subtitle": "Progettiamo e sviluppiamo il tuo sito, la tua identità visiva e la strategia per farti trovare online. Rispondiamo entro 24 ore.",
-    "ctaPrimary": "Richiedi un preventivo gratuito",
-    "ctaSecondary": "Vedi i servizi",
-    "stats": [
-      {
-        "value": "24 h",
-        "label": "Per rispondere alla tua richiesta"
-      },
-      {
-        "value": "2",
-        "label": "Round di revisioni sul design"
-      },
-      {
-        "value": "Italia",
-        "label": "Lavoriamo da remoto"
-      }
-    ]
-  },
-  "services": {
-    "heading": "Cosa",
-    "headingAccent": "facciamo",
-    "subtitle": "Tre servizi. Per ognuno trovi cosa ricevi.",
-    "items": [
-      {
-        "title": "Siti web",
-        "description": "Sito vetrina o e-commerce in Next.js, veloce da mobile, con SEO di base e accessibilità curata. Lo consegniamo online, con analytics configurato.",
-        "features": [
-          "Design su misura",
-          "Sviluppo in Next.js",
-          "SEO tecnica",
-          "Formazione all'uso"
-        ]
-      },
-      {
-        "title": "Brand identity",
-        "description": "Logo, palette, tipografia e un manuale d'uso di poche pagine, così ogni materiale sembra fatto dalla stessa mano.",
-        "features": [
-          "Logo",
-          "Palette e tipografia",
-          "Manuale d'uso"
-        ]
-      },
-      {
-        "title": "Strategia digitale",
-        "description": "Un piano su misura: quali canali usare, cosa pubblicare, cosa misurare.",
-        "features": [
-          "Analisi dei canali",
-          "Piano editoriale",
-          "Analytics e KPI"
-        ]
-      }
-    ]
-  },
-  "manifesto": {
-    "heading": "Dopo il lancio",
-    "headingAccent": "il lavoro continua",
-    "text": "Un sito non finisce al lancio. Dopo il go-live lo misuriamo, lo correggiamo e lo aggiorniamo con te, perché i clienti e il mercato cambiano. Per questo lavoriamo a fasi brevi e ti mostriamo i risultati a ogni passo.",
-    "ctaText": "Hai un progetto? Raccontacelo in 2 minuti.",
-    "ctaButton": "Scrivici"
-  },
-  "footer": {
-    "tagline": "Siti web, brand e strategia digitale per PMI italiane.",
-    "navHeading": "Navigazione",
-    "servicesHeading": "Servizi",
-    "contactHeading": "Contatti",
-    "location": "Italia",
-    "rights": "Tutti i diritti riservati.",
-    "privacy": "Privacy Policy",
-    "terms": "Termini & Condizioni",
-    "cookie": "Cookie Policy",
-    "owner": "di Vito Strisciuglio, Bari"
-  },
-  "home": {
-    "seoTitle": "Web agency per PMI: siti web, brand e strategia",
-    "seoDescription": "Flow Digital Lab progetta siti web, brand identity e strategie digitali per PMI italiane. Preventivo gratuito, risposta entro 24 ore."
-  },
-  "serviziPage": {
-    "seoTitle": "Servizi: siti web, brand identity e strategia digitale",
-    "seoDescription": "Siti web in Next.js, brand identity e strategia digitale per PMI italiane. Vedi cosa ricevi in ogni fase del progetto.",
-    "title": "I Nostri",
-    "titleAccent": "Servizi",
-    "subtitle": "Siti web, brand identity e strategia digitale per PMI italiane",
-    "processHeading": "Come",
-    "processHeadingAccent": "lavoriamo",
-    "processSubtitle": "Quattro fasi. A ognuna consegniamo qualcosa.",
-    "steps": [
-      {
-        "title": "Discovery",
-        "timing": "Giorni 1-3",
-        "description": "Una call e un questionario.",
-        "output": "Obiettivi, pubblico e sitemap concordati."
-      },
-      {
-        "title": "Design",
-        "timing": "Settimane 1-2",
-        "description": "Mockup delle pagine chiave.",
-        "output": "Due round di revisioni."
-      },
-      {
-        "title": "Sviluppo e test",
-        "timing": "",
-        "description": "Costruiamo e testiamo su mobile e desktop.",
-        "output": "Un'anteprima online."
-      },
-      {
-        "title": "Lancio e supporto",
-        "timing": "",
-        "description": "Messa online e configurazione degli analytics.",
-        "output": "Assistenza dopo il lancio, come da preventivo."
-      }
-    ],
-    "receive": "Tu ricevi"
-  },
-  "progettiPage": {
-    "seoTitle": "Progetti e open source",
-    "seoDescription": "Il portfolio di Flow Digital Lab è in costruzione. Intanto trovi i nostri progetti open source su GitHub.",
-    "title": "I Nostri",
-    "titleAccent": "Progetti",
-    "subtitle": "Il portfolio è in costruzione: i primi lavori compariranno qui.",
-    "githubHeading": "Il nostro codice è su GitHub",
-    "githubText": "I progetti pubblici sono su GitHub: componenti, template e strumenti che puoi usare e migliorare.",
-    "githubCta": "Visita il nostro GitHub",
-    "buildHeading": "Cosa",
-    "buildHeadingAccent": "Costruiamo",
-    "build": [
-      {
-        "title": "Siti web",
-        "description": "Landing page, portfolio e siti aziendali veloci da mobile."
-      },
-      {
-        "title": "Web app",
-        "description": "Applicazioni web interattive con React e TypeScript."
-      },
-      {
-        "title": "Open source",
-        "description": "Componenti, template e strumenti che condividiamo."
-      }
-    ],
-    "comingSoonBadge": "In arrivo",
-    "comingSoonTitle": "Stiamo costruendo il portfolio",
-    "comingSoonText": "Non pubblichiamo esempi inventati. I lavori veri compariranno qui, e gli aggiornamenti escono prima su Instagram.",
-    "comingSoonCta": "Seguici su Instagram"
-  },
-  "contattiPage": {
-    "seoTitle": "Contatti e preventivo gratuito",
-    "seoDescription": "Raccontaci il tuo progetto. Flow Digital Lab ti risponde entro 24 ore con un preventivo gratuito per siti web, brand e strategia.",
-    "title": "Contattaci",
-    "subtitle": "Raccontacelo in 2 minuti. Rispondiamo entro 24 ore.",
-    "infoTitle": "Parliamo del tuo progetto",
-    "infoDescription": "Scrivici cosa ti serve, anche in poche righe. Ti rispondiamo entro 24 ore.",
-    "methods": {
-      "email": "Email",
-      "whatsapp": "WhatsApp",
-      "location": "Sede",
-      "locationValue": "Italia - Lavoriamo da remoto"
-    },
-    "hoursTitle": "Orari di Lavoro",
-    "hours": [
-      "Lun - Ven: 9:00 - 18:00",
-      "Sabato: Su appuntamento",
-      "Domenica: Chiuso"
-    ],
-    "form": {
-      "nameLabel": "Nome Completo *",
-      "namePlaceholder": "Mario Rossi",
-      "emailLabel": "Email *",
-      "emailPlaceholder": "mario@example.com",
-      "messageLabel": "Messaggio *",
-      "messagePlaceholder": "Raccontaci del tuo progetto...",
-      "privacyLabelPrefix": "Ho letto e accetto la",
-      "privacyLabelLink": "Privacy Policy",
-      "submit": "Invia Messaggio",
-      "submitting": "Invio in corso...",
-      "success": "Messaggio inviato. Ti rispondiamo entro 24 ore.",
-      "error": "Errore nell'invio. Riprova o scrivici su Instagram.",
-      "validation": {
-        "nameMin": "Il nome deve contenere almeno 2 caratteri.",
-        "emailInvalid": "Inserisci un indirizzo email valido.",
-        "messageMin": "Il messaggio deve contenere almeno 10 caratteri.",
-        "privacyRequired": "Devi accettare la Privacy Policy per inviare il messaggio."
-      }
-    }
   },
   "blog": {
     "seoTitle": "Blog - Guide e Approfondimenti",
@@ -229,35 +585,40 @@
       "title": "Privacy",
       "titleAccent": "Policy",
       "subtitle": "Quali dati raccogliamo e come li usiamo.",
-      "updated": "Ultimo aggiornamento: ottobre 2026",
+      "updated": "Ultimo aggiornamento: 18 dicembre 2026",
       "sections": [
         {
           "heading": "1. Titolare del trattamento",
           "body": "Il titolare è **Vito Strisciuglio**, che opera con il nome Flow Digital Lab, con sede a Bari (Puglia, Italia).",
-          "footer": "Per qualsiasi richiesta sui tuoi dati scrivi a **info@flowdigitallab.it**."
+          "footer": "Per qualsiasi richiesta sui tuoi dati scrivi a **info@flowdigitallab.it** oppure alla PEC **vito.stri@pec.cloud**."
         },
         {
           "heading": "2. Quali dati trattiamo e perché",
-          "body": "Trattiamo solo i dati che ci dai o che il sito registra per funzionare:",
+          "body": "Trattiamo solo i dati che ci dai o che il sito registra per funzionare. Cambiano in base al canale che scegli:",
           "list": [
-            "**Messaggi dal form o da WhatsApp:** nome, email e testo del messaggio. Li usiamo per risponderti e preparare un preventivo. Base giuridica: misure precontrattuali richieste da te (art. 6.1.b GDPR). Li conserviamo per 24 mesi dall'ultimo contatto. Se nasce un contratto, li conserviamo per la sua durata e poi per 10 anni per gli obblighi fiscali.",
-            "**Dati tecnici di navigazione:** indirizzo IP e richieste registrate nei log del fornitore di hosting. Servono a garantire la sicurezza e il funzionamento del sito. Base giuridica: legittimo interesse (art. 6.1.f GDPR). Il fornitore li conserva per il tempo previsto dalla propria politica."
+            "**Form di contatto, inviato via email:** nome, email, azienda (facoltativa), tipologia di progetto, budget indicativo (facoltativo) e descrizione del progetto. Il form li invia alla casella email del titolare e ti manda un'email automatica di conferma all'indirizzo che indichi. Li usiamo per risponderti e preparare un preventivo. Base giuridica: misure precontrattuali richieste da te (art. 6.1.b GDPR).",
+            "**Form di contatto, inviato su WhatsApp:** se scegli WhatsApp, il sito non invia nulla ai nostri server: apre WhatsApp con un messaggio precompilato con gli stessi dati del form (nome, email, azienda, tipologia di progetto, budget, descrizione), che invii tu dal tuo account. Noi riceviamo il messaggio, il tuo numero di telefono e i dati del tuo profilo WhatsApp (ad esempio nome e foto, se visibili). Base giuridica: misure precontrattuali richieste da te (art. 6.1.b GDPR).",
+            "**Email o PEC scritta direttamente:** il tuo indirizzo, il contenuto del messaggio e gli eventuali allegati. Stessa finalità e stessa base giuridica.",
+            "**Conservazione di richieste e messaggi:** 24 mesi dall'ultimo contatto. Se nasce un contratto, li conserviamo per la sua durata e poi per 10 anni per gli obblighi fiscali.",
+            "**Dati tecnici di navigazione:** indirizzo IP e richieste registrate nei log del fornitore di hosting. Servono a garantire la sicurezza e il funzionamento del sito. Base giuridica: legittimo interesse (art. 6.1.f GDPR). I log sono conservati per un periodo breve che, nel piano di hosting che usiamo, non supera 24 ore.",
+            "**Protezione anti-bot e statistiche aggregate:** il form è protetto da Vercel BotID, che verifica con segnali tecnici del browser che la richiesta non sia automatica. Il sito usa Vercel Web Analytics e Vercel Speed Insights, che misurano pagine visitate e prestazioni in forma aggregata, senza cookie e senza identificarti. Base giuridica: legittimo interesse alla sicurezza e al buon funzionamento del sito (art. 6.1.f GDPR)."
           ],
-          "footer": "Il conferimento dei dati del form è facoltativo. Senza nome, email e messaggio non possiamo risponderti. Non usiamo i tuoi dati per pubblicità e non prendiamo decisioni automatizzate."
+          "footer": "Nel form i campi contrassegnati con * sono necessari per poterti rispondere; azienda e budget sono facoltativi. Se non li fornisci non possiamo dare seguito alla richiesta. Non usiamo i tuoi dati per pubblicità e non prendiamo decisioni automatizzate."
         },
         {
           "heading": "3. Con chi condividiamo i dati",
-          "body": "Usiamo fornitori che trattano i dati per nostro conto:",
+          "body": "Usiamo fornitori che trattano i dati per nostro conto (responsabili del trattamento):",
           "list": [
-            "**Vercel Inc.:** hosting del sito.",
-            "**Resend:** invio delle email del form di contatto.",
-            "**Meta (WhatsApp):** solo se ci scrivi su WhatsApp, secondo la loro informativa."
+            "**Vercel Inc. (Stati Uniti):** hosting del sito, log tecnici, Web Analytics, Speed Insights e BotID.",
+            "**Resend, Inc. (Stati Uniti):** invio delle email del form di contatto (quella a noi e quella di conferma a te).",
+            "**Register S.p.A. (Firenze, Italia):** fornitore della casella email info@flowdigitallab.it, dove le richieste ricevute restano conservate per 24 mesi. Opera come responsabile del trattamento ai sensi dell'art. 28 GDPR.",
+            "**Meta (WhatsApp):** solo se ci scrivi su WhatsApp. Opera come titolare autonomo del trattamento, secondo la propria informativa."
           ],
-          "footer": "Alcuni fornitori hanno sede negli Stati Uniti. Il trasferimento avviene con le garanzie previste dal GDPR: le clausole contrattuali standard della Commissione europea o l'EU-US Data Privacy Framework. **Non vendiamo i tuoi dati.**"
+          "footer": "**Trasferimenti extra-UE:** Vercel Inc. e Resend, Inc. hanno sede negli Stati Uniti e sono certificate nell'EU-US Data Privacy Framework, che la Commissione europea ha riconosciuto come adeguato (decisione del 10 luglio 2023). Per Vercel il contratto sul trattamento dei dati prevede anche le clausole contrattuali standard della Commissione europea. Per WhatsApp vale l'informativa di Meta. **Non vendiamo i tuoi dati.**"
         },
         {
           "heading": "4. Sicurezza",
-          "body": "Il sito usa una connessione HTTPS. I messaggi arrivano alla casella email del titolare e solo il titolare vi accede."
+          "body": "Il sito usa una connessione HTTPS. Le richieste arrivano alla casella email del titolare e solo il titolare vi accede."
         },
         {
           "heading": "5. I tuoi diritti",
@@ -270,7 +631,7 @@
             "**Portabilità:** ricevere i tuoi dati in un formato strutturato.",
             "**Opposizione:** opporti al trattamento basato sul legittimo interesse."
           ],
-          "footer": "Scrivi a info@flowdigitallab.it. Rispondiamo entro 30 giorni. Puoi anche presentare reclamo al **Garante per la protezione dei dati personali** (garanteprivacy.it)."
+          "footer": "Scrivi a info@flowdigitallab.it o alla PEC vito.stri@pec.cloud. Rispondiamo entro 30 giorni. Puoi anche presentare reclamo al **Garante per la protezione dei dati personali** (garanteprivacy.it)."
         },
         {
           "heading": "6. Contatti",
@@ -284,33 +645,35 @@
       "title": "Termini e",
       "titleAccent": "Condizioni",
       "subtitle": "Le regole che valgono per i nostri servizi.",
-      "updated": "Ultimo aggiornamento: ottobre 2026",
+      "updated": "Ultimo aggiornamento: 18 dicembre 2026",
       "sections": [
         {
           "heading": "1. Chi siamo e come nasce un contratto",
           "body": "Il sito è di **Vito Strisciuglio**, che opera con il nome Flow Digital Lab, con sede a Bari. Il sito presenta i servizi a scopo informativo. Il contratto nasce quando accetti per iscritto il preventivo.",
-          "footer": "Possiamo aggiornare questi termini. Le modifiche valgono dalla data di pubblicazione e non cambiano i preventivi già accettati."
+          "footer": "Il contratto completo, che regola ogni progetto insieme al preventivo accettato, è nella pagina Prezzi (sezione Contratto, raggiungibile anche dal footer). In caso di contrasto prevalgono nell'ordine il preventivo accettato, il contratto e questi Termini. Possiamo aggiornare questi termini: le modifiche valgono dalla data di pubblicazione e non cambiano i preventivi già accettati."
         },
         {
           "heading": "2. Servizi",
           "body": "Offriamo:",
           "list": [
             "**Siti web:** progettazione e sviluppo di siti vetrina e e-commerce.",
+            "**Landing page, gestionale ed e-commerce:** i tre prodotti descritti nella pagina Prezzi, regolati dal contratto completo.",
             "**Brand identity:** logo, palette, tipografia e manuale d'uso.",
-            "**Strategia digitale:** piano dei canali, dei contenuti e delle metriche."
+            "**Strategia digitale:** piano dei canali, dei contenuti e delle metriche.",
+            "**Manutenzione (facoltativa):** abbonamento mensile attivabile alla consegna o in seguito, con i canoni e le condizioni dell'Art. 6 del contratto completo."
           ],
           "footer": "Il preventivo definisce i dettagli di ogni progetto e fa parte del contratto."
         },
         {
-          "heading": "3. Pagamenti e fatturazione",
+          "heading": "3. Pagamenti e documenti di pagamento",
           "body": "Salvo diverso accordo nel preventivo:",
           "list": [
             "**Acconto:** il 50% dell'importo all'inizio del progetto.",
             "**Saldo:** il restante 50% alla consegna.",
             "**Metodi:** bonifico bancario, PayPal o carta di credito.",
-            "**Fatturazione:** emettiamo fattura elettronica per ogni pagamento. I termini di pagamento sono indicati in fattura."
+            "**Documento di pagamento:** rilasciamo un documento di pagamento (ricevuta) per ogni pagamento. I termini di pagamento sono indicati nel documento."
           ],
-          "footer": "I prezzi sono IVA esclusa, salvo diversa indicazione."
+          "footer": "Gli importi sono indicativi e vengono confermati nel preventivo accettato."
         },
         {
           "heading": "4. Revisioni e modifiche",
@@ -320,7 +683,7 @@
         {
           "heading": "5. Proprietà intellettuale",
           "body": "**Prima del saldo:** i materiali prodotti restano di Flow Digital Lab.",
-          "footer": "**Dopo il saldo:** il cliente ottiene la piena proprietà dei deliverable concordati, inclusi file sorgente, grafiche e codice. Componenti di terzi e software open source restano sotto la loro licenza. Possiamo mostrare il lavoro nel nostro portfolio. Il nome e il logo del cliente compaiono solo con il suo consenso, salvo accordi di riservatezza (NDA)."
+          "footer": "**Dopo il saldo:** cediamo al cliente i diritti di utilizzazione economica sui deliverable realizzati su misura, inclusi grafiche e codice sorgente specifico del progetto. Componenti di terzi e software open source restano sotto la loro licenza. Strumenti, metodi e componenti generici riutilizzabili restano di Flow Digital Lab (know-how). Possiamo mostrare il lavoro nel nostro portfolio. Il nome e il logo del cliente compaiono solo con il suo consenso, salvo accordi di riservatezza (NDA)."
         },
         {
           "heading": "6. Limitazione di responsabilità",
@@ -330,7 +693,7 @@
             "Problemi dei servizi di terzi, come hosting e dominio.",
             "Ritardi dovuti a feedback tardivi o mancata collaborazione del cliente."
           ],
-          "footer": "La responsabilità massima è limitata all'importo pagato per il progetto. Questa clausola compare anche nel preventivo e richiede la tua approvazione specifica per iscritto. Se sei un consumatore restano validi i diritti inderogabili del Codice del Consumo."
+          "footer": "La responsabilità massima è limitata all'importo effettivamente pagato dal cliente nei 12 mesi precedenti l'evento. Questa clausola compare anche nel preventivo e richiede la tua approvazione specifica per iscritto. Se sei un consumatore restano validi i diritti inderogabili del Codice del Consumo."
         },
         {
           "heading": "7. Legge applicabile e foro",
@@ -346,7 +709,7 @@
       "title": "Cookie",
       "titleAccent": "Policy",
       "subtitle": "Questo sito non imposta cookie.",
-      "updated": "Ultimo aggiornamento: ottobre 2026",
+      "updated": "Ultimo aggiornamento: 18 dicembre 2026",
       "sections": [
         {
           "heading": "1. Cosa usiamo",
@@ -354,7 +717,7 @@
           "list": [
             "**Preferenza di tema (localStorage):** ricorda il tema chiaro o scuro che scegli. Resta sul tuo dispositivo e non viene inviata a noi. La cancelli dalle impostazioni del browser."
           ],
-          "footer": "È uno strumento tecnico legato a una tua scelta, quindi non serve il tuo consenso (art. 122 Codice Privacy)."
+          "footer": "È uno strumento tecnico legato a una tua scelta, quindi non serve il tuo consenso (art. 122 Codice Privacy). Il sito usa anche Vercel Web Analytics e Vercel Speed Insights, che misurano visite e prestazioni in forma aggregata, senza cookie e senza identificarti, e Vercel BotID, che protegge il form dai bot: non usano cookie né richiedono il tuo consenso. Vedi la Privacy Policy per i dettagli."
         },
         {
           "heading": "2. Cosa non usiamo",
@@ -374,35 +737,231 @@
       ]
     }
   },
-  "audit": {
-    "heading": "Audit gratuito del tuo sito",
-    "text": "In 30 minuti ti diciamo cosa rallenta il sito, cosa manca per Google e cosa cambieremmo per primo.",
-    "cta": "Prenota l'audit"
-  },
-  "faq": {
-    "heading": "Domande",
-    "headingAccent": "frequenti",
-    "items": [
+  "pricingPage": {
+    "seoTitle": "Prezzi e contratto: landing, gestionale ed e-commerce",
+    "seoDescription": "Landing page da 300 €, gestionale o e-commerce da 1.000 €. Manutenzione da 30 €/mese. Prezzi chiari e contratto completo, senza sorprese.",
+    "label": "Prezzi",
+    "title": "Prezzi chiari. Contratto chiaro.",
+    "lead": "Tre soluzioni a prezzo fisso, con manutenzione mensile opzionale. Sotto trovi anche il contratto completo, scritto per intero prima che tu firmi qualsiasi cosa.",
+    "plansLabel": "Pacchetti",
+    "plansTitle": "Scegli cosa ti serve.",
+    "plansIntro": "Prezzi indicativi, da confermare con preventivo gratuito. Il costo di realizzazione si paga una volta sola; la manutenzione è un abbonamento mensile facoltativo.",
+    "setup": "Realizzazione",
+    "oneOff": "una tantum",
+    "maintenance": "Manutenzione",
+    "perMonth": "/mese",
+    "includes": "Incluso nella realizzazione",
+    "maintenanceIncludes": "Inclusa nella manutenzione",
+    "cta": "Richiedi questo pacchetto",
+    "plans": [
       {
-        "q": "Quanto costa un sito web?",
-        "a": "Dipende da pagine, funzioni e contenuti. Dopo una prima call ti mandiamo un preventivo gratuito con costi e tempi. Si paga il 50% all'inizio e il 50% alla consegna."
+        "name": "Landing page",
+        "tagline": "Una pagina che converte: un'offerta, un'azione.",
+        "setup": "300",
+        "monthly": "30",
+        "features": [
+          "Sito di una pagina, responsive e veloce",
+          "Design su misura con la tua identità visiva",
+          "Modulo di contatto e pulsante WhatsApp",
+          "SEO di base e meta tag per i social",
+          "Pubblicazione su dominio e hosting",
+          "Due round di revisioni sul design"
+        ],
+        "maintenanceFeatures": [
+          "Hosting, certificato SSL e aggiornamenti tecnici",
+          "Backup periodici e monitoraggio",
+          "Piccole modifiche a testi e immagini",
+          "Assistenza via email e WhatsApp"
+        ]
       },
       {
-        "q": "Quanto tempo serve?",
-        "a": "Dipende dal progetto. Dopo la call la data di consegna è scritta nel preventivo."
+        "name": "Gestionale",
+        "tagline": "Il software su misura per organizzare il tuo lavoro.",
+        "setup": "1.000",
+        "monthly": "150",
+        "featured": true,
+        "features": [
+          "Applicazione web su misura con accesso riservato",
+          "Gestione di utenti, ruoli e permessi",
+          "Archivi, anagrafiche e flussi di lavoro concordati",
+          "Dashboard, filtri ed esportazione dei dati",
+          "Interfaccia responsive per computer e smartphone",
+          "Formazione iniziale e documentazione d'uso"
+        ],
+        "maintenanceFeatures": [
+          "Hosting, database e aggiornamenti di sicurezza",
+          "Backup giornalieri e monitoraggio",
+          "Correzione di errori e piccoli miglioramenti",
+          "Assistenza prioritaria"
+        ]
       },
       {
-        "q": "Cosa succede dopo il lancio?",
-        "a": "Misuriamo i risultati e correggiamo quello che serve. L'assistenza inclusa è indicata nel preventivo."
-      },
-      {
-        "q": "Posso aggiornare i contenuti da solo?",
-        "a": "Sì. Alla consegna ti spieghiamo come modificare testi e immagini, e il preventivo indica come gestirai i contenuti."
-      },
-      {
-        "q": "Lavorate con clienti fuori dalla mia città?",
-        "a": "Sì, lavoriamo da remoto in tutta Italia."
+        "name": "E-commerce",
+        "tagline": "Il tuo negozio online, pronto a vendere.",
+        "setup": "1.000",
+        "monthly": "150",
+        "features": [
+          "Catalogo prodotti, categorie e varianti",
+          "Carrello, checkout e pagamenti online",
+          "Gestione ordini, spedizioni e clienti",
+          "Pagine legali e conformità e-commerce di base",
+          "SEO di base e design responsive",
+          "Formazione iniziale sull'uso del pannello"
+        ],
+        "maintenanceFeatures": [
+          "Hosting, database e aggiornamenti di sicurezza",
+          "Backup giornalieri e monitoraggio",
+          "Correzione di errori e piccoli miglioramenti",
+          "Assistenza prioritaria"
+        ]
       }
-    ]
+    ],
+    "notesTitle": "Cosa non è compreso",
+    "notes": [
+      "Il dominio, le licenze di terze parti e le commissioni dei fornitori di pagamento sono a carico del cliente.",
+      "Funzioni non previste nel preventivo (integrazioni, moduli aggiuntivi, nuove pagine) si quotano a parte, prima di iniziare.",
+      "La manutenzione non è obbligatoria: puoi attivarla alla consegna o in un secondo momento."
+    ],
+    "contract": {
+      "label": "Contratto",
+      "title": "Il contratto, per intero.",
+      "intro": "Questo è il testo che regola ogni progetto. Vale insieme al preventivo accettato, che indica il pacchetto scelto, le funzioni, i tempi e il prezzo. Leggilo con calma: se qualcosa non ti è chiaro, scrivici prima di accettare.",
+      "updated": "Versione 1.1, ultimo aggiornamento: 18 dicembre 2026",
+      "sections": [
+        {
+          "heading": "Art. 1 · Parti e oggetto",
+          "body": "Il contratto è concluso tra **Vito Strisciuglio**, che opera con il nome Flow Digital Lab, con sede a Bari (di seguito il **Fornitore**), e il soggetto che accetta il preventivo (di seguito il **Cliente**). Il Fornitore si obbliga a realizzare, per il Cliente, uno dei seguenti prodotti digitali:",
+          "list": [
+            "**Landing page:** sito web di una pagina con finalità promozionali o di contatto.",
+            "**Gestionale:** applicazione web su misura per la gestione di dati e processi del Cliente.",
+            "**E-commerce:** negozio online con catalogo, carrello, ordini e pagamenti."
+          ],
+          "footer": "Il Cliente può affidare al Fornitore, a pagamento, anche la manutenzione del prodotto secondo l'Art. 6. L'oggetto preciso, le funzioni e le specifiche sono quelli indicati nel preventivo accettato, che fa parte integrante del contratto."
+        },
+        {
+          "heading": "Art. 2 · Conclusione del contratto e documenti",
+          "body": "Il contratto si perfeziona quando il Cliente accetta il preventivo per iscritto (anche via email o con altro mezzo tracciabile) e, ove richiesto, versa l'acconto. In caso di contrasto, prevale nell'ordine: il preventivo accettato, questo contratto, i Termini e Condizioni del sito.",
+          "footer": "Il Cliente dichiara di avere i poteri per obbligarsi. Se agisce per una società, ne risponde come legale rappresentante o procuratore."
+        },
+        {
+          "heading": "Art. 3 · Corrispettivi",
+          "body": "I corrispettivi di realizzazione sono, salvo diverso importo indicato nel preventivo accettato:",
+          "list": [
+            "**Landing page:** 300,00 € una tantum.",
+            "**Gestionale:** 1.000,00 € una tantum.",
+            "**E-commerce:** 1.000,00 € una tantum."
+          ],
+          "footer": "Gli importi indicati sono da confermare nel preventivo accettato, che riporta il corrispettivo definitivo. Le funzioni non previste nel preventivo sono quotate a parte e iniziate solo dopo l'approvazione scritta del Cliente."
+        },
+        {
+          "heading": "Art. 4 · Pagamenti, documenti di pagamento e ritardi",
+          "body": "Salvo diverso accordo nel preventivo, il pagamento della realizzazione avviene così:",
+          "list": [
+            "**Acconto del 50%** alla conferma del preventivo, prima dell'avvio dei lavori.",
+            "**Saldo del 50%** alla consegna del prodotto in versione pronta alla pubblicazione, entro 7 giorni dal documento di pagamento.",
+            "**Metodi:** bonifico bancario, PayPal o carta di credito.",
+            "**Documento di pagamento:** il Fornitore rilascia un documento di pagamento (ricevuta) per ogni pagamento."
+          ],
+          "footer": "In caso di ritardo, decorrono gli interessi moratori nella misura prevista dal D.Lgs. 231/2002 per le transazioni commerciali e, per i consumatori, gli interessi legali. Il Fornitore può sospendere i lavori e la pubblicazione fino al pagamento di quanto scaduto, dandone comunicazione scritta. Il mancato pagamento del saldo impedisce il trasferimento dei diritti di cui all'Art. 9."
+        },
+        {
+          "heading": "Art. 5 · Tempi di realizzazione e collaborazione del Cliente",
+          "body": "I tempi di consegna sono indicati nel preventivo e sono stimati in buona fede. Decorrono dal ricevimento dell'acconto e di tutti i materiali necessari (testi, loghi, immagini, accessi, dati). Il Cliente si impegna a:",
+          "list": [
+            "fornire materiali e informazioni complete, corrette e libere da diritti di terzi;",
+            "rispondere alle richieste e fornire i feedback entro 5 giorni lavorativi;",
+            "nominare un referente per l'approvazione delle fasi."
+          ],
+          "footer": "I ritardi dovuti a materiali mancanti, feedback tardivi o modifiche richieste in corso d'opera prolungano i tempi di consegna in misura corrispondente e non costituiscono inadempimento del Fornitore. Se il Cliente non risponde per oltre 30 giorni, il Fornitore può considerare il progetto in pausa e addebitare le fasi già svolte."
+        },
+        {
+          "heading": "Art. 6 · Manutenzione (servizio facoltativo)",
+          "body": "La manutenzione è un servizio opzionale ad abbonamento mensile, attivabile alla consegna o in seguito, con questi canoni:",
+          "list": [
+            "**Landing page:** 30,00 € al mese.",
+            "**Gestionale o e-commerce:** 150,00 € al mese."
+          ],
+          "footer": "Il canone è addebitato mensilmente in anticipo, salvo diverso accordo, e comprende hosting, aggiornamenti tecnici e di sicurezza, backup, monitoraggio, correzione di errori di funzionamento (bug) imputabili al Fornitore e assistenza ordinaria, nei limiti descritti nel pacchetto scelto. Sono esclusi sviluppi di nuove funzioni, nuovi contenuti, redesign e interventi causati da modifiche del Cliente o di terzi: si quotano a parte. Il servizio ha durata mensile e si rinnova tacitamente di mese in mese. Ciascuna parte può recedere con un preavviso scritto di 30 giorni, con effetto dalla fine del mese in corso; il canone già pagato non è rimborsabile per il periodo residuo. Il Fornitore può adeguare i canoni con un preavviso scritto di 60 giorni: se il Cliente non accetta, può recedere prima che l'adeguamento si applichi. Se la manutenzione cessa, il Cliente può chiedere il trasferimento del prodotto su un proprio hosting (Art. 9), con eventuali costi di migrazione preventivamente concordati."
+        },
+        {
+          "heading": "Art. 7 · Revisioni, consegna e accettazione",
+          "body": "Il corrispettivo di realizzazione include due round di revisioni sul design. Ulteriori revisioni, o modifiche sostanziali dopo l'approvazione di una fase, si quotano a parte e possono variare i tempi.",
+          "footer": "Alla consegna il Cliente ha 10 giorni per verificare il prodotto e segnalare per iscritto i difetti di conformità rispetto al preventivo. Il Fornitore li corregge senza costi aggiuntivi in tempi ragionevoli. Trascorso il termine senza contestazioni, il prodotto si considera accettato. La messa in produzione o l'uso del prodotto da parte del Cliente equivale ad accettazione."
+        },
+        {
+          "heading": "Art. 8 · Garanzia sui difetti",
+          "body": "Per 30 giorni dalla consegna il Fornitore corregge gratuitamente i difetti di funzionamento riconducibili al proprio lavoro, anche senza manutenzione attiva. Dopo tale periodo la correzione è inclusa solo se la manutenzione è attiva, altrimenti si quota a parte.",
+          "footer": "La garanzia non copre difetti causati da modifiche del Cliente o di terzi, uso improprio, malfunzionamenti di servizi esterni (hosting, dominio, gateway di pagamento, API di terzi), mancati aggiornamenti dovuti al rifiuto del Cliente, o eventi non prevedibili. Sono salvi i diritti inderogabili del consumatore."
+        },
+        {
+          "heading": "Art. 9 · Proprietà intellettuale",
+          "body": "Fino al pagamento integrale del corrispettivo, tutti i materiali prodotti restano di proprietà del Fornitore e il Cliente non può pubblicarli né utilizzarli in produzione. Con il pagamento integrale il Fornitore cede al Cliente i diritti di utilizzazione economica sui deliverable realizzati su misura, inclusi grafiche e codice sorgente specifico del progetto, per la durata di legge e senza limiti territoriali.",
+          "list": [
+            "**Componenti di terzi:** librerie, framework, font, immagini e software open source restano sotto la loro licenza, che il Cliente si impegna a rispettare.",
+            "**Know-how:** il Fornitore mantiene la titolarità di strumenti, metodi e componenti generici riutilizzabili, già esistenti o sviluppati in autonomia.",
+            "**Portfolio:** il Fornitore può mostrare il lavoro nel proprio portfolio. Nome e logo del Cliente sono citati solo con il suo consenso, salvo NDA.",
+            "**Materiali del Cliente:** il Cliente garantisce di averne i diritti e manleva il Fornitore da pretese di terzi derivanti dal loro uso."
+          ]
+        },
+        {
+          "heading": "Art. 10 · Hosting, dominio e servizi di terzi",
+          "body": "Dominio, hosting, servizi di posta, piattaforme di pagamento e altri servizi di terzi sono regolati dai relativi contratti. Se li gestisce il Fornitore per conto del Cliente, lo fa a nome e nell'interesse del Cliente, che ne resta titolare e ne sopporta i costi. Il Fornitore non risponde di interruzioni, limitazioni o variazioni di prezzo imposte dai fornitori terzi. Il Cliente riceve, su richiesta, le credenziali di amministrazione e può trasferire i servizi a un altro fornitore."
+        },
+        {
+          "heading": "Art. 11 · Dati personali e sicurezza",
+          "body": "Il Cliente è titolare del trattamento dei dati personali raccolti tramite il prodotto (clienti, utenti, ordini). Quando il Fornitore tratta tali dati per erogare hosting, manutenzione o assistenza, agisce come responsabile del trattamento ai sensi dell'art. 28 del Regolamento (UE) 2016/679 (GDPR) e si impegna a:",
+          "list": [
+            "trattare i dati solo su istruzione documentata del Cliente e per le finalità del contratto;",
+            "adottare misure di sicurezza adeguate e vincolare alla riservatezza chi vi accede;",
+            "ricorrere a sub-responsabili (ad esempio il provider di hosting) solo nel rispetto del GDPR e informando il Cliente su richiesta;",
+            "assistere il Cliente nelle richieste degli interessati e informarlo senza ritardo di eventuali violazioni dei dati (data breach);",
+            "cancellare o restituire i dati alla fine del servizio, salvo obblighi di legge."
+          ],
+          "footer": "Il Cliente resta responsabile di informative, basi giuridiche, banner cookie e adempimenti verso gli interessati, salvo che il Fornitore li abbia inclusi per iscritto nel preventivo. Per il trattamento dei dati del Cliente come contatto commerciale vale la Privacy Policy del sito."
+        },
+        {
+          "heading": "Art. 12 · Riservatezza",
+          "body": "Ciascuna parte tiene riservate le informazioni non pubbliche dell'altra, ricevute in occasione del contratto, e le usa solo per eseguirlo. L'obbligo dura per tutta la durata del contratto e per 3 anni dopo la sua cessazione, e non si applica alle informazioni già pubbliche, già note o che la legge o un'autorità imponga di comunicare."
+        },
+        {
+          "heading": "Art. 13 · Limitazione di responsabilità",
+          "body": "Il Fornitore risponde nei limiti della diligenza professionale richiesta. Salvo dolo o colpa grave e nei limiti consentiti dalla legge:",
+          "list": [
+            "il Fornitore non risponde di danni indiretti o consequenziali, mancati guadagni, perdita di dati non coperti da backup o perdita di opportunità commerciali;",
+            "la responsabilità complessiva è limitata all'importo effettivamente pagato dal Cliente nei 12 mesi precedenti l'evento;",
+            "il Fornitore non garantisce risultati commerciali, posizionamento sui motori di ricerca o volumi di vendita."
+          ],
+          "footer": "Nulla in questo articolo limita la responsabilità che non può essere esclusa per legge né i diritti inderogabili del consumatore."
+        },
+        {
+          "heading": "Art. 14 · Recesso, sospensione e risoluzione",
+          "body": "**Recesso del Cliente professionista:** il Cliente può recedere dalla realizzazione in qualsiasi momento con comunicazione scritta, pagando il lavoro già svolto, calcolato in proporzione allo stato di avanzamento, e le spese sostenute. L'acconto versato non è rimborsabile fino a concorrenza di tali importi.",
+          "list": [
+            "**Consumatore:** se il Cliente è un consumatore e il contratto è concluso a distanza, ha diritto di recedere entro 14 giorni dalla conclusione, ai sensi degli artt. 52 e ss. del Codice del Consumo (D.Lgs. 206/2005). Se chiede espressamente di iniziare i lavori prima della scadenza, in caso di recesso paga la parte di servizio già prestata (art. 57). Il diritto di recesso si perde a servizio completamente eseguito, se l'esecuzione è iniziata con il suo consenso espresso e con presa d'atto di tale perdita (art. 59).",
+            "**Risoluzione per inadempimento:** ciascuna parte può risolvere il contratto con diffida ad adempiere scritta di 15 giorni (art. 1454 c.c.) in caso di grave inadempimento. Il Fornitore può inoltre risolvere se il pagamento resta insoluto oltre 30 giorni dalla scadenza (clausola risolutiva espressa, art. 1456 c.c.).",
+            "**Effetti:** alla cessazione il Cliente paga quanto dovuto fino a quel momento; il Fornitore consegna il lavoro svolto, salvo quanto previsto dall'Art. 9 sul pagamento integrale."
+          ]
+        },
+        {
+          "heading": "Art. 15 · Forza maggiore",
+          "body": "Nessuna parte risponde di ritardi o inadempimenti dovuti a eventi imprevedibili e fuori dal proprio controllo (calamità, interruzioni di rete o di servizi di terzi, atti dell'autorità, malattia grave). La parte colpita informa l'altra tempestivamente e riprende l'esecuzione appena possibile. Se l'impedimento supera i 60 giorni, ciascuna parte può recedere senza penali, fatto salvo il pagamento del lavoro già svolto."
+        },
+        {
+          "heading": "Art. 16 · Comunicazioni, modifiche e cessione",
+          "body": "Le comunicazioni avvengono per email agli indirizzi indicati nel preventivo, e hanno valore se inviate all'ultimo indirizzo comunicato. Il Fornitore può aggiornare questo contratto per i contratti futuri, con effetto dalla pubblicazione e senza modificare i preventivi già accettati. Ogni altra modifica richiede forma scritta. Il Cliente non può cedere il contratto senza il consenso scritto del Fornitore. Se una clausola è nulla o inefficace, le altre restano valide. L'eventuale tolleranza di una parte non vale come rinuncia ai propri diritti."
+        },
+        {
+          "heading": "Art. 17 · Legge applicabile, foro e risoluzione delle controversie",
+          "body": "Il contratto è regolato dalla legge italiana. Le parti tentano prima una soluzione amichevole, comunicando per iscritto il motivo del contrasto. Per ogni controversia è competente in via esclusiva il **Foro di Bari**. Se il Cliente è un consumatore è competente il foro del suo luogo di residenza o domicilio, e restano salvi gli strumenti di risoluzione extragiudiziale previsti dalla legge.",
+          "footer": "Ai sensi degli artt. 1341 e 1342 del Codice Civile, il Cliente professionista dichiara di aver letto e di approvare specificamente le clausole: Art. 4 (ritardi e sospensione), Art. 5 (tempi e collaborazione), Art. 6 (rinnovo, recesso e adeguamento canoni), Art. 7 (accettazione tacita), Art. 8 (garanzia), Art. 13 (limitazione di responsabilità), Art. 14 (recesso e risoluzione), Art. 15 (forza maggiore) e Art. 17 (foro competente)."
+        }
+      ],
+      "contactNote": "Per ricevere il contratto in PDF o per domande sui termini, scrivi a",
+      "email": "info@flowdigitallab.it",
+      "pec": "vito.stri@pec.cloud"
+    },
+    "ctaTitle1": "Pronto a partire?",
+    "ctaTitle2": "Chiedi il preventivo.",
+    "ctaText": "Raccontaci cosa ti serve: ti rispondiamo con un preventivo scritto, con il prezzo del pacchetto e i tempi."
   }
 }

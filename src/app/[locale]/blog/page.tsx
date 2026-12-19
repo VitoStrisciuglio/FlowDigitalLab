@@ -11,7 +11,7 @@ interface BlogPageProps {
 export async function generateMetadata({ params }: BlogPageProps): Promise<Metadata> {
     const { locale } = await params;
     const t = await getTranslations({ locale, namespace: 'blog' });
-    return buildMetadata({ locale, path: '/blog', title: t('seoTitle'), description: t('seoDescription') });
+    return buildMetadata({ locale, href: '/blog', title: t('seoTitle'), description: t('seoDescription') });
 }
 
 export default async function BlogPage({ params }: BlogPageProps) {

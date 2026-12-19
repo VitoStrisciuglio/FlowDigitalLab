@@ -1,34 +1,33 @@
 import type { MetadataRoute } from 'next';
-import { routing } from '@/i18n/routing';
+import { routing, SERVICE_SLUGS } from '@/i18n/routing';
 import { getAllPosts } from '@/lib/blog';
-import { SITE_URL } from '@/lib/seo';
+import { SITE_URL, localizedPath } from '@/lib/seo';
 
-const STATIC_PATHS = ['', '/servizi', '/progetti', '/blog', '/contatti', '/privacy', '/cookie', '/terms'];
+type Href = Parameters<typeof localizedPath>[1];
 
-function entry(path: string, lastModified?: string): MetadataRoute.Sitemap {
-    const languages = Object.fromEntries(routing.locales.map((l) => [l, `${SITE_URL}/${l}${path}`]));
-    return routing.locales.map((locale) => ({
-        url: `${SITE_URL}/${locale}${path}`,
+function entry(href: Href, lastModified?: string, locales: readonly string[] = routing.locales): MetadataRoute.Sitemap {
+    const languages = Object.fromEntries(locales.map((l) => [l, `${SITE_URL}${localizedPath(l, href)}`]));
+    return locales.map((locale) => ({
+        url: `${SITE_URL}${localizedPath(locale, href)}`,
         ...(lastModified ? { lastModified } : {}),
         alternates: { languages },
     }));
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const pages = STATIC_PATHS.flatMap((path) => entry(path));
-    const slugsByLocale = routing.locales.map((l) => getAllPosts(l));
-    const posts = routing.locales.flatMap((locale, i) =>
-        slugsByLocale[i].map((post) => ({
-            url: `${SITE_URL}/${locale}/blog/${post.slug}`,
-            lastModified: post.date,
-            alternates: {
-                languages: Object.fromEntries(
-                    routing.locales
-                        .filter((l, j) => slugsByLocale[j].some((p) => p.slug === post.slug))
-                        .map((l) => [l, `${SITE_URL}/${l}/blog/${post.slug}`]),
-                ),
-            },
-        })),
+    const staticHrefs: Href[] = ['/', '/services', '/pricing', '/projects', '/about', '/contact', '/blog', '/privacy', '/cookie', '/terms'];
+    const pages = staticHrefs.flatMap((h) => entry(h));
+    const services = SERVICE_SLUGS.flatMap((slug) => entry({ pathname: '/services/[slug]', params: { slug } }));
+    const bySlug = new Map<string, { date: string; locales: string[] }>();
+    for (const locale of routing.locales) {
+        for (const post of getAllPosts(locale)) {
+            const cur = bySlug.get(post.slug) ?? { date: post.date, locales: [] };
+            cur.locales.push(locale);
+            bySlug.set(post.slug, cur);
+        }
+    }
+    const posts = [...bySlug.entries()].flatMap(([slug, { date, locales }]) =>
+        entry({ pathname: '/blog/[slug]', params: { slug } }, date, locales),
     );
-    return [...pages, ...posts];
+    return [...pages, ...services, ...posts];
 }

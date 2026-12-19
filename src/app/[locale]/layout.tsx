@@ -1,43 +1,71 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import { NextIntlClientProvider } from 'next-intl';
-import { getMessages, setRequestLocale } from 'next-intl/server';
+import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
-import { Fraunces, IBM_Plex_Sans } from 'next/font/google';
+import { Analytics } from '@vercel/analytics/next';
+import { SpeedInsights } from '@vercel/speed-insights/next';
+import { Space_Grotesk, Inter, JetBrains_Mono } from 'next/font/google';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import WhatsAppButton from '@/components/WhatsAppButton';
 import ScrollToTop from '@/components/ScrollToTop';
 import { routing, type Locale } from '@/i18n/routing';
-import { SITE_NAME, SITE_URL } from '@/lib/seo';
+import { CONTACT_EMAIL, INSTAGRAM_URL, GITHUB_URL, SITE_NAME, SITE_URL } from '@/lib/seo';
 import '../globals.css';
 
-const fraunces = Fraunces({ subsets: ['latin'], variable: '--font-fraunces', display: 'swap' });
-const plex = IBM_Plex_Sans({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--font-plex', display: 'swap' });
+const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--font-space-grotesk-loaded', display: 'optional' });
+const inter = Inter({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--font-inter-loaded', display: 'optional' });
+const jetbrainsMono = JetBrains_Mono({ subsets: ['latin'], weight: ['400', '500'], variable: '--font-jetbrains-loaded', display: 'optional' });
 
 export function generateStaticParams() {
     return routing.locales.map((locale) => ({ locale }));
 }
 
 export const metadata: Metadata = {
-    metadataBase: new URL('https://flowdigitallab.it'),
+    metadataBase: new URL('https://www.flowdigitallab.it'),
     title: {
         default: 'Flow Digital Lab',
         template: '%s | Flow Digital Lab',
     },
+    applicationName: SITE_NAME,
+    formatDetection: { telephone: false },
 };
 
-const organizationJsonLd = {
+export const viewport: Viewport = {
+    themeColor: [
+        { media: '(prefers-color-scheme: light)', color: '#FFFFFF' },
+        { media: '(prefers-color-scheme: dark)', color: '#09090B' },
+    ],
+};
+
+const siteJsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'ProfessionalService',
-    name: SITE_NAME,
-    url: SITE_URL,
-    logo: `${SITE_URL}/logo.svg`,
-    email: 'info@flowdigitallab.it',
-    telephone: '+393273315926',
-    areaServed: 'IT',
-    knowsAbout: ['Web Design', 'Branding', 'Digital Strategy'],
-    sameAs: ['https://instagram.com/flow_digital.lab'],
+    '@graph': [
+        {
+            '@type': 'ProfessionalService',
+            '@id': `${SITE_URL}/#organization`,
+            name: SITE_NAME,
+            description: 'Digital Creative & Technology Studio: branding, web design, web development, software and AI.',
+            url: SITE_URL,
+            logo: `${SITE_URL}/brand/symbol.svg`,
+            image: `${SITE_URL}/it/opengraph-image`,
+            email: CONTACT_EMAIL,
+            telephone: '+393273315926',
+            areaServed: 'IT',
+            address: { '@type': 'PostalAddress', addressLocality: 'Bari', addressCountry: 'IT' },
+            knowsAbout: ['Branding', 'Web Design', 'Web Development', 'Custom Software', 'Digital Strategy', 'AI & Automation'],
+            sameAs: [INSTAGRAM_URL, GITHUB_URL],
+        },
+        {
+            '@type': 'WebSite',
+            '@id': `${SITE_URL}/#website`,
+            url: SITE_URL,
+            name: SITE_NAME,
+            inLanguage: ['it', 'en'],
+            publisher: { '@id': `${SITE_URL}/#organization` },
+        },
+    ],
 };
 
 interface LocaleLayoutProps {
@@ -54,25 +82,29 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
 
     setRequestLocale(locale);
     const messages = await getMessages();
+    const tCommon = await getTranslations({ locale, namespace: 'common' });
 
     return (
-        <html lang={locale} className={`${fraunces.variable} ${plex.variable}`} suppressHydrationWarning>
+        <html lang={locale} className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable}`} suppressHydrationWarning>
             <body>
                 <script
                     type="application/ld+json"
-                    dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+                    dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd) }}
                 />
                 <ThemeProvider>
                     <NextIntlClientProvider messages={messages}>
                         <ScrollToTop />
                         <div className="app">
+                            <a href="#main" className="skip-link">{tCommon('skipToContent')}</a>
                             <Navbar />
-                            <main className="main-content">{children}</main>
+                            <main id="main" className="main-content">{children}</main>
                             <Footer />
                             <WhatsAppButton />
                         </div>
                     </NextIntlClientProvider>
                 </ThemeProvider>
+                <Analytics />
+                <SpeedInsights />
             </body>
         </html>
     );

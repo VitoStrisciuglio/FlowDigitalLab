@@ -1,33 +1,56 @@
 import type { Metadata } from 'next';
-import { buildMetadata } from '@/lib/seo';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import Hero from '@/components/Hero';
-import Services from '@/components/Services';
-import AuditOffer from '@/components/AuditOffer';
-import Manifesto from '@/components/Manifesto';
-import Faq from '@/components/Faq';
+import { buildMetadata } from '@/lib/seo';
+import Hero from '@/components/sections/Hero';
+import Manifesto from '@/components/sections/Manifesto';
+import ServicesList from '@/components/sections/ServicesList';
+import ProjectsSection from '@/components/sections/ProjectsSection';
+import Process from '@/components/sections/Process';
+import FinalCta from '@/components/sections/FinalCta';
+import { Button, Section } from '@/components/ui';
 
-interface HomePageProps {
+interface PageProps {
     params: Promise<{ locale: string }>;
 }
 
-export async function generateMetadata({ params }: HomePageProps): Promise<Metadata> {
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
     const { locale } = await params;
     const t = await getTranslations({ locale, namespace: 'home' });
-    return buildMetadata({ locale, path: '', title: t('seoTitle'), description: t('seoDescription') });
+    return buildMetadata({ locale, href: '/', title: t('seoTitle'), description: t('seoDescription') });
 }
 
-export default async function HomePage({ params }: HomePageProps) {
+export default async function HomePage({ params }: PageProps) {
     const { locale } = await params;
     setRequestLocale(locale);
+    const tServices = await getTranslations({ locale, namespace: 'services' });
+    const tProjects = await getTranslations({ locale, namespace: 'projects' });
+    const tProcess = await getTranslations({ locale, namespace: 'process' });
+    const tCta = await getTranslations({ locale, namespace: 'cta' });
 
     return (
-        <div className="home-page">
+        <>
             <Hero />
-            <Services />
-            <AuditOffer />
             <Manifesto />
-            <Faq />
-        </div>
+            <Section id="services" index="01" label={tServices('label')} title={tServices('title')} intro={tServices('intro')}>
+                <ServicesList />
+                <div className="section-action">
+                    <Button href="/services" variant="secondary" arrow>{tServices('viewAll')}</Button>
+                </div>
+            </Section>
+            <Section id="projects" index="02" label={tProjects('label')} title={tProjects('title')} intro={tProjects('intro')}>
+                <ProjectsSection />
+                <div className="section-action">
+                    <Button href="/projects" variant="secondary" arrow>{tProjects('cta')}</Button>
+                </div>
+            </Section>
+            <Section id="process" index="03" label={tProcess('label')} title={tProcess('title')} intro={tProcess('intro')}>
+                <Process />
+            </Section>
+            <FinalCta
+                title={<>{tCta('title1')}<br />{tCta('title2')}</>}
+                text={tCta('text')}
+                button={tCta('button')}
+            />
+        </>
     );
 }

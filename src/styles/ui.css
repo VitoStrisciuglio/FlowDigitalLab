@@ -1,0 +1,74 @@
+/* UI system: Button, Card, Label, Section, theme toggle. */
+
+/* ---------- Button ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  min-height: 48px; padding: 0 var(--space-5);
+  border: 1px solid var(--btn-bg);
+  border-radius: var(--radius-md);
+  background: var(--btn-bg); color: var(--btn-text);
+  font-family: var(--font-sans); font-size: var(--text-base); font-weight: 500;
+  line-height: 1; white-space: nowrap; cursor: pointer; box-shadow: none;
+  transition: background-color var(--dur-base) var(--ease-flow),
+              color var(--dur-base) var(--ease-flow),
+              border-color var(--dur-base) var(--ease-flow),
+              transform var(--dur-fast) var(--ease-flow);
+}
+.btn-primary:hover { background: var(--btn-hover-bg); color: var(--btn-hover-text); }
+.btn:active { transform: translateY(1px); }
+.btn:disabled, .btn[aria-disabled='true'] { opacity: 0.5; cursor: not-allowed; pointer-events: none; }
+
+.btn-secondary { background: transparent; color: var(--ink-primary); border-color: var(--border-strong); }
+.btn-secondary:hover { background: var(--btn-bg); color: var(--btn-text); }
+
+.btn-icon { width: 1em; height: 1em; transition: transform var(--dur-base) var(--ease-flow); }
+.btn:hover .btn-icon { transform: translateX(4px); }
+
+/* Text link with underline that draws in */
+.link {
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  padding-bottom: 2px;
+  transition: background-size var(--dur-base) var(--ease-flow);
+}
+.link:hover, .link:focus-visible { background-size: 100% 1px; }
+
+/* ---------- Card ---------- */
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: none;
+  padding: var(--space-5);
+  transition: background-color var(--dur-base) var(--ease-flow), border-color var(--dur-base) var(--ease-flow);
+}
+a.card:hover, .card-interactive:hover { background: var(--bg-elevated); border-color: var(--border-strong); }
+
+/* ---------- Label: technical micro-label  [01 // WEB ARCHITECTURE] ---------- */
+.label {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs); font-weight: 500;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--ink-secondary);
+}
+.label-num { color: var(--ink-primary); }
+
+/* ---------- Section ---------- */
+.section { padding-block: var(--section-y); border-top: 1px solid var(--border-subtle); }
+.section-head { display: grid; gap: var(--space-4); margin-bottom: var(--space-7); }
+.section-head > .label { padding-bottom: var(--space-3); border-bottom: 1px solid var(--border-subtle); }
+@media (min-width: 1024px) {
+  .section-head { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gap); }
+  .section-head > .label { grid-column: 1 / -1; }
+  .section-head > h2 { grid-column: 1 / span 8; }
+  .section-head > p { grid-column: 9 / -1; align-self: end; }
+}
+
+/* ---------- Theme toggle ---------- */
+.theme-toggle {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px;
+  border: 1px solid var(--border-subtle); border-radius: var(--radius-md);
+  background: transparent; color: var(--ink-primary); cursor: pointer;
+  transition: border-color var(--dur-base) var(--ease-flow), background-color var(--dur-base) var(--ease-flow);
+}
+.theme-toggle:hover { border-color: var(--border-strong); background: var(--bg-surface); }

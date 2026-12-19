@@ -1,220 +1,52 @@
-# Flow Digital Lab 🌊
+# Flow Digital Lab
 
-![Flow Digital Lab](https://img.shields.io/badge/React-18.3-blue) ![TypeScript](https://img.shields.io/badge/TypeScript-5.6-blue) ![Vite](https://img.shields.io/badge/Vite-7.3-purple)
+Website of **Flow Digital Lab**, a Digital Creative & Technology Studio ([flowdigitallab.it](https://flowdigitallab.it)).
 
-**Sito Vetrina (Landing Page) per Flow Digital Lab**  
-Trasformiamo la tua visione in un Flusso Digitale.
+## Stack
 
----
-
-## 📋 Descrizione
-
-Flow Digital Lab è un sito vetrina moderno e futuristico che presenta servizi di **Web Design**, **Branding** e **Digital Strategy**. Il design si ispira al concetto di "flusso liquido digitale" con una palette colori navy profondo, accenti teal, cyan e lime green.
-
----
-
-## 🎨 Design Philosophy
-
-### Palette Colori
-- **Navy Profondo** (`#0a192f`) - Background principale
-- **Teal** (`#64ffda`) - Accento primario
-- **Cyan** (`#00d9ff`) - Accento secondario
-- **Lime Green** (`#a2ff00`) - Accento terziario
-- **Off-white** (`#e6f1ff`) - Testo primario
-
-### Stile
-- ✨ Minimalista e futuristico
-- 💧 Effetti "liquidi" con gradienti animati
-- 🔮 Glassmorphism (effetto vetro sfumato)
-- ⚡ Animazioni fluide e micro-interazioni
-- 📱 Design responsivo per mobile e desktop
-
----
-
-## 🛠️ Stack Tecnico
-
-- **Framework**: React 18.3 con Functional Components
-- **Linguaggio**: TypeScript con interfacce rigorose
-- **Styling**: CSS Puro (NO Tailwind)
-- **Routing**: React Router DOM v7
-- **Icone**: Lucide React
-- **Build Tool**: Vite
-- **Font**: Inter (Google Fonts)
-
----
-
-## 📁 Struttura del Progetto
-
-```
-FlowDigitalLab/
-├── src/
-│   ├── components/          # Componenti riutilizzabili
-│   │   ├── Navbar.tsx/css
-│   │   ├── Hero.tsx/css
-│   │   ├── Services.tsx/css
-│   │   ├── Manifesto.tsx/css
-│   │   └── Footer.tsx/css
-│   ├── pages/              # Pagine dell'applicazione
-│   │   ├── HomePage.tsx
-│   │   ├── ServiziPage.tsx/css
-│   │   ├── ProgettiPage.tsx/css
-│   │   └── ContattiPage.tsx/css
-│   ├── App.tsx             # Componente principale con routing
-│   ├── App.css
-│   ├── main.tsx            # Entry point
-│   └── index.css           # Stili globali e animazioni
-├── index.html              # HTML principale con SEO meta tags
-└── package.json
-```
-
----
-
-## 🚀 Installazione e Avvio
-
-### Prerequisiti
-- Node.js >= 16.x
-- npm >= 8.x
-
-### Setup
-
-1. **Clona o naviga nella directory del progetto**
-   ```bash
-   cd FlowDigitalLab
-   ```
-
-2. **Installa le dipendenze** (se necessario)
-   ```bash
-   npm install
-   ```
-
-3. **Avvia il server di sviluppo**
-   ```bash
-   npm run dev
-   ```
-
-4. **Apri il browser**
-   Naviga su `http://localhost:5173/`
-
-### Build per Produzione
+Next.js 15 (App Router) · React 19 · TypeScript · next-intl (it default, en) · next-themes · MDX blog · Resend (contact form). Plain CSS, no UI framework.
 
 ```bash
-npm run build
+npm install
+npm run dev      # http://localhost:3000
+npm run build && npm start
 ```
 
-I file ottimizzati saranno generati nella cartella `dist/`.
+## Design system
 
-### Preview della Build
+Monochrome, high contrast, no gradients/glass/shadows.
 
-```bash
-npm run preview
-```
+- `src/styles/design-tokens.css` — the only source of colour, type, spacing, radius and motion tokens (light + `[data-theme="dark"]`).
+- `src/styles/base.css` — reset, typography, focus, layout primitives.
+- `src/styles/ui.css` — Button, Card, Label, Section, theme toggle.
+- `src/styles/site.css` — header, full-screen menu, sections, pages, form, footer.
+- `src/styles/content.css` — blog and legal pages.
+- `src/components/ui/` — React primitives (`Button`, `Card`, `Label`, `Section`, `PageHeader`).
+- `src/components/brand/` — `Logo` (horizontal / vertical / symbol, `currentColor`), `FlowMark` (hero), `logo-geometry.ts` (official geometry; do not redraw).
+- `public/brand/` — logo SVGs, positive (`#0F172A`) and negative (`#FFFFFF`).
 
----
+Fonts (next/font): Space Grotesk (display), Inter (body), JetBrains Mono (labels).
 
-## 📄 Pagine
+## Routes (localized pathnames, `src/i18n/routing.ts`)
 
-### 🏠 Home (`/`)
-- **Hero Section**: Titolo con gradiente, sottotitolo, CTA buttons, statistiche
-- **Services**: Griglia di 3 servizi (Web Design, Branding, Strategy)
-- **Manifesto**: Filosofia "Flow" con quote ispirazionali
+| Key | it | en |
+|---|---|---|
+| `/` | `/it` | `/en` |
+| `/services`, `/services/[slug]` | `/it/servizi`, `/it/servizi/…` | `/en/services`, `/en/services/…` |
+| `/projects` | `/it/progetti` | `/en/projects` |
+| `/about` | `/it/chi-siamo` | `/en/about` |
+| `/contact` | `/it/contatti` | `/en/contact` |
+| `/blog`, `/privacy`, `/cookie`, `/terms` | same | same |
 
-### 🛠️ Servizi (`/servizi`)
-- Dettaglio completo dei servizi
-- Processo di lavoro in 4 step (Discovery, Design & Development, Testing, Launch)
+Service slugs: `branding`, `web-design`, `development`, `software`, `ai`. Copy lives in `messages/{it,en}.json`.
 
-### 💼 Progetti (`/progetti`)
-- Griglia di progetti completati
-- Card interattive con immagini, categorie, descrizioni e tags
-- Hover effects con overlay
+## Content rules
 
-### 📧 Contatti (`/contatti`)
-- Form di contatto funzionale
-- Informazioni di contatto (email, telefono, location)
-- Orari di lavoro
-- Layout a due colonne
+- No invented projects, clients, testimonials or metrics. Add real work to `src/content/projects.ts` and it appears on the home page and `/projects`.
+- Contact details come from `src/lib/seo.ts`.
 
----
+## Contact form
 
-## ✨ Features Principali
+`POST /api/contact` validates with the shared zod schema (`src/lib/contact-schema.ts`), applies a honeypot, a minimum fill time and a per-IP rate limit (in-memory, best effort on serverless), then sends through Resend. It returns an error, never a fake success, if Resend is not configured or rejects the message.
 
-### Animazioni CSS Custom
-- `@keyframes floating` - Effetto galleggiante
-- `@keyframes pulse-glow` - Pulsazione luminosa
-- `@keyframes gradient-shift` - Gradiente animato
-- `@keyframes fade-in-up` - Entrata dal basso
-
-### Glassmorphism
-- Navbar con `backdrop-filter: blur()`
-- Card con bordi sfumati e trasparenze
-
-### Responsive Design
-- Mobile-first approach
-- Breakpoint principale: `768px`
-- Menu mobile hamburger
-- Grid e flexbox adattivi
-
-### SEO Optimized
-- Meta tags completi (title, description, keywords)
-- Open Graph tags per social media
-- Twitter Card tags
-- Lingua italiana (`lang="it"`)
-
----
-
-## 🎯 Prossimi Sviluppi
-
-- [ ] Integrazione backend per form contatti
-- [ ] Animazioni più avanzate con Framer Motion
-- [ ] Lazy loading per immagini
-- [ ] Dark/Light mode toggle
-- [ ] Blog section
-- [ ] Portfolio filtering
-- [ ] Multilingua (IT/EN)
-
----
-
-## 📝 Note Tecniche
-
-### TypeScript
-Tutte le props dei componenti sono tipizzate con interfacce:
-```typescript
-interface NavbarProps {}
-interface HeroProps {}
-// etc.
-```
-
-### CSS Architecture
-- **NO CSS-in-JS**
-- **NO Tailwind CSS**
-- CSS puro organizzato per componente
-- Variables CSS in `:root` per consistenza
-- Utility classes minimali (`.gradient-text`, `.floating`, etc.)
-
-### Performance
-- Vite per build ultra-veloci
-- Tree-shaking automatico
-- Code splitting con React Router
-- Immagini ottimizzate da Unsplash
-
----
-
-## 📞 Contatti
-
-**Flow Digital Lab**
-- 📧 Email: info@flowdigitallab.com
-- 📱 Telefono: +39 340 123 4567
-- 🌍 Locazione: Italia
-
----
-
-## 📜 Licenza
-
-© 2026 Flow Digital Lab. Tutti i diritti riservati.
-
----
-
-## 👨‍💻 Sviluppo
-
-Creato con ❤️ usando React, TypeScript e CSS puro.
-
-**Non fare una single page application** ✅ - Implementato routing multi-page con React Router
+Environment (see `.env.example`): `RESEND_API_KEY`, `CONTACT_FROM_EMAIL`, `CONTACT_TO_EMAIL`.

@@ -5,9 +5,29 @@ export type Locale = (typeof locales)[number];
 
 export const defaultLocale: Locale = 'it';
 
+/** Slugs of the five service detail pages (identical in both languages). */
+export const SERVICE_SLUGS = ['branding', 'web-design', 'development', 'software', 'ai'] as const;
+export type ServiceSlug = (typeof SERVICE_SLUGS)[number];
+
 export const routing = defineRouting({
     locales,
     defaultLocale,
     localePrefix: 'always',
     localeCookie: false,
+    // Internal keys are English; Italian URLs keep their original slugs
+    // (/it/servizi, /it/progetti, /it/contatti) so existing links keep working.
+    pathnames: {
+        '/': '/',
+        '/services': { it: '/servizi', en: '/services' },
+        '/services/[slug]': { it: '/servizi/[slug]', en: '/services/[slug]' },
+        '/pricing': { it: '/prezzi', en: '/pricing' },
+        '/projects': { it: '/progetti', en: '/projects' },
+        '/about': { it: '/chi-siamo', en: '/about' },
+        '/contact': { it: '/contatti', en: '/contact' },
+        '/blog': '/blog',
+        '/blog/[slug]': '/blog/[slug]',
+        '/privacy': '/privacy',
+        '/terms': '/terms',
+        '/cookie': '/cookie',
+    },
 });

@@ -17,7 +17,7 @@ const ICONS = [
 export async function generateMetadata({ params }: CookiePageProps): Promise<Metadata> {
     const { locale } = await params;
     const t = await getTranslations({ locale, namespace: 'legal.cookie' });
-    return buildMetadata({ locale, path: '/cookie', title: t('seoTitle') });
+    return buildMetadata({ locale, href: '/cookie', title: t('seoTitle') });
 }
 
 export default async function CookiePage({ params }: CookiePageProps) {

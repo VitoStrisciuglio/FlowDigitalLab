@@ -1,25 +1,32 @@
 # Flow Digital Lab
 
-> Flow Digital Lab is an Italian digital agency that builds websites, brand identities and digital strategy for small and mid-size businesses. It works remotely across Italy. Site languages: Italian (default) and English.
+> Flow Digital Lab is a Digital Creative & Technology Studio based in Bari, Italy. It combines brand identity, web design, web development, custom software and AI to build digital products and experiences. It works remotely with clients across Italy. Site languages: Italian (default) and English.
 
 ## Services
 
-- [Web Design](https://flowdigitallab.it/it/servizi): responsive, fast, SEO-ready websites built with Next.js and React, accessibility to WCAG.
-- Branding: logo design, brand guidelines, visual identity, marketing materials.
-- Strategy: digital marketing, content strategy, analytics.
+- [Branding & Digital Identity](https://www.flowdigitallab.it/it/servizi/branding): visual identity, brand strategy, design systems, digital communication.
+- [Web Design & UX](https://www.flowdigitallab.it/it/servizi/web-design): UX/UI design, websites and conversion-focused landing pages.
+- [Web Development](https://www.flowdigitallab.it/it/servizi/development): frontend, backend, web platforms and custom applications (Next.js, React, TypeScript).
+- [Software & Automation](https://www.flowdigitallab.it/it/servizi/software): business software, SaaS, API integrations, automation.
+- [AI & Digital Innovation](https://www.flowdigitallab.it/it/servizi/ai): AI assistants, intelligent automation, process optimization.
 
 ## Key pages
 
-- [Services and process](https://flowdigitallab.it/it/servizi)
-- [Projects](https://flowdigitallab.it/it/progetti)
-- [Blog](https://flowdigitallab.it/it/blog): guides on web design, branding and launch checklists.
-- [Contact](https://flowdigitallab.it/it/contatti): free quote, answers within 24-48 working hours.
+- [Home](https://www.flowdigitallab.it/it)
+- [Services](https://www.flowdigitallab.it/it/servizi)
+- [Projects](https://www.flowdigitallab.it/it/progetti): the portfolio is under construction; case studies are published only when real and verifiable.
+- [About](https://www.flowdigitallab.it/it/chi-siamo)
+- [Blog](https://www.flowdigitallab.it/it/blog): guides on web design, branding and launch checklists.
+- [Contact](https://www.flowdigitallab.it/it/contatti): project request form, replies within 24 hours.
 
 ## English versions
 
-- [Services](https://flowdigitallab.it/en/servizi)
-- [Blog](https://flowdigitallab.it/en/blog)
-- [Contact](https://flowdigitallab.it/en/contatti)
+- [Home](https://www.flowdigitallab.it/en)
+- [Services](https://www.flowdigitallab.it/en/services)
+- [Projects](https://www.flowdigitallab.it/en/projects)
+- [About](https://www.flowdigitallab.it/en/about)
+- [Blog](https://www.flowdigitallab.it/en/blog)
+- [Contact](https://www.flowdigitallab.it/en/contact)
 
 ## Contact
 
