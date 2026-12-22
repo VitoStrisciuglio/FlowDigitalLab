@@ -14,6 +14,12 @@ export const routing = defineRouting({
     defaultLocale,
     localePrefix: 'always',
     localeCookie: false,
+    // '/' and unprefixed URLs always resolve to Italian, whatever Accept-Language says:
+    // redirects must be deterministic to be served as permanent (see middleware.ts).
+    localeDetection: false,
+    // hreflang comes from the HTML tags (lib/seo.ts) and the sitemap only. The Link
+    // header of next-intl points x-default to unprefixed URLs, which redirect.
+    alternateLinks: false,
     // Internal keys are English; Italian URLs keep their original slugs
     // (/it/servizi, /it/progetti, /it/contatti) so existing links keep working.
     pathnames: {

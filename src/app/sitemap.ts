@@ -7,6 +7,8 @@ type Href = Parameters<typeof localizedPath>[1];
 
 function entry(href: Href, lastModified?: string, locales: readonly string[] = routing.locales): MetadataRoute.Sitemap {
     const languages = Object.fromEntries(locales.map((l) => [l, `${SITE_URL}${localizedPath(l, href)}`]));
+    // Same x-default as the HTML tags: the default-locale URL.
+    if (languages[routing.defaultLocale]) languages['x-default'] = languages[routing.defaultLocale];
     return locales.map((locale) => ({
         url: `${SITE_URL}${localizedPath(locale, href)}`,
         ...(lastModified ? { lastModified } : {}),
